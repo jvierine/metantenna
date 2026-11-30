@@ -5,6 +5,121 @@
 	(uuid "53ae53d5-f394-523e-a4cd-c633afe4f85d")
 	(paper "A4")
 	(lib_symbols
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "review:C103"
 			(pin_numbers
 				(hide yes)
@@ -1439,18 +1554,46 @@
 		)
 		(uuid "f5ce0b09-0691-5464-b700-5c881606f421")
 	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 101.6 101.6 0)
+	(hierarchical_label "RF_IN"
+		(shape input)
+		(at 88.9 76.2 180)
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "3954d0fd-58d0-5cd3-ac3d-b86716cbce3b")
+	)
+	(hierarchical_label "RF_OUT"
+		(shape output)
+		(at 190.5 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
 			)
 			(justify left)
 		)
-		(uuid "2c9955e3-a8b9-5fe5-a03d-0857142aeb1e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.6 101.6 0)
+		(uuid "eff77c30-5210-5f66-8a62-82972eeebb38")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06bd9434-f2b8-41f7-9eb0-9fc00ef5f2cc")
+		(property "Reference" "#PWR015"
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1460,18 +1603,17 @@
 				)
 			)
 		)
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 177.8 101.6 0)
-		(effects
-			(font
-				(size 1 1)
+		(property "Value" "GND"
+			(at 177.8 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left)
 		)
-		(uuid "39018842-c8f4-5920-bc62-5651be074d0f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+		(property "Footprint" ""
 			(at 177.8 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1482,19 +1624,8 @@
 				)
 			)
 		)
-	)
-	(global_label "X_AMP_IN"
-		(shape bidirectional)
-		(at 190.5 76.2 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "a69342da-3ca7-5700-b0cc-128e553fd066")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 76.2 0)
+		(property "Datasheet" ""
+			(at 177.8 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1504,19 +1635,8 @@
 				)
 			)
 		)
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 139.7 101.6 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "d1746004-0633-504e-a436-bea510b129c2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 101.6 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 177.8 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1526,72 +1646,21 @@
 				)
 			)
 		)
-	)
-	(global_label "X_LP1"
-		(shape bidirectional)
-		(at 88.9 76.2 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
+		(pin "1"
+			(uuid "bed158a9-dacc-42ae-becf-9b74f3eacebb")
 		)
-		(uuid "dd731efb-be4a-50ef-82b0-a08b8c7b86db")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
+					(reference "#PWR015")
+					(unit 1)
 				)
 			)
 		)
-	)
-	(global_label "X_LP2"
-		(shape bidirectional)
-		(at 139.7 80.01 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "de3715d6-1c2f-56a1-9b61-80c2d0804b0e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(hierarchical_label "X_LP1"
-		(shape bidirectional)
-		(at 88.9 76.2 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "3954d0fd-58d0-5cd3-ac3d-b86716cbce3b")
-	)
-	(hierarchical_label "X_AMP_IN"
-		(shape bidirectional)
-		(at 190.5 76.2 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "eff77c30-5210-5f66-8a62-82972eeebb38")
 	)
 	(symbol
 		(lib_id "review:C107")
@@ -1605,23 +1674,25 @@
 		(dnp no)
 		(uuid "0b51801c-7ec5-55ce-adf4-4c6e37a5320f")
 		(property "Reference" "C107"
-			(at 184.15 86.36 0)
+			(at 181.61 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "43p"
-			(at 183.896 88.9 0)
+			(at 181.356 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -1676,6 +1747,10 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "C207")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "C107")
 					(unit 1)
@@ -1695,7 +1770,7 @@
 		(dnp no)
 		(uuid "16bae924-4b73-5d3e-9bb4-9884eb5a890c")
 		(property "Reference" "C106"
-			(at 158.75 73.66 90)
+			(at 158.75 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1705,7 +1780,7 @@
 			)
 		)
 		(property "Value" "20p"
-			(at 158.75 76.2 90)
+			(at 158.75 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1766,8 +1841,94 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "C206")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "C106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c281c41-bb06-4f6a-b3c3-d597b9a94537")
+		(property "Reference" "#PWR011"
+			(at 101.6 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d957f5a-d830-4b4b-adaf-fff25b58a9f3")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -1786,7 +1947,7 @@
 		(dnp no)
 		(uuid "2ee5fc72-ad6f-52bf-8f00-6ab4789f0656")
 		(property "Reference" "L103"
-			(at 158.75 60.96 90)
+			(at 158.75 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1796,7 +1957,7 @@
 			)
 		)
 		(property "Value" "120n"
-			(at 158.75 63.5 90)
+			(at 158.75 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1857,6 +2018,10 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "L203")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "L103")
 					(unit 1)
@@ -1877,7 +2042,7 @@
 		(dnp no)
 		(uuid "408f6808-3944-5d33-87cf-c57b89332a1f")
 		(property "Reference" "L102"
-			(at 120.65 60.96 90)
+			(at 120.65 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1887,7 +2052,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 120.65 63.5 90)
+			(at 120.65 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1948,6 +2113,10 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "L202")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "L102")
 					(unit 1)
@@ -1967,23 +2136,25 @@
 		(dnp no)
 		(uuid "94e5769c-e94b-5a87-9983-07e949a9bb35")
 		(property "Reference" "C103"
-			(at 107.95 86.36 0)
+			(at 105.41 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "36p"
-			(at 107.95 88.9 0)
+			(at 105.41 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -2038,6 +2209,10 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "C203")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "C103")
 					(unit 1)
@@ -2057,7 +2232,7 @@
 		(dnp no)
 		(uuid "9707117b-58b9-5303-acbe-79535250de60")
 		(property "Reference" "C104"
-			(at 120.65 73.66 90)
+			(at 120.65 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2067,7 +2242,7 @@
 			)
 		)
 		(property "Value" "33p"
-			(at 120.65 76.2 90)
+			(at 120.65 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2128,8 +2303,94 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "C204")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "C104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 139.7 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd6a38f7-3093-48ce-bd99-46c14675759c")
+		(property "Reference" "#PWR013"
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95d47918-e2ec-461b-b32e-6b3a8a8409a2")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "#PWR014")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -2147,23 +2408,25 @@
 		(dnp no)
 		(uuid "df229951-f3c6-5896-ba24-ef05ac0d7c48")
 		(property "Reference" "C105"
-			(at 146.05 86.36 0)
+			(at 143.51 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "75p"
-			(at 146.05 88.9 0)
+			(at 143.51 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -2218,6 +2481,10 @@
 		)
 		(instances
 			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/ac657c8a-c716-5655-956d-556e9fd87150"
+					(reference "C205")
+					(unit 1)
+				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/dcf01fb6-d47f-53a3-8029-3a2a416e5ecf"
 					(reference "C105")
 					(unit 1)

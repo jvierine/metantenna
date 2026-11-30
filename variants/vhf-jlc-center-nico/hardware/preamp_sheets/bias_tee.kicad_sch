@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "5032fd56-e0b6-50b9-98da-6a2db1fce199")
+	(uuid "5310e1fb-9a74-5342-a152-2d317abcb64d")
 	(paper "A4")
 	(lib_symbols
 		(symbol "review:C109"
@@ -338,294 +338,105 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "review:R207"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R207_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R207_1_1"
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
-		(at 139.7 121.92)
+		(at 139.7 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "88e59745-efef-4f2d-8384-be4f352d76f3")
+		(uuid "a3a37d28-af2b-5f6c-92bc-39d312e69be5")
 	)
 	(wire
 		(pts
-			(xy 139.7 121.92) (xy 152.4 121.92)
+			(xy 139.7 80.01) (xy 139.7 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "10d1f2df-9039-48fe-8be6-4121ce962d0d")
+		(uuid "10c6c341-2603-544b-aef0-3ce318d792de")
 	)
 	(wire
 		(pts
-			(xy 130.81 121.92) (xy 139.7 121.92)
+			(xy 139.7 63.5) (xy 139.7 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "125f2bc5-a436-4f6d-8f91-95bb1f072503")
+		(uuid "5fc23bf3-b2cf-5eb6-9c09-03da58e56ed0")
 	)
 	(wire
 		(pts
-			(xy 114.3 121.92) (xy 123.19 121.92)
+			(xy 130.81 88.9) (xy 139.7 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "27d32f3d-cd99-40b8-b56c-e8a3d07a0312")
+		(uuid "7acb342a-947a-5bc4-b413-03ed71df3313")
 	)
 	(wire
 		(pts
-			(xy 139.7 130.81) (xy 139.7 121.92)
+			(xy 139.7 88.9) (xy 152.4 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "375f855a-f7d0-4e64-9256-71ddc20412b0")
+		(uuid "d15a4bc7-22b8-5053-af84-9c4062bc8930")
 	)
 	(wire
 		(pts
-			(xy 139.7 147.32) (xy 139.7 138.43)
+			(xy 114.3 88.9) (xy 123.19 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3e96422e-1f1d-4767-bb64-e5dcd5f2ef8d")
+		(uuid "e1f75fdc-f405-5d69-96a1-61561a993eac")
 	)
-	(global_label "Y_COAX"
-		(shape bidirectional)
-		(at 152.4 121.92 0)
+	(hierarchical_label "RF_IN"
+		(shape input)
+		(at 114.3 88.9 180)
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "6e5897fb-b32e-503f-8111-e9e2fd4f7b4c")
+	)
+	(hierarchical_label "RF_OUT_DC_IN"
+		(shape bidirectional)
+		(at 152.4 88.9 0)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
 			)
 			(justify left)
 		)
-		(uuid "19013f7e-b416-5f6d-886e-95583e403145")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "c5a6f4af-fddd-53b8-b955-4eb2b3932ccc")
 	)
-	(global_label "Y_PAD_OUT"
-		(shape bidirectional)
-		(at 114.3 121.92 180)
+	(hierarchical_label "DC_OUT"
+		(shape output)
+		(at 139.7 63.5 90)
 		(effects
 			(font
 				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "de238d2d-f2ce-5a4c-ab90-75aad9d11950")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 139.7 154.94 270)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "e0af4d8f-14f8-4b7d-aa77-3aede8383095")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 154.94 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(hierarchical_label "Y_PAD_OUT"
-		(shape bidirectional)
-		(at 114.3 121.92 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "00dc5ef6-4421-52b5-8804-ed16cdf393da")
-	)
-	(hierarchical_label "Y_COAX"
-		(shape bidirectional)
-		(at 152.4 121.92 0)
-		(effects
-			(font
-				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
 			)
 			(justify left)
 		)
-		(uuid "a6f3dc29-018d-5435-8679-f132831fb746")
+		(uuid "c6afa363-f71e-43ca-b156-626d0329d09a")
 	)
 	(symbol
 		(lib_id "review:C109")
-		(at 127 121.92 270)
+		(at 127 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -633,31 +444,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5fd87143-191f-4eb8-9b47-b11025bfc70d")
-		(property "Reference" "C209"
-			(at 129.54 125.73 0)
+		(uuid "2ad22de5-aa44-56a0-89b2-d06204464299")
+		(property "Reference" "C109"
+			(at 127 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "1n"
-			(at 127 125.73 0)
+			(at 127 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 123.19 122.8852 0)
+			(at 123.19 89.8652 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -668,7 +477,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C338119"
-			(at 127 121.92 0)
+			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -679,7 +488,7 @@
 			)
 		)
 		(property "Description" "JLC sourcing candidate; CGA4F3C0G2E102JT0Y0N"
-			(at 127 121.92 0)
+			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -690,7 +499,7 @@
 			)
 		)
 		(property "MPN" "CGA4F3C0G2E102JT0Y0N"
-			(at 0 33.02 0)
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -701,10 +510,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "24507aed-cbac-421f-85c3-dc40c4d55e68")
+			(uuid "307cf81f-3c71-47a7-92c9-aec3fa6814f3")
 		)
 		(pin "2"
-			(uuid "3ad93701-b36e-4ae9-a3f7-a77259d9edaa")
+			(uuid "9ce366bd-e8fb-4459-b40d-6ab45658a47b")
 		)
 		(instances
 			(project "preamp"
@@ -712,12 +521,16 @@
 					(reference "C209")
 					(unit 1)
 				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
+					(reference "C109")
+					(unit 1)
+				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "review:L104")
-		(at 139.7 134.62 180)
+		(at 139.7 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -725,9 +538,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7946fe3e-c195-4e05-9b92-58979f8c569a")
-		(property "Reference" "L204"
-			(at 138.43 137.16 0)
+		(uuid "441316e7-c576-5252-8c81-bdc606ace632")
+		(property "Reference" "L104"
+			(at 140.97 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -738,7 +551,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 138.43 134.62 0)
+			(at 140.97 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -749,7 +562,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
-			(at 139.7 134.62 0)
+			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -760,7 +573,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.apvind.com/public/upload/20250320/4fc1cd2e99a682c5cde5d3172fbe53ae.pdf"
-			(at 139.7 134.62 0)
+			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -771,7 +584,7 @@
 			)
 		)
 		(property "Description" "JLC sourcing candidate; AHW2520C-1R0JTF"
-			(at 139.7 134.62 0)
+			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -782,7 +595,7 @@
 			)
 		)
 		(property "MPN" "AHW2520C-1R0JTF"
-			(at 279.4 210.82 0)
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -793,10 +606,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "6faa3c77-73e1-4cd1-8ad4-3a4fbf7d935f")
+			(uuid "a7a7eeb7-d34c-42fd-92c2-cc1549267351")
 		)
 		(pin "1"
-			(uuid "708c58a4-567d-4db7-8fbf-fcfa3a2d1b5f")
+			(uuid "624e8bc9-3ebf-4009-88ff-6730adee7c1d")
 		)
 		(instances
 			(project "preamp"
@@ -804,97 +617,8 @@
 					(reference "L204")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "review:R207")
-		(at 139.7 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8efc5c10-c5ed-49ff-93e8-b6ada11b032d")
-		(property "Reference" "R209"
-			(at 138.43 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 138.43 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 141.478 151.13 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C17414"
-			(at 139.7 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "JLC sourcing candidate; 0805W8F1002T5E"
-			(at 138.43 148.5899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "0805W8F1002T5E"
-			(at -38.1 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2a753c1d-6a3c-48cf-8978-b092ba3e8de5")
-		)
-		(pin "1"
-			(uuid "282387b0-9e9e-4490-a14b-541b23236da1")
-		)
-		(instances
-			(project "preamp"
-				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
-					(reference "R209")
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
+					(reference "L104")
 					(unit 1)
 				)
 			)

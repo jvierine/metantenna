@@ -455,7 +455,7 @@
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -466,7 +466,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -511,6 +511,22 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "RF_25R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.9,
+        "tuning_profile": ""
+      },
+      {
+        "name": "RF_50R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.35,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -518,7 +534,36 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "RF_25R",
+        "pattern": "* BalUn/RF_IN_P"
+      },
+      {
+        "netclass": "RF_25R",
+        "pattern": "* BalUn/RF_IN_N"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "* BalUn/RF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "* Low Noise Amplifier/RF_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "* Attenuator/RF_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "* Attenuator/RF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "* Bias Tee/RF_OUT_DC_IN"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -679,7 +724,7 @@
         "uuid": "8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
       }
     ],
-    "used_designators": "L106,R109-110,R209,D105-106,C116-119,J1,J103,T102,H1-8,U103,TR1",
+    "used_designators": "#FLG2-3,#PWR1-44,L106,R109-110,R209,D105-106,C116-119,J1,J103,T102,H1-8,U103,TR1",
     "variants": []
   },
   "sheets": [
@@ -689,59 +734,59 @@
     ],
     [
       "fc48eb8a-c0a9-5a96-8c2a-48733db79b23",
-      "X balun matching"
+      "X BalUn"
     ],
     [
       "320e01dc-42f8-51a0-b4f9-a1ce78fc7926",
-      "X chebyshev high pass"
+      "X High Pass Filter"
     ],
     [
       "dcf01fb6-d47f-53a3-8029-3a2a416e5ecf",
-      "X elliptic low pass"
+      "X Low Pass Filter"
     ],
     [
       "200d198d-c9d5-5ef8-af31-8bed81787f9b",
-      "X lna"
+      "X Low Noise Amplifier"
     ],
     [
       "4345f6dd-4c9b-58e0-b2d8-6c1540beac71",
-      "X attenuator"
+      "X Attenuator"
     ],
     [
       "a6a38237-55d6-5706-8107-8b8e2392213e",
-      "X raw bias tee"
+      "X Bias Tee"
     ],
     [
       "5e57e9db-aee3-5cec-ae36-b92c3af0eacd",
-      "X dc supply"
+      "X Low Dropout Regulator"
     ],
     [
       "6658eb3d-739f-5a78-b26a-1f4b99ef8815",
-      "Y balun matching"
+      "Y BalUn"
     ],
     [
       "bfbe098a-6761-51d6-84ca-fc695282963d",
-      "Y chebyshev high pass"
+      "Y High Pass Filter"
     ],
     [
       "ac657c8a-c716-5655-956d-556e9fd87150",
-      "Y elliptic low pass"
+      "Y Low Pass Filter"
     ],
     [
       "191e5f44-40ea-5f3d-afe8-38468cd49753",
-      "Y lna"
+      "Y Low Noise Amplifier"
     ],
     [
       "a055415c-ddc3-55ee-866d-12ecc76054ae",
-      "Y attenuator"
+      "Y Attenuator"
     ],
     [
       "9bd2a386-bd14-495f-9d80-46cf52a0cf0c",
-      "Y raw bias tee"
+      "Y Bias Tee"
     ],
     [
       "4bc85859-9db8-575c-9e00-e27fa3fb61a6",
-      "Y dc supply"
+      "Y Low Dropout Regulator"
     ]
   ],
   "text_variables": {},
