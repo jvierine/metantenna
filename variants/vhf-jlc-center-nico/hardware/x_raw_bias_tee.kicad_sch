@@ -927,10 +927,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "41fbc4a2-2b11-4fa4-8124-3b49f99ad987")
+			(uuid "b91d2db1-a00c-4c7d-812d-3126088d5288")
 		)
 		(pin "1"
-			(uuid "0487d3c1-a4b9-494a-bcb1-78ac1a089a93")
+			(uuid "5712a3ae-2e2c-44ba-8351-2266853833f9")
 		)
 		(instances
 			(project "preamp"
@@ -1019,10 +1019,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5cc8e4d4-f664-4527-9507-78ae1827e137")
+			(uuid "307cf81f-3c71-47a7-92c9-aec3fa6814f3")
 		)
 		(pin "2"
-			(uuid "ad7bf0b9-5b02-4ae3-a2b3-3f11c5e118ce")
+			(uuid "9ce366bd-e8fb-4459-b40d-6ab45658a47b")
 		)
 		(instances
 			(project "preamp"
@@ -1108,10 +1108,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0249838-2070-4ed1-b8e1-3d83baa4f87a")
+			(uuid "20ea6627-26bb-4968-b8be-4caf850b1f13")
 		)
 		(pin "2"
-			(uuid "db1acd18-22cc-4a55-a6c2-5269b106cdb0")
+			(uuid "f5b66ee6-5cdc-43ac-9e1c-f1aa8698ef5c")
 		)
 		(instances
 			(project "preamp"
@@ -1200,10 +1200,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "49acc028-3d28-42fc-8314-8004365a6b00")
+			(uuid "a7a7eeb7-d34c-42fd-92c2-cc1549267351")
 		)
 		(pin "1"
-			(uuid "a991132b-6da5-45cc-9cd4-25110e24ab5e")
+			(uuid "624e8bc9-3ebf-4009-88ff-6730adee7c1d")
 		)
 		(instances
 			(project "preamp"

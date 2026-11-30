@@ -561,16 +561,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 200.66) (xy 416.56 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e986eb5-1d8f-5432-a3e4-afe09c05ebb2")
-	)
-	(wire
-		(pts
 			(xy 218.44 76.2) (xy 228.6 76.2)
 		)
 		(stroke
@@ -658,16 +648,6 @@
 			(type default)
 		)
 		(uuid "56f48145-110e-5f9a-9fbe-a82470748694")
-	)
-	(wire
-		(pts
-			(xy 330.2 205.74) (xy 386.08 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "655445bd-820f-5f6a-88d6-e90c775368a7")
 	)
 	(wire
 		(pts
@@ -771,16 +751,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 205.74) (xy 386.08 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca4b21d9-9e49-53eb-9c00-28e4132ddfc4")
-	)
-	(wire
-		(pts
 			(xy 162.56 205.74) (xy 172.72 205.74)
 		)
 		(stroke
@@ -808,6 +778,26 @@
 			(type default)
 		)
 		(uuid "dc63ea7f-6076-40c9-8aa6-d50c5246db97")
+	)
+	(wire
+		(pts
+			(xy 386.08 205.74) (xy 389.89 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea00d4ef-6071-40d5-a386-aada554267ba")
+	)
+	(wire
+		(pts
+			(xy 330.2 205.74) (xy 340.36 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d55c2d-ef8e-404f-a1b7-bb077ef4da8a")
 	)
 	(wire
 		(pts
@@ -975,7 +965,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 421.64 205.74 270)
+		(at 394.97 210.82 270)
 		(effects
 			(font
 				(size 1 1)
@@ -984,7 +974,7 @@
 		)
 		(uuid "60e3ba63-7866-566b-a063-06b099a271e4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 421.64 205.74 90)
+			(at 394.97 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1063,7 +1053,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 421.64 200.66 0)
+		(at 394.97 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1074,7 +1064,7 @@
 		(fields_autoplaced yes)
 		(uuid "19e564c2-79d9-40b2-9fff-06c6d47dac73")
 		(property "Reference" "J202"
-			(at 425.45 199.6831 0)
+			(at 398.78 204.7631 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1084,8 +1074,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Y RF, DC blocked"
-			(at 425.45 202.2231 0)
+		(property "Value" "Y"
+			(at 398.78 207.3031 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1096,7 +1086,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132134-11_Vertical"
-			(at 421.64 200.66 0)
+			(at 394.97 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,7 +1097,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 421.64 200.66 0)
+			(at 394.97 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1118,7 +1108,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 421.64 200.66 0)
+			(at 394.97 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1129,7 +1119,7 @@
 			)
 		)
 		(property "MPN" "SMA-KE-347A-H13.5-P"
-			(at 421.64 200.66 0)
+			(at 394.97 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1328,7 +1318,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "X ANT P"
 			(at 31.75 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1362,6 +1352,17 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 33.02 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "User" "${VALUE}"
+			(at 33.02 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1405,7 +1406,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "Y ANT N"
 			(at 46.99 204.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1439,6 +1440,17 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 48.26 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "User" "${VALUE}"
+			(at 48.26 208.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1708,7 +1720,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "X ANT N"
 			(at 31.75 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1742,6 +1754,17 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 33.02 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "User" "${VALUE}"
+			(at 33.02 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1785,7 +1808,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
+		(property "Value" "Y ANT P"
 			(at 46.99 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1819,6 +1842,17 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 48.26 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "User" "${VALUE}"
+			(at 48.26 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1863,7 +1897,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "X RF +12V"
+		(property "Value" "X  +12V"
 			(at 425.45 72.6831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1908,6 +1942,17 @@
 			)
 		)
 		(property "MPN" "SMA-KE-347A-H13.5-P"
+			(at 421.64 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
 			(at 421.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2488,6 +2533,71 @@
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
 					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 340.36 190.5)
+		(size 45.72 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(color 255 255 210 1)
+		)
+		(uuid "9bd2a386-bd14-495f-9d80-46cf52a0cf0c")
+		(property "Sheetname" "Y raw bias tee"
+			(at 340.36 189.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "y_raw_bias_tee.kicad_sch"
+			(at 340.36 216.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Y_COAX" bidirectional
+			(at 386.08 205.74 0)
+			(uuid "105cc0b5-1c17-470f-be38-494363b5a3bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_PAD_OUT" bidirectional
+			(at 340.36 205.74 180)
+			(uuid "c12e1869-907e-42cc-a196-60e13d2c8d57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
+					(page "14")
 				)
 			)
 		)

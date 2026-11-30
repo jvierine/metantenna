@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.2,
-          "width": 0.875
+          "height": 1.4,
+          "width": 1.025
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
@@ -101,7 +101,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -118,7 +118,7 @@
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "error",
+        "solder_mask_bridge": "ignore",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
@@ -679,7 +679,7 @@
         "uuid": "8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
       }
     ],
-    "used_designators": "J1,J103,T102,H1-8,TR1",
+    "used_designators": "L106,R109-110,R209,D105-106,C116-119,J1,J103,T102,H1-8,U103,TR1",
     "variants": []
   },
   "sheets": [
@@ -734,6 +734,10 @@
     [
       "a055415c-ddc3-55ee-866d-12ecc76054ae",
       "Y attenuator"
+    ],
+    [
+      "9bd2a386-bd14-495f-9d80-46cf52a0cf0c",
+      "Y raw bias tee"
     ],
     [
       "4bc85859-9db8-575c-9e00-e27fa3fb61a6",

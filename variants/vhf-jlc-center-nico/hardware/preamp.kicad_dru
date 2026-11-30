@@ -194,12 +194,12 @@
 (rule "RF 50 Ohm Width"
     (layer F.Cu)
     (constraint track_width (min 0.35mm) (opt 0.35mm) (max 0.35mm))
-    (condition "A.Type == 'Track' && (A.NetName == 'X_RF_IN' || A.NetName == 'X_AMP_IN' || A.NetName == 'X_PAD_IN' || A.NetName == 'X_PAD_OUT' || A.NetName == 'X_COAX' || A.NetName == 'Y_RF_IN' || A.NetName == 'Y_AMP_IN' || A.NetName == 'Y_PAD_IN' || A.NetName == 'Y_PAD_OUT')")
+    (condition "A.Type == 'Track' && (A.NetName == 'X_RF_IN' || A.NetName == 'X_AMP_IN' || A.NetName == 'X_PAD_IN' || A.NetName == 'X_PAD_OUT' || A.NetName == 'X_COAX' || A.NetName == 'Y_RF_IN' || A.NetName == 'Y_AMP_IN' || A.NetName == 'Y_PAD_IN' || A.NetName == 'Y_PAD_OUT' || A.NetName == 'Y_COAX')")
 )
 
 # 0.60 mm clearance between RF tracks and GND zones
 (rule "RF GND Clearance"
     (layer outer)
     (constraint clearance (min 0.6mm))
-    (condition "A.Type == 'Zone' && A.NetName == 'GND' && B.Type == 'Track' && (B.NetName == 'Y_ANT_N' || B.NetName == 'Y_ANT_P' || B.NetName == 'X_ANT_N' || B.NetName == 'X_ANT_P' || B.NetName == 'X_RF_IN' || B.NetName == 'X_AMP_IN' || B.NetName == 'X_PAD_IN' || B.NetName == 'X_PAD_OUT' || B.NetName == 'X_COAX' || B.NetName == 'Y_RF_IN' || B.NetName == 'Y_AMP_IN' || B.NetName == 'Y_PAD_IN' || B.NetName == 'Y_PAD_OUT')")
+    (condition "A.Type == 'Zone' && A.NetName == 'GND' && B.Type == 'Track' && (B.NetName == 'Y_ANT_N' || B.NetName == 'Y_ANT_P' || B.NetName == 'X_ANT_N' || B.NetName == 'X_ANT_P' || B.NetName == 'X_RF_IN' || B.NetName == 'X_AMP_IN' || B.NetName == 'X_PAD_IN' || B.NetName == 'X_PAD_OUT' || B.NetName == 'X_COAX' || B.NetName == 'Y_RF_IN' || B.NetName == 'Y_AMP_IN' || B.NetName == 'Y_PAD_IN' || B.NetName == 'Y_PAD_OUT' || B.NetName == 'Y_COAX')")
 )

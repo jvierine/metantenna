@@ -5,7 +5,7 @@
 	(uuid "5032fd56-e0b6-50b9-98da-6a2db1fce199")
 	(paper "A4")
 	(lib_symbols
-		(symbol "review:C209"
+		(symbol "review:C109"
 			(pin_numbers
 				(hide yes)
 			)
@@ -94,7 +94,7 @@
 					)
 				)
 			)
-			(symbol "C209_0_1"
+			(symbol "C109_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -120,7 +120,7 @@
 					)
 				)
 			)
-			(symbol "C209_1_1"
+			(symbol "C109_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
@@ -160,30 +160,384 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "review:L104"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L104_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L104_1_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "review:R207"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R207_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R207_1_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 139.7 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88e59745-efef-4f2d-8384-be4f352d76f3")
 	)
 	(wire
 		(pts
-			(xy 114.3 88.9) (xy 123.19 88.9)
+			(xy 139.7 121.92) (xy 152.4 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b20a3bb-e8e0-592b-b92a-3c87379b0d4c")
+		(uuid "10d1f2df-9039-48fe-8be6-4121ce962d0d")
 	)
 	(wire
 		(pts
-			(xy 130.81 88.9) (xy 152.4 88.9)
+			(xy 130.81 121.92) (xy 139.7 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "613ce698-57ce-56d5-b2ae-da2abc43f6ef")
+		(uuid "125f2bc5-a436-4f6d-8f91-95bb1f072503")
+	)
+	(wire
+		(pts
+			(xy 114.3 121.92) (xy 123.19 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d32f3d-cd99-40b8-b56c-e8a3d07a0312")
+	)
+	(wire
+		(pts
+			(xy 139.7 130.81) (xy 139.7 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "375f855a-f7d0-4e64-9256-71ddc20412b0")
+	)
+	(wire
+		(pts
+			(xy 139.7 147.32) (xy 139.7 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e96422e-1f1d-4767-bb64-e5dcd5f2ef8d")
 	)
 	(global_label "Y_COAX"
 		(shape bidirectional)
-		(at 152.4 88.9 0)
+		(at 152.4 121.92 0)
 		(effects
 			(font
 				(size 1 1)
@@ -192,7 +546,7 @@
 		)
 		(uuid "19013f7e-b416-5f6d-886e-95583e403145")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4 88.9 0)
+			(at 152.4 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -205,16 +559,38 @@
 	)
 	(global_label "Y_PAD_OUT"
 		(shape bidirectional)
-		(at 114.3 88.9 0)
+		(at 114.3 121.92 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "de238d2d-f2ce-5a4c-ab90-75aad9d11950")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 88.9 0)
+			(at 114.3 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 139.7 154.94 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "e0af4d8f-14f8-4b7d-aa77-3aede8383095")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 154.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -227,18 +603,18 @@
 	)
 	(hierarchical_label "Y_PAD_OUT"
 		(shape bidirectional)
-		(at 114.3 88.9 0)
+		(at 114.3 121.92 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "00dc5ef6-4421-52b5-8804-ed16cdf393da")
 	)
 	(hierarchical_label "Y_COAX"
 		(shape bidirectional)
-		(at 152.4 88.9 0)
+		(at 152.4 121.92 0)
 		(effects
 			(font
 				(size 1 1)
@@ -248,8 +624,8 @@
 		(uuid "a6f3dc29-018d-5435-8679-f132831fb746")
 	)
 	(symbol
-		(lib_id "review:C209")
-		(at 127 88.9 270)
+		(lib_id "review:C109")
+		(at 127 121.92 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -257,9 +633,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e42e88fe-e758-5be8-9d69-b1aac34e5573")
+		(uuid "5fd87143-191f-4eb8-9b47-b11025bfc70d")
 		(property "Reference" "C209"
-			(at 129.54 92.71 0)
+			(at 129.54 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -270,7 +646,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 127 92.71 0)
+			(at 127 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -280,8 +656,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "metantenna:0805"
-			(at 123.19 89.8652 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 123.19 122.8852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -292,7 +668,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C338119"
-			(at 127 88.9 0)
+			(at 127 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -303,7 +679,7 @@
 			)
 		)
 		(property "Description" "JLC sourcing candidate; CGA4F3C0G2E102JT0Y0N"
-			(at 127 88.9 0)
+			(at 127 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -314,7 +690,7 @@
 			)
 		)
 		(property "MPN" "CGA4F3C0G2E102JT0Y0N"
-			(at 0 0 0)
+			(at 0 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -325,15 +701,200 @@
 			)
 		)
 		(pin "1"
-			(uuid "73f8af48-e2b2-4743-b074-38ae8289a5e4")
+			(uuid "24507aed-cbac-421f-85c3-dc40c4d55e68")
 		)
 		(pin "2"
-			(uuid "8b7603ad-0cf3-4a0c-9169-f1b3ed57718c")
+			(uuid "3ad93701-b36e-4ae9-a3f7-a77259d9edaa")
 		)
 		(instances
 			(project "preamp"
-				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/0e16eeee-93e7-5227-a892-ba1a64582c3e"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
 					(reference "C209")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "review:L104")
+		(at 139.7 134.62 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7946fe3e-c195-4e05-9b92-58979f8c569a")
+		(property "Reference" "L204"
+			(at 138.43 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 138.43 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apvind.com/public/upload/20250320/4fc1cd2e99a682c5cde5d3172fbe53ae.pdf"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JLC sourcing candidate; AHW2520C-1R0JTF"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AHW2520C-1R0JTF"
+			(at 279.4 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6faa3c77-73e1-4cd1-8ad4-3a4fbf7d935f")
+		)
+		(pin "1"
+			(uuid "708c58a4-567d-4db7-8fbf-fcfa3a2d1b5f")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
+					(reference "L204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "review:R207")
+		(at 139.7 151.13 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8efc5c10-c5ed-49ff-93e8-b6ada11b032d")
+		(property "Reference" "R209"
+			(at 138.43 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 138.43 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 141.478 151.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C17414"
+			(at 139.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JLC sourcing candidate; 0805W8F1002T5E"
+			(at 138.43 148.5899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at -38.1 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2a753c1d-6a3c-48cf-8978-b092ba3e8de5")
+		)
+		(pin "1"
+			(uuid "282387b0-9e9e-4490-a14b-541b23236da1")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
+					(reference "R209")
 					(unit 1)
 				)
 			)
