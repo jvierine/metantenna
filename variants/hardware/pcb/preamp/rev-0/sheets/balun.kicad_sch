@@ -5,47 +5,60 @@
 	(uuid "d195e138-cf1f-5234-b935-2c9ae2923a88")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Transformer:ADT1-1"
+		(symbol "ADT1-1+:ADT1-1+"
 			(pin_names
-				(hide yes)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TR"
-				(at 0 6.35 0)
+			(property "Reference" "T"
+				(at 20.32 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
 				)
 			)
-			(property "Value" "ADT1-1"
-				(at 0 -6.35 0)
+			(property "Value" "ADT1-1+"
+				(at 20.32 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
 				)
 			)
-			(property "Footprint" "RF_Mini-Circuits:Mini-Circuits_CD542_H2.84mm"
-				(at 0 -8.89 0)
+			(property "Footprint" "ADT1-1+_MNC"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.minicircuits.com/pdfs/ADT1-1+.pdf"
+			(property "Datasheet" "ADT1-1+"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -56,7 +69,17 @@
 					)
 				)
 			)
-			(property "Description" "0.15-400MHz 1:1 RF Transformer, Balanced to Balanced, CD542"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ADT1-1+"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +90,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Mini-Circuits RF Transformer"
+			(property "ki_fp_filters" "ADT1-1+_MNC ADT1-1+_MNC-M ADT1-1+_MNC-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -78,72 +101,13 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Mini?Circuits*CD542*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ADT1-1_0_1"
+			(symbol "ADT1-1+_0_1"
 				(polyline
 					(pts
-						(xy -2.54 5.08) (xy -1.524 5.08) (xy -1.524 3.048)
+						(xy 15.24 2.54) (xy 15.24 -7.62)
 					)
 					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 3.048)
-					(mid -0.7653 2.286)
-					(end -1.524 1.524)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 1.524)
-					(mid -0.7653 0.762)
-					(end -1.524 0)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 0)
-					(mid -0.7653 -0.762)
-					(end -1.524 -1.524)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 -1.524)
-					(mid -0.7653 -2.286)
-					(end -1.524 -3.048)
-					(stroke
-						(width 0.2032)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -152,10 +116,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -3.048) (xy -1.524 -5.08) (xy -2.54 -5.08)
+						(xy 15.24 0) (xy 19.05 0)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.127)
 						(type default)
 					)
 					(fill
@@ -164,58 +128,10 @@
 				)
 				(polyline
 					(pts
-						(xy 1.524 3.048) (xy 1.524 5.08) (xy 2.54 5.08)
+						(xy 15.24 -5.08) (xy 19.05 -5.08)
 					)
 					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 1.524)
-					(mid 0.7653 2.286)
-					(end 1.524 3.048)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 0)
-					(mid 0.7653 0.762)
-					(end 1.524 1.524)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 -1.524)
-					(mid 0.7653 -0.762)
-					(end 1.524 0)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 -3.048)
-					(mid 0.7653 -2.286)
-					(end 1.524 -1.524)
-					(stroke
-						(width 0.2032)
+						(width 0.127)
 						(type default)
 					)
 					(fill
@@ -224,21 +140,425 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -5.08) (xy 1.524 -5.08) (xy 1.524 -3.048)
+						(xy 15.24 -7.62) (xy 25.4 -7.62)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "ADT1-1_1_1"
+				(arc
+					(start 19.05 -1.016)
+					(mid 19.5557 -1.524)
+					(end 19.05 -2.032)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 19.05 -3.048)
+					(mid 19.5557 -3.556)
+					(end 19.05 -4.064)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 19.05 0)
+					(mid 19.5557 -0.508)
+					(end 19.05 -1.016)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 19.05 -2.032)
+					(mid 19.5557 -2.54)
+					(end 19.05 -3.048)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 19.05 -4.064)
+					(mid 19.5557 -4.572)
+					(end 19.05 -5.08)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 20.066 0) (xy 20.066 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 20.574 0) (xy 20.574 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 21.59 -1.016)
+					(mid 21.0842 -0.508)
+					(end 21.59 0)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 21.59 -3.048)
+					(mid 21.0842 -2.54)
+					(end 21.59 -2.032)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 21.59 -5.08)
+					(mid 21.0842 -4.572)
+					(end 21.59 -4.064)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 21.59 -2.032)
+					(mid 21.0842 -1.524)
+					(end 21.59 -1.016)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 21.59 -4.064)
+					(mid 21.0842 -3.556)
+					(end 21.59 -3.048)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 25.4 2.54) (xy 15.24 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 25.4 0) (xy 21.59 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 25.4 -5.08) (xy 21.59 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 25.4 -7.62) (xy 25.4 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 2.54)
+					(at 11.43 0 0)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -5.08 0)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 29.21 -5.08 180)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 29.21 0 180)
+					(length 3.81)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ADT1-1+_1_1"
+				(pin no_connect line
+					(at 11.43 -2.54 0)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 29.21 -2.54 180)
+					(length 3.81)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -255,8 +575,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
-					(length 2.54)
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -264,43 +584,7 @@
 							)
 						)
 					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -426,286 +710,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "review:R101"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R101_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R101_1_1"
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "review:R102"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R102_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R102_1_1"
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 127 101.6)
@@ -727,23 +731,13 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 96.52) (xy 152.4 96.52)
+			(xy 165.1 88.9) (xy 165.1 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17cf5593-c8ae-5380-8007-c2591f86e42d")
-	)
-	(wire
-		(pts
-			(xy 140.97 96.52) (xy 139.7 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22e39a3a-63fa-599d-ae47-60217934c7b0")
+		(uuid "217fd6ec-aa0a-49ea-a656-cbc612d51990")
 	)
 	(wire
 		(pts
@@ -757,7 +751,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 96.52) (xy 139.7 88.9)
+			(xy 139.7 88.9) (xy 139.7 99.06)
 		)
 		(stroke
 			(width 0)
@@ -777,13 +771,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 106.68) (xy 152.4 114.3)
+			(xy 139.7 104.14) (xy 143.51 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "61a8e01b-4641-59b6-8ef6-3ee5e6ce6a1e")
+		(uuid "63119ad6-fc8e-4125-bfa9-8492dcdf83b9")
 	)
 	(wire
 		(pts
@@ -807,7 +801,17 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 106.68) (xy 139.7 114.3)
+			(xy 165.1 104.14) (xy 165.1 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91c95856-7bb3-443a-8961-4a928c34aebc")
+	)
+	(wire
+		(pts
+			(xy 139.7 104.14) (xy 139.7 114.3)
 		)
 		(stroke
 			(width 0)
@@ -817,13 +821,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 96.52) (xy 152.4 88.9)
+			(xy 161.29 99.06) (xy 165.1 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad9102e9-e44f-5d9b-84f7-6a31a9823b23")
+		(uuid "b0c02d71-61b1-4d6e-8c2d-7269848ac236")
 	)
 	(wire
 		(pts
@@ -847,6 +851,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 99.06) (xy 143.51 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c25cc81b-9569-4774-94c3-7323d5c0a665")
+	)
+	(wire
+		(pts
 			(xy 127 88.9) (xy 139.7 88.9)
 		)
 		(stroke
@@ -854,16 +868,6 @@
 			(type default)
 		)
 		(uuid "c515b3e6-8c64-5dc6-b51a-0ea77116506a")
-	)
-	(wire
-		(pts
-			(xy 140.97 106.68) (xy 139.7 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5bc2515-804b-5627-9fc6-268af490168a")
 	)
 	(wire
 		(pts
@@ -877,16 +881,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 106.68) (xy 152.4 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8ed1322-2103-507d-aa05-33bec28e8784")
-	)
-	(wire
-		(pts
 			(xy 114.3 88.9) (xy 127 88.9)
 		)
 		(stroke
@@ -897,7 +891,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 88.9) (xy 165.1 88.9)
+			(xy 161.29 104.14) (xy 165.1 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2fbac70-c6ed-4b44-bcad-00dc698569db")
+	)
+	(wire
+		(pts
+			(xy 165.1 88.9) (xy 177.8 88.9)
 		)
 		(stroke
 			(width 0)
@@ -933,7 +937,7 @@
 	)
 	(hierarchical_label "RF_OUT"
 		(shape output)
-		(at 165.1 88.9 0)
+		(at 177.8 88.9 0)
 		(effects
 			(font
 				(size 1 1)
@@ -945,8 +949,9 @@
 		(uuid "f3b11900-e4de-5b3a-a453-cc6078874922")
 	)
 	(symbol
-		(lib_id "review:R102")
+		(lib_id "Device:R")
 		(at 127 107.95 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -956,7 +961,7 @@
 		(dnp no)
 		(uuid "6a038e6c-9b59-54d5-8189-48ec2a25c284")
 		(property "Reference" "R102"
-			(at 129.54 106.68 0)
+			(at 128.27 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -967,7 +972,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 129.54 109.22 0)
+			(at 128.27 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -988,7 +993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C17514"
+		(property "Datasheet" ""
 			(at 127 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -999,8 +1004,8 @@
 				)
 			)
 		)
-		(property "Description" "JLC sourcing candidate; 0805W8F1004T5E"
-			(at 128.27 110.4901 0)
+		(property "Description" "Resistor"
+			(at 128.27 105.4099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1012,7 +1017,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1004T5E"
-			(at 0 0 0)
+			(at 0 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1125,8 +1130,9 @@
 		)
 	)
 	(symbol
-		(lib_id "review:R101")
-		(at 127 95.25 180)
+		(lib_id "Device:R")
+		(at 127 95.25 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1136,7 +1142,7 @@
 		(dnp no)
 		(uuid "8273c17f-570a-5e08-86e3-c35496f8c91d")
 		(property "Reference" "R101"
-			(at 129.54 93.98 0)
+			(at 128.27 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1147,7 +1153,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 129.54 96.52 0)
+			(at 128.27 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1168,7 +1174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C17514"
+		(property "Datasheet" ""
 			(at 127 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1179,8 +1185,8 @@
 				)
 			)
 		)
-		(property "Description" "JLC sourcing candidate; 0805W8F1004T5E"
-			(at 125.73 92.7099 0)
+		(property "Description" "Resistor"
+			(at 125.73 97.7901 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1192,7 +1198,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1004T5E"
-			(at 0 0 0)
+			(at 0 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1222,99 +1228,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transformer:ADT1-1")
-		(at 146.05 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b654fe10-bd92-4ec2-aa3e-62afcd63b4c9")
-		(property "Reference" "T101"
-			(at 148.59 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ADT1-1+"
-			(at 148.59 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RF_Mini-Circuits:Mini-Circuits_CD542_H2.84mm"
-			(at 146.05 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/ADT1-1+.pdf"
-			(at 146.05 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.15-400MHz 1:1 RF Transformer, Balanced to Balanced, CD542"
-			(at 146.05 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "bd87c206-8349-4a47-a5de-591d63a69942")
-		)
-		(pin "1"
-			(uuid "6940ff24-e95e-4bf0-acef-2c45548ca99a")
-		)
-		(pin "3"
-			(uuid "3a38c707-7084-453d-b812-511bfbbb3247")
-		)
-		(pin "6"
-			(uuid "14388ad3-b949-4991-a118-7f5c93c5df5e")
-		)
-		(instances
-			(project "preamp"
-				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/6658eb3d-739f-5a78-b26a-1f4b99ef8815"
-					(reference "T201")
-					(unit 1)
-				)
-				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
-					(reference "T101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 152.4 114.3 0)
+		(at 165.1 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1325,7 +1240,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfcded4a-b57e-4836-9bc7-f57779fe1421")
 		(property "Reference" "#PWR07"
-			(at 152.4 120.65 0)
+			(at 165.1 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1336,7 +1251,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 119.38 0)
+			(at 165.1 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1346,7 +1261,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 114.3 0)
+			(at 165.1 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1357,7 +1272,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 114.3 0)
+			(at 165.1 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1368,7 +1283,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 114.3 0)
+			(at 165.1 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1389,6 +1304,106 @@
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ADT1-1+:ADT1-1+")
+		(at 132.08 104.14 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0c9113f-8734-4e8e-90eb-0cbdd6b333b6")
+		(property "Reference" "T101"
+			(at 147.32 92.964 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ADT1-1+"
+			(at 147.32 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RF_Mini-Circuits:Mini-Circuits_CD542_H2.84mm"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "ADT1-1+"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "fc759772-fecf-478c-8c34-738ef940f65a")
+		)
+		(pin "4"
+			(uuid "5825d411-880e-4a1f-a437-e33e138f1500")
+		)
+		(pin "2"
+			(uuid "5ae2db61-67df-4016-a96c-13abd9e24278")
+		)
+		(pin "1"
+			(uuid "b0dbe15c-7221-40f4-aab8-9b112d072dd7")
+		)
+		(pin "6"
+			(uuid "97d1295b-1fe1-4cb9-bc5d-678c3ef8be9e")
+		)
+		(pin "3"
+			(uuid "6bb4bbb2-e917-43a8-bdab-475539ae88f0")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/6658eb3d-739f-5a78-b26a-1f4b99ef8815"
+					(reference "T201")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
+					(reference "T101")
 					(unit 1)
 				)
 			)

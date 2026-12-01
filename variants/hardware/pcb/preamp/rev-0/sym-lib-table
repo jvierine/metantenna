@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ADT1-1+") (type "KiCad") (uri "${KIPRJMOD}/models/ultra_librarian/ul_ADT1-1+/ADT1-1+.kicad_sym") (options "") (descr ""))
+	(lib (name "TPS7A4901") (type "KiCad") (uri "${KIPRJMOD}/models/ultra_librarian/ul_TPS7A4901DGNR/TPS7A4901.kicad_sym") (options "") (descr ""))
+)

@@ -5,7 +5,7 @@
 	(uuid "5310e1fb-9a74-5342-a152-2d317abcb64d")
 	(paper "A4")
 	(lib_symbols
-		(symbol "review:C109"
+		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -94,7 +94,7 @@
 					)
 				)
 			)
-			(symbol "C109_0_1"
+			(symbol "C_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -120,9 +120,9 @@
 					)
 				)
 			)
-			(symbol "C109_1_1"
+			(symbol "C_1_1"
 				(pin passive line
-					(at 0 -3.81 90)
+					(at 0 3.81 270)
 					(length 2.794)
 					(name ""
 						(effects
@@ -140,7 +140,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 3.81 270)
+					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
 						(effects
@@ -160,7 +160,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "review:L104"
+		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
 			)
@@ -248,7 +248,7 @@
 					)
 				)
 			)
-			(symbol "L104_0_1"
+			(symbol "L_0_1"
 				(arc
 					(start 0 2.54)
 					(mid 0.6323 1.905)
@@ -298,11 +298,11 @@
 					)
 				)
 			)
-			(symbol "L104_1_1"
+			(symbol "L_1_1"
 				(pin passive line
-					(at 0 -3.81 90)
+					(at 0 3.81 270)
 					(length 1.27)
-					(name "2"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -318,9 +318,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 3.81 270)
+					(at 0 -3.81 90)
 					(length 1.27)
-					(name "1"
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -435,8 +435,9 @@
 		(uuid "c6afa363-f71e-43ca-b156-626d0329d09a")
 	)
 	(symbol
-		(lib_id "review:C109")
-		(at 127 88.9 270)
+		(lib_id "Device:C")
+		(at 127 88.9 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -446,7 +447,7 @@
 		(dnp no)
 		(uuid "2ad22de5-aa44-56a0-89b2-d06204464299")
 		(property "Reference" "C109"
-			(at 127 82.55 90)
+			(at 127 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -456,7 +457,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 127 85.09 90)
+			(at 127 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -466,7 +467,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 123.19 89.8652 0)
+			(at 130.81 89.8652 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -476,7 +477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C338119"
+		(property "Datasheet" ""
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -487,7 +488,7 @@
 				)
 			)
 		)
-		(property "Description" "JLC sourcing candidate; CGA4F3C0G2E102JT0Y0N"
+		(property "Description" "Unpolarized capacitor"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -499,7 +500,7 @@
 			)
 		)
 		(property "MPN" "CGA4F3C0G2E102JT0Y0N"
-			(at 0 0 0)
+			(at 254 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -529,8 +530,9 @@
 		)
 	)
 	(symbol
-		(lib_id "review:L104")
+		(lib_id "Device:L")
 		(at 139.7 76.2 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -540,7 +542,7 @@
 		(dnp no)
 		(uuid "441316e7-c576-5252-8c81-bdc606ace632")
 		(property "Reference" "L104"
-			(at 140.97 74.93 0)
+			(at 140.97 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -551,7 +553,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 140.97 77.47 0)
+			(at 140.97 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -572,7 +574,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.apvind.com/public/upload/20250320/4fc1cd2e99a682c5cde5d3172fbe53ae.pdf"
+		(property "Datasheet" ""
 			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -583,7 +585,7 @@
 				)
 			)
 		)
-		(property "Description" "JLC sourcing candidate; AHW2520C-1R0JTF"
+		(property "Description" "Inductor"
 			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -595,7 +597,7 @@
 			)
 		)
 		(property "MPN" "AHW2520C-1R0JTF"
-			(at 0 0 0)
+			(at 0 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

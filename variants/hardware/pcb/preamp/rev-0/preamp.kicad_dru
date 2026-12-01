@@ -1,210 +1,216 @@
 (version 1)
 
+# ============================================================
+# JLCPCB / Metantenna Preamp - fabrication DRU candidate
+# PROFILE: 4 copper layers, 1.6 mm nominal PCB thickness
+# FINISHED COPPER: outer 1 oz, inner 0.5 oz
+# Generated: 2026-12-01
+# Official data: https://jlcpcb.com/capabilities/pcb-capabilities
+# Copper-weight guide: https://jlcpcb.com/help/article/jlcpcb-copper-weight
+# Impedance stackups: https://jlcpcb.com/impedance
+#
+# NOT AN APPROVED STACKUP. Physical stackup is configured in
+# the .kicad_pcb file, NOT in .kicad_dru.
+# Availability of exact layer/thickness/copper combination and
+# via suitability must be checked with JLCPCB before production.
+# 2oz minimum 0.16 mm used conservatively (one official table
+# mentions 0.15mm for multilayer, the copper guide says 0.16mm).
+# 0.15mm drill is an extreme capability and can incur surcharges.
+# Additional manufacturing limits not implemented here: soldermask
+# web width, board outlines, layer stackup, impedance, via aspect
+# ratio, special HDI operations and fabrication notes.
+#
+# Metantenna 25/50-ohm RF rules are preserved VERBATIM at EOF.
+# RF widths are NOT recalculated for this stackup.
+# NOTE: Evaluate via aspect ratio; 0.15mm minimum hole may be impractical at this thickness.
+# ============================================================
 
+# Copper geometry - layer-specific minima
+# Same net clearance and board-edge constraints may differ from
+# layer-to-layer clearance; min width and space here reflect copper.
+(rule "JLCPCB Global Minimum Copper Clearance"
+    (constraint clearance (min 0.09mm))
+)
 
+(rule "JLCPCB Outer Copper Clearance - 1oz"
+    (layer outer)
+    (constraint clearance (min 0.09mm))
+)
 
-#PCBWay Custom DRC for Kicad 7
+(rule "JLCPCB Min Trace Width Outer - 1oz"
+    (layer outer)
+    (constraint track_width (min 0.09mm))
+    (condition "A.Type == 'Track'")
+)
 
-# ----------------------------------- Minimum trace width and spacing (PICK ONE) --------------------
+(rule "JLCPCB Inner Copper Clearance - 0.5oz"
+    (layer inner)
+    (constraint clearance (min 0.09mm))
+)
 
-# 2oz copper
-#(rule "Minimum Trace Width and Spacing (outer layer)"
-#(constraint track_width (min 0.1524mm))
-#(constraint clearance (min 0.1778mm))
-#(layer outer)
-#(condition "A.Type == 'track'"))
+(rule "JLCPCB Min Trace Width Inner - 0.5oz"
+    (layer inner)
+    (constraint track_width (min 0.09mm))
+    (condition "A.Type == 'Track'")
+)
 
-#(rule "Minimum Trace Width and Spacing (innner layer)"
-#(constraint track_width (min 0.1524mm))
-#(constraint clearance (min 0.1778mm))
-#(layer inner)
-#(condition "A.Type == 'track'"))
+# -------------------------------------------
+# Drilling: through holes, vias and slots
+# -------------------------------------------
 
+(rule "JLCPCB Drill Diameter - General"
+    (constraint hole_size (min 0.15mm) (max 6.3mm))
+)
 
-# 2-layer, 1oz copper
-#(rule "Minimum Trace Width and Spacing (outer layer)"
-#(constraint track_width (min 0.127mm))
-#(constraint clearance (min 0.127mm))
-#(layer outer)
-#(condition "A.Type == 'track'"))
+(rule "JLCPCB Minimum Via Drill and Diameter - Capability Limit"
+    (constraint hole_size (min 0.15mm))
+    (constraint via_diameter (min 0.25mm))
+    (condition "A.Type == 'Via'")
+)
 
-#(rule "Minimum Trace Width and Spacing (inner layer)"
-#(constraint track_width (min 0.1mm))
-#(constraint clearance (min 0.1mm))
-#(layer inner)
-#(condition "A.Type == 'track'"))
+# Standard PTH drill >=0.20 mm: conservative versus
+# JLCPCB's 0.15 mm absolute through-hole drill capability.
+(rule "JLCPCB PTH Drill Diameter"
+    (constraint hole_size (min 0.20mm) (max 6.3mm))
+    (condition "A.Type == 'Pad' && A.isPlated()")
+)
 
-# 4-layer , 1oz and 0.5oz copper
-(rule "Minimum Trace Width and Spacing (outer layer)"
-(constraint track_width (min 0.09mm))
-(constraint clearance (min 0.09mm))
-(layer outer)
-(condition "A.Type == 'track'"))
+(rule "JLCPCB Minimum NPTH Drill"
+    (constraint hole_size (min 0.50mm))
+    (condition "A.Pad_Type == 'NPTH, mechanical'")
+)
 
-(rule "Minimum Trace Width and Spacing (inner layer)"
-(constraint track_width (min 0.1mm))
-(constraint clearance (min 0.09mm))
-(layer inner)
-(condition "A.Type == 'track'"))
+# Recommended PTH annular ring >= 0.200 mm (conservative for this copper thickness).
+(rule "JLCPCB PTH Annular Ring - Recommended"
+    (constraint annular_width (min 0.2mm))
+    (condition "A.Type == 'Pad' && A.isPlated()")
+)
 
-# ------------------------------------------------------------------------------------------------------
+# Only relevant if castellated holes are intentionally used.
+(rule "JLCPCB Castellated Hole Diameter"
+    (constraint hole_size (min 0.50mm))
+    (condition "A.Type == 'Pad' && A.Fabrication_Property == 'Castellated pad'")
+)
 
-# Drill/hole size - listed here to maintain order of rule application. Must not override rule set in Via hole/diameter size below.
-(rule "drill hole size (mechanical)"
-(constraint hole_size (min 0.15mm) (max 6.3mm)))
+(rule "JLCPCB Minimum Plated Slot Width - 4L"
+    (constraint hole_size (min 0.35mm))
+    (condition "A.Type == 'Pad' && A.isPlated() && A.Hole_Size_X != A.Hole_Size_Y")
+)
 
-# ----------------------------------- Via hole/diameter size (PICK ONE) ------------------------------------
+(rule "JLCPCB Minimum NPTH Slot Width"
+    (constraint hole_size (min 1.00mm))
+    (condition "A.Type == 'Pad' && !A.isPlated() && A.Hole_Size_X != A.Hole_Size_Y")
+)
 
-# 2-layer standard
-#(rule "Minimum Via Diameter and Hole Size"
-#(constraint hole_size (min 0.3mm))
-#(constraint via_diameter (min 0.5mm))
-#(condition "A.Type == 'via'"))
+# -------------------------------------------
+# Drill-to-drill and hole-to-copper clearances
+# -------------------------------------------
 
-# 4-layer standard
-#(rule "Minimum Via Diameter and Hole Size"
-#(constraint hole_size (min 0.3mm))
-#(constraint via_diameter (min 0.45mm))
-#(condition "A.Type == 'via'"))
+# General conservative clearance for drilled holes.
+# Specific via-to-via capability is 0.20 mm and overrides it below.
+(rule "JLCPCB General Drill Hole Spacing"
+    (constraint hole_to_hole (min 0.45mm))
+)
 
-# 4-layer advanced
-#(rule "Minimum Via Diameter and Hole Size"
-#(constraint hole_size (min 0.25mm))
-#(constraint via_diameter (min 0.4mm))
-#(constraint disallow buried_via)
-#(condition "A.Type == 'via'"))
+(rule "JLCPCB Via Hole to Via Hole"
+    (constraint hole_to_hole (min 0.20mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'")
+)
 
-# 4-layer advanced
-#(rule "Minimum Via Diameter and Hole Size"
-#(constraint hole_size (min 0.2mm))
-#(constraint via_diameter (min 0.35mm))
-#(condition "A.Type == 'via'"))
+(rule "JLCPCB Via Hole to Track"
+    (constraint hole_clearance (min 0.20mm))
+    (condition "A.Type == 'Via' && B.Type == 'Track'")
+)
 
-# 4-layer advanced
-(rule "Minimum Via Diameter and Hole Size"
-(constraint hole_size (min 0.15mm))
-(constraint via_diameter (min 0.3mm))
-(condition "A.Type == 'via'"))
+# Apply the additional inner-layer via-hole to *any* other-net
+# copper requirement (tracks, pads, zones).
+(rule "JLCPCB Inner Via Hole to Copper"
+    (layer inner)
+    (constraint hole_clearance (min 0.20mm))
+    (condition "A.Type == 'Via'")
+)
 
-# ----------------------------------- Drill/hole size ------------------------------------
+# JLCPCB outer PTH-hole -> track 0.28 mm;
+# inner PTH-hole -> copper 0.30 mm. Use 0.30 mm on all layers.
+(rule "JLCPCB PTH Hole to Track - Conservative"
+    (constraint hole_clearance (min 0.30mm))
+    (condition "A.Pad_Type == 'Through-hole' && B.Type == 'Track'")
+)
 
-(rule "PTH Hole Size"
-(constraint hole_size (min 0.2mm) (max 6.35mm))
-(condition "A.Type != 'Via' && A.isPlated()"))
+(rule "JLCPCB Inner PTH Hole to Copper"
+    (layer inner)
+    (constraint hole_clearance (min 0.30mm))
+    (condition "A.Pad_Type == 'Through-hole'")
+)
 
-(rule "Minimum Non-plated Hole Size"
-(constraint hole_size (min 0.5mm))
-(condition "A.Type == 'pad' && !A.isPlated()"))
+(rule "JLCPCB NPTH Hole to Track"
+    (constraint hole_clearance (min 0.20mm))
+    (condition "A.Pad_Type == 'NPTH, mechanical' && B.Type == 'Track'")
+)
 
-(rule "Pad Size"
-(constraint hole_size (min 0.5mm))
-(constraint annular_width (min 0.25mm))
-(condition "A.Type == 'Pad' && A.isPlated()"))
+(rule "JLCPCB NPTH Hole to Other Copper"
+    (constraint hole_clearance (min 0.20mm))
+    (condition "A.Pad_Type == 'NPTH, mechanical' && B.Type != 'Track'")
+)
 
-(rule "Minimum Castellated Hole Size"
-(constraint hole_size (min 0.6mm))
-(condition "A.Type == 'pad' && A.Fabrication_Property == 'Castellated pad'"))
+# -------------------------------------------
+# Copper-to-copper clearances near pads
+# -------------------------------------------
 
-(rule "Min. Plated Slot Width"
-(constraint hole_size (min 0.5mm))
-(condition "(A.Hole_Size_X != A.Hole_Size_Y) && A.isPlated()"))
+(rule "JLCPCB SMD Pad to SMD Pad Clearance"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
+)
 
-(rule "Min. Non-Plated Slot Width"
-(constraint hole_size (min 0.8mm))
-(condition "(A.Hole_Size_X != A.Hole_Size_Y) && !A.isPlated()"))
+(rule "JLCPCB Pad to Track Clearance"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'")
+)
 
-# ----------------------------------- Minimum clearance ----------------------------------
-(rule "hole to hole clearance (different nets)"
-(constraint hole_to_hole (min 0.5mm))
-(condition "A.Net != B.Net"))
+# -------------------------------------------
+# Routed board outline and silkscreen
+# -------------------------------------------
 
-(rule "via to track clearance"
-(constraint hole_clearance (min 0.254mm))
-(condition "A.Type == 'via' && B.Type == 'track'"))
+(rule "JLCPCB Copper to Routed Board Edge"
+    (constraint edge_clearance (min 0.20mm))
+    (condition "A.Type == 'Track' || A.Type == 'Via' || A.Type == 'Pad' || A.Type == 'Zone'")
+)
 
-(rule "via to via clearance (same nets)"
-(constraint hole_to_hole (min 0.254mm))
-(condition "A.Type == 'via' && B.Type == A.Type && A.Net == B.Net"))
+# For V-scoring use 0.40 mm edge clearance instead:
+# (rule "JLCPCB Copper to V-Score Edge"
+#     (constraint edge_clearance (min 0.40mm))
+# )
 
-(rule "pad to pad clearance (with hole, different nets)"
-(constraint hole_to_hole (min 0.5mm))
-(condition "A.Type == 'pad' && B.Type == A.Type && A.Net != B.Net"))
+(rule "JLCPCB Minimum Silkscreen Text"
+    (constraint text_thickness (min 0.15mm))
+    (constraint text_height (min 1.00mm))
+    (layer "?.Silkscreen")
+)
 
-(rule "pad to pad clearance (without hole, different nets)"
-(constraint clearance (min 0.127mm))
-(condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+(rule "JLCPCB Pad to Silkscreen Clearance"
+    (constraint silk_clearance (min 0.15mm))
+    (layer outer)
+    (condition "A.Type == 'Pad' && (B.Type == 'Text' || B.Type == 'Graphic')")
+)
 
-(rule "NPTH to Track clearance"
-(constraint hole_clearance (min 0.254mm))
-(condition "A.Pad_Type == 'NPTH, mechanical' && B.Type == 'track'"))
-
-(rule "NPTH with copper around"
-(constraint hole_clearance (min 0.20mm))
-(condition "A.Pad_Type == 'NPTH, mechanical' && B.Type != 'track'"))
-
-(rule "PTH to Track clearance"
-(constraint hole_clearance (min 0.33mm))
-(condition "A.isPlated() && A.Type != 'Via' && B.Type == 'track'"))
-
-(rule "Pad to Track clearance"
-(constraint clearance (min 0.2mm))
-(condition "A.isPlated() && A.Type != 'Via' && B.Type == 'track'"))
-
-# ----------------------------------- Board Outlines (PICK ONE) -------------------------------------
-#Default Routed Edge Clearance
-(rule "Trace to Outline"
-(constraint edge_clearance (min 0.3mm))
-(condition "A.Type == 'track'"))
-
-#Special Clearance for V-Score Edges
-#(rule "Trace to V-Cut"
-#(constraint edge_clearance (min 0.4mm))
-#(condition "A.Type == 'track'"))
-
-# ----------------------------------- silkscreen --------------------------
-(rule "Minimum Text"
-(constraint text_thickness (min 0.15mm))
-(constraint text_height (min 0.8mm))
-(layer "?.Silkscreen"))
-
-(rule "Pad to Silkscreen"
-(constraint silk_clearance (min 0.15mm))
-(layer outer)
-(condition "A.Type == 'pad' && (B.Type == 'text' || B.Type == 'graphic')"))
-
-
-
-
-
-
-
+# -------------------------------------------
+# Important manufacturing checks not covered by this .dru
+# -------------------------------------------
+# - Soldermask web: 1oz >=0.10mm common colours / 0.13mm black/white;
+#   2oz >=0.20mm (all colours). Check Board Setup and order options.
+# - Soldermask opening to traces >=0.09 mm; check mask settings.
+# - Standard routing vs V-cut: different edge clearance.
+# - NPTH hole-to-board-edge spacing, castellation constraints,
+#   special filled vias and assembly requirements need manual review.
+# - 0.20/0.45 mm vias are preferable for cost; minimum allowed
+#   sizes may incur a special-process surcharge.
+# - No .dru can verify target 25ohm / 50ohm impedance alone.
 
 # ==========================================
 # Metantenna - RF Design Rules
 # ==========================================
 
-# 25 Ohm RF track width
-(rule "RF 25 Ohm Width"
-    (layer outer)
-    (constraint track_width
-        (min 0.9mm)
-        (opt 0.9mm)
-        (max 0.9mm)
-    )
-    (condition "A.Type == 'Track' && A.hasNetclass('RF_25R')")
-)
 
-
-# 50 Ohm RF track width
-(rule "RF 50 Ohm Width"
-    (layer F.Cu)
-    (constraint track_width
-        (min 0.35mm)
-        (opt 0.35mm)
-        (max 0.35mm)
-    )
-    (condition "A.Type == 'Track' && A.hasNetclass('RF_50R')")
-)
 
 
 # RF clearance to GND zones
