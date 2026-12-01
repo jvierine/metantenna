@@ -7,3 +7,11 @@ __pycache__/
 target/
 .latex-cache/
 validation/
+
+
+# KiCad automatic history
+**/.history/
+
+# KiCad local files
+*.kicad_prl
+*.lck

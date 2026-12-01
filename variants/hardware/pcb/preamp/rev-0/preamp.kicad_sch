@@ -3543,7 +3543,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/low_noise_amplifier.kicad_sch"
+		(property "Sheetfile" "sheets/low_noise_amplifier.kicad_sch"
 			(at 292.1 255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3626,7 +3626,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/low_noise_amplifier.kicad_sch"
+		(property "Sheetfile" "sheets/low_noise_amplifier.kicad_sch"
 			(at 292.1 140.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3709,7 +3709,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/high_pass_filter.kicad_sch"
+		(property "Sheetfile" "sheets/high_pass_filter.kicad_sch"
 			(at 190.5 140.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3780,7 +3780,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/attenuator.kicad_sch"
+		(property "Sheetfile" "sheets/attenuator.kicad_sch"
 			(at 342.9 140.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3851,7 +3851,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/low_dropout_regulator.kicad_sch"
+		(property "Sheetfile" "sheets/low_dropout_regulator.kicad_sch"
 			(at 292.1 216.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3922,7 +3922,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/low_dropout_regulator.kicad_sch"
+		(property "Sheetfile" "sheets/low_dropout_regulator.kicad_sch"
 			(at 292.1 178.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3993,7 +3993,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/balun.kicad_sch"
+		(property "Sheetfile" "sheets/balun.kicad_sch"
 			(at 139.7 255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4076,7 +4076,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/bias_tee.kicad_sch"
+		(property "Sheetfile" "sheets/bias_tee.kicad_sch"
 			(at 393.7 255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4159,7 +4159,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/attenuator.kicad_sch"
+		(property "Sheetfile" "sheets/attenuator.kicad_sch"
 			(at 342.9 255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4230,7 +4230,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/bias_tee.kicad_sch"
+		(property "Sheetfile" "sheets/bias_tee.kicad_sch"
 			(at 393.7 140.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4313,7 +4313,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/low_pass_filter.kicad_sch"
+		(property "Sheetfile" "sheets/low_pass_filter.kicad_sch"
 			(at 241.3 255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4384,7 +4384,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/high_pass_filter.kicad_sch"
+		(property "Sheetfile" "sheets/high_pass_filter.kicad_sch"
 			(at 190.5 255 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4455,7 +4455,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/low_pass_filter.kicad_sch"
+		(property "Sheetfile" "sheets/low_pass_filter.kicad_sch"
 			(at 241.3 140.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4526,7 +4526,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "preamp_sheets/balun.kicad_sch"
+		(property "Sheetfile" "sheets/balun.kicad_sch"
 			(at 139.7 140.7 0)
 			(show_name no)
 			(do_not_autoplace no)
