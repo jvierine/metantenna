@@ -961,7 +961,7 @@
 		(dnp no)
 		(uuid "6a038e6c-9b59-54d5-8189-48ec2a25c284")
 		(property "Reference" "R102"
-			(at 128.27 105.41 0)
+			(at 128.27 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -972,7 +972,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 128.27 107.95 0)
+			(at 128.27 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -993,7 +993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706502695227392-C17514.pdf?response-content-disposition=attachment%3B%20filename%3DC17514.pdf%3B%20filename%2A%3DUTF-8%27%27C17514.pdf&x-oss-date=20261201T142740Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a51a1a0c005ac7fc4106e910ec0477f46109e97b855ef7757718edf50d3c5d6d"
 			(at 127 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1004,8 +1004,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 128.27 105.4099 0)
+		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor"
+			(at 114.3 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1027,6 +1027,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 127 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 127 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17514"
+			(at 127 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1346d4a2-f308-4882-bd6e-6e23982ce11b")
 		)
@@ -1038,10 +1071,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/6658eb3d-739f-5a78-b26a-1f4b99ef8815"
 					(reference "R202")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
 					(reference "R102")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -1142,7 +1181,7 @@
 		(dnp no)
 		(uuid "8273c17f-570a-5e08-86e3-c35496f8c91d")
 		(property "Reference" "R101"
-			(at 128.27 92.71 0)
+			(at 128.27 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1153,7 +1192,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 128.27 95.25 0)
+			(at 128.27 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1174,7 +1213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706502695227392-C17514.pdf?response-content-disposition=attachment%3B%20filename%3DC17514.pdf%3B%20filename%2A%3DUTF-8%27%27C17514.pdf&x-oss-date=20261201T142740Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a51a1a0c005ac7fc4106e910ec0477f46109e97b855ef7757718edf50d3c5d6d"
 			(at 127 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1185,8 +1224,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 125.73 97.7901 0)
+		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor"
+			(at 114.3 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1194,7 +1233,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "MPN" "0805W8F1004T5E"
@@ -1205,6 +1244,39 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 127 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 127 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17514"
+			(at 127 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1219,10 +1291,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/6658eb3d-739f-5a78-b26a-1f4b99ef8815"
 					(reference "R201")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
 					(reference "R101")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -1355,7 +1433,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "ADT1-1+"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588911453680381952-C2683432.pdf?response-content-disposition=attachment%3B%20filename%3DC2683432.pdf%3B%20filename%2A%3DUTF-8%27%27C2683432.pdf&x-oss-date=20261201T143934Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5fdb386287bbd07ad5d4d2e2bc2dab443e4b6b92c84c1ed0c79a093f45a4694e"
 			(at 132.08 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1367,7 +1445,52 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "-20℃~+85℃ 0.1dB 150kHz~400MHz 22dB 50Ω:50Ω 5° SMD-6P,7.9x5.6mm Balun ROHS"
+			(at 114.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ADT1-1+"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2683432"
 			(at 132.08 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1401,10 +1524,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/6658eb3d-739f-5a78-b26a-1f4b99ef8815"
 					(reference "T201")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
 					(reference "T101")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)

@@ -559,7 +559,7 @@
 		(dnp no)
 		(uuid "1867b721-deb8-5b37-b450-b3d7c9984c5a")
 		(property "Reference" "C101"
-			(at 114.3 67.31 90)
+			(at 114.3 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -569,7 +569,7 @@
 			)
 		)
 		(property "Value" "160p"
-			(at 114.3 69.85 90)
+			(at 114.3 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -589,7 +589,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590354537619369984-C3855642.pdf?response-content-disposition=attachment%3B%20filename%3DC3855642.pdf%3B%20filename%2A%3DUTF-8%27%27C3855642.pdf&x-oss-date=20261201T143202Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c1504632c9c5403e73cf293d9ee209c835268aba6c8970779df9df8ba3be6bac"
 			(at 114.3 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -600,8 +600,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 114.3 76.2 0)
+		(property "Description" "160pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 88.9 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -609,6 +609,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "MPN" "0805N161J500CT"
@@ -619,6 +620,39 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Tech Corp"
+			(at 114.3 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 114.3 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C3855642"
+			(at 114.3 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -633,10 +667,18 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/320e01dc-42f8-51a0-b4f9-a1ce78fc7926"
 					(reference "C101")
 					(unit 1)
+					(variant
+						(name "Test")
+						(dnp yes)
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/bfbe098a-6761-51d6-84ca-fc695282963d"
 					(reference "C201")
 					(unit 1)
+					(variant
+						(name "Test")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -654,7 +696,7 @@
 		(dnp no)
 		(uuid "209eee60-2991-5d1e-bb1d-e4c353ba4b6b")
 		(property "Reference" "C102"
-			(at 139.7 67.31 90)
+			(at 139.7 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -664,7 +706,7 @@
 			)
 		)
 		(property "Value" "160p"
-			(at 139.7 69.85 90)
+			(at 139.7 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -684,7 +726,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "c1504632c9c5403e73cf293d9ee209c835268aba6c8970779df9df8ba3be6bac"
 			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -695,8 +737,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 139.7 76.2 0)
+		(property "Description" "160pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 88.9 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -704,6 +746,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "MPN" "0805N161J500CT"
@@ -714,6 +757,39 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Tech Corp"
+			(at 139.7 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C3855642"
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -728,10 +804,24 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/320e01dc-42f8-51a0-b4f9-a1ce78fc7926"
 					(reference "C102")
 					(unit 1)
+					(variant
+						(name "Test")
+						(field
+							(name "Value")
+							(value "260p")
+						)
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/bfbe098a-6761-51d6-84ca-fc695282963d"
 					(reference "C202")
 					(unit 1)
+					(variant
+						(name "Test")
+						(field
+							(name "Value")
+							(value "260p")
+						)
+					)
 				)
 			)
 		)
@@ -831,7 +921,7 @@
 		(dnp no)
 		(uuid "d94779cc-d756-5c29-9808-537244a4ff2f")
 		(property "Reference" "L101"
-			(at 128.27 86.36 0)
+			(at 128.27 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -842,7 +932,7 @@
 			)
 		)
 		(property "Value" "220n"
-			(at 128.27 88.9 0)
+			(at 128.27 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -863,7 +953,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808098568246771712-C56333394.pdf?response-content-disposition=attachment%3B%20filename%3DC56333394.pdf%3B%20filename%2A%3DUTF-8%27%27C56333394.pdf&x-oss-date=20261202T120328Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6L2ee3Nh4cQ4reuNUCEjHoQPbxbpKzsozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qcoWgFoK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlU%2FcWUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIvesliaKWD5sagAGoLOn2FqyDHuC0ePlmDIbOt6%2FuO29Rb1FT9zYZ3WF%2Fbc%2FrBHwKYzTRzG06z4si5hqYJITzWMoN9aB6FnPUJ1PARM3mrdEX%2FCKV6lBfrsXzpt%2Fg34INJtM5trHl8auli9D2vg2550kuSQn8EACtfWZCjz413vT5yyM4Dwm7GqEeByAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaC2WyjX1UuE7f5hzE13wKiGA%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0a41a5f33c4fcf574153c7e347441a3f1574144ff90fcabc6b6285906ef5cf54"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -874,8 +964,8 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
-			(at 127 88.9 0)
+		(property "Description" "220nH 400mA 50@250MHz 700mΩ 820MHz Wire-wound chip inductor ±2% 0805 Inductors (SMD) ROHS"
+			(at 88.9 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -883,6 +973,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "MPN" "0805HP-221XGRC"
@@ -893,6 +984,39 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C56333394"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -907,10 +1031,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/320e01dc-42f8-51a0-b4f9-a1ce78fc7926"
 					(reference "L101")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/bfbe098a-6761-51d6-84ca-fc695282963d"
 					(reference "L201")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)

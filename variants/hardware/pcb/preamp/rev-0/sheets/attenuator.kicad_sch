@@ -424,7 +424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755566373655592960-C114529.pdf?response-content-disposition=attachment%3B%20filename%3DC114529.pdf%3B%20filename%2A%3DUTF-8%27%27C114529.pdf&x-oss-date=20261202T103512Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=64a830bba043e675381e086911b8431cedc2c33826da70c5826503442f60c03c"
 			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -435,7 +435,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 151.13 91.4401 0)
 			(hide yes)
 			(show_name no)
@@ -458,6 +458,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C114529"
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f0136b37-6c15-4302-98d8-54ce8b3e4c47")
 		)
@@ -469,10 +502,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4345f6dd-4c9b-58e0-b2d8-6c1540beac71"
 					(reference "R105")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a055415c-ddc3-55ee-866d-12ecc76054ae"
 					(reference "R205")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -522,7 +561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755566373655592960-C114529.pdf?response-content-disposition=attachment%3B%20filename%3DC114529.pdf%3B%20filename%2A%3DUTF-8%27%27C114529.pdf&x-oss-date=20261202T103512Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=64a830bba043e675381e086911b8431cedc2c33826da70c5826503442f60c03c"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -533,7 +572,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 125.73 91.4401 0)
 			(hide yes)
 			(show_name no)
@@ -556,6 +595,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C114529"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f81bbe2f-fcf8-44d8-9660-558c062d24dd")
 		)
@@ -567,10 +639,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4345f6dd-4c9b-58e0-b2d8-6c1540beac71"
 					(reference "R103")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a055415c-ddc3-55ee-866d-12ecc76054ae"
 					(reference "R203")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -700,7 +778,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755568293149593600-C137583.pdf?response-content-disposition=attachment%3B%20filename%3DC137583.pdf%3B%20filename%2A%3DUTF-8%27%27C137583.pdf&x-oss-date=20261202T103614Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a5d9c2abdbf35c56408b3fe22af6c0f44066675d6270a624b3e226bd76c41c03"
 			(at 139.7 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -711,7 +789,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 18Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 142.2401 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -734,6 +812,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 139.7 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C137583"
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6b8f60d2-e109-47b3-9bd2-63abd8cfed65")
 		)
@@ -745,10 +856,16 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4345f6dd-4c9b-58e0-b2d8-6c1540beac71"
 					(reference "R104")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a055415c-ddc3-55ee-866d-12ecc76054ae"
 					(reference "R204")
 					(unit 1)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
