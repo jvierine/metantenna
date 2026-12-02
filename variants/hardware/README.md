@@ -17,4 +17,4 @@ KiCad ERC, DRC, and schematic parity passed. The X output runs on the back coppe
 
 [Manufacturing package](manufacturing/vhf_jlc_sourcing_QUOTATION.zip) · [End-to-end model results](simulation/end_to_end_results.json)
 
-[KiCad board](hardware/preamp.kicad_pcb) · [Printable base](mechanical/stl/base.stl) · [Symmetric hood](mechanical/stl/rain_hood.stl)
+[KiCad board](pcb/preamp/rev-0/preamp.kicad_pcb) · [Printable base](mechanical/stl/base.stl) · [Symmetric hood](mechanical/stl/rain_hood.stl)
