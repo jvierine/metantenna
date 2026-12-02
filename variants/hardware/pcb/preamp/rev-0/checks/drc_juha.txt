@@ -1,0 +1,482 @@
+** Drc report for preamp.kicad_pcb **
+** Created on 2026-12-02T20:49:50 **
+** Report includes: Errors, Warnings **
+
+** Found 73 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(177.0500 mm, 88.2500 mm): Footprint C205
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(127.0000 mm, 129.7750 mm): Footprint C110
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(190.7500 mm, 55.2500 mm): Footprint M2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.0000 mm, 80.0000 mm): Footprint C102
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(179.0750 mm, 112.2500 mm): Footprint L205
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(111.0000 mm, 112.7500 mm): Footprint R108
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_Coaxial'
+    Local override; warning
+    @(155.5000 mm, 105.5000 mm): Footprint J202
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(178.0000 mm, 85.5000 mm): Footprint C204
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(171.2500 mm, 132.4500 mm): Footprint C211
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(143.2500 mm, 86.2500 mm): Footprint R101
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(180.0000 mm, 132.9750 mm): Footprint C212
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(124.7500 mm, 130.3000 mm): Footprint C111
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.9500 mm, 93.7500 mm): Footprint C107
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.0000 mm, 91.0000 mm): Footprint C106
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(116.0000 mm, 85.5000 mm): Footprint L102
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(105.2500 mm, 140.7500 mm): Footprint M4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(178.0000 mm, 91.0000 mm): Footprint C206
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.0000 mm, 104.0000 mm): Footprint C115
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(124.7500 mm, 134.4500 mm): Footprint C113
+[lib_footprint_issues]: The current configuration does not include the footprint library 'RF_Mini-Circuits'
+    Local override; warning
+    @(138.0000 mm, 88.0000 mm): Footprint T101
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(159.7500 mm, 93.2500 mm): Footprint R201
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(167.7500 mm, 119.5875 mm): Footprint R205
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(164.2500 mm, 120.5000 mm): Footprint C209
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(180.5000 mm, 129.5000 mm): Footprint R206
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(161.0000 mm, 121.5750 mm): Footprint L204
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(143.2500 mm, 89.7500 mm): Footprint R102
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(188.0000 mm, 98.0000 mm): Footprint H3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.9500 mm, 82.7500 mm): Footprint C103
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(122.7500 mm, 119.5875 mm): Footprint R103
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(180.5000 mm, 127.5000 mm): Footprint R207
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.0000 mm, 74.5000 mm): Footprint C101
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(109.0000 mm, 115.7500 mm): Footprint C114
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(135.0000 mm, 121.5750 mm): Footprint L104
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(131.7500 mm, 120.5000 mm): Footprint C109
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(156.2500 mm, 93.2500 mm): Footprint R202
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(108.0000 mm, 98.0000 mm): Footprint H4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(180.0000 mm, 91.0000 mm): Footprint L203
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(178.0000 mm, 80.0000 mm): Footprint C202
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(115.5000 mm, 135.2500 mm): Footprint R107
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(116.9250 mm, 112.2500 mm): Footprint L105
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(115.5000 mm, 133.2500 mm): Footprint R106
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(148.0000 mm, 58.0000 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(178.0000 mm, 74.5000 mm): Footprint C201
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(169.0000 mm, 132.9750 mm): Footprint C210
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(179.9500 mm, 108.2500 mm): Footprint U201
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(187.0000 mm, 115.7500 mm): Footprint C214
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_Coaxial'
+    Local override; warning
+    @(140.5000 mm, 105.5000 mm): Footprint J102
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(185.0000 mm, 112.7500 mm): Footprint R208
+[lib_footprint_issues]: The current configuration does not include the footprint library 'RF_Mini-Circuits'
+    Local override; warning
+    @(158.0000 mm, 88.0000 mm): Footprint T201
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(178.0000 mm, 115.5000 mm): Footprint C208
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(171.2500 mm, 128.3000 mm): Footprint C213
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.0000 mm, 115.5000 mm): Footprint C108
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.9500 mm, 88.2500 mm): Footprint C105
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(118.0000 mm, 85.5000 mm): Footprint C104
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(119.0625 mm, 77.2500 mm): Footprint L101
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(148.0000 mm, 138.0000 mm): Footprint H2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(105.2500 mm, 55.2500 mm): Footprint M1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_SO'
+    Local override; warning
+    @(175.5000 mm, 129.7500 mm): Footprint U202
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(178.0000 mm, 104.0000 mm): Footprint C215
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_SO'
+    Local override; warning
+    @(120.5000 mm, 133.0000 mm): Footprint U102
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(116.0000 mm, 129.7750 mm): Footprint C112
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(161.0000 mm, 125.2500 mm): Footprint R209
+[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'
+    Local override; warning
+    @(190.7500 mm, 140.7500 mm): Footprint M3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(170.5000 mm, 120.5000 mm): Footprint R204
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(173.2500 mm, 119.5875 mm): Footprint R203
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(177.0500 mm, 82.7500 mm): Footprint C203
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    Local override; warning
+    @(177.0500 mm, 93.7500 mm): Footprint C207
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(128.2500 mm, 119.5875 mm): Footprint R105
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(119.9500 mm, 108.2500 mm): Footprint U101
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(180.0000 mm, 85.5000 mm): Footprint L202
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(176.9375 mm, 77.2500 mm): Footprint L201
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    Local override; warning
+    @(125.5000 mm, 120.5000 mm): Footprint R104
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    Local override; warning
+    @(116.0000 mm, 91.0000 mm): Footprint L103
+
+** Found 0 unconnected pads **
+
+** Found 81 Footprint errors **
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(148.0000 mm, 58.0000 mm): Footprint H1
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(148.0000 mm, 138.0000 mm): Footprint H2
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(188.0000 mm, 98.0000 mm): Footprint H3
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(108.0000 mm, 98.0000 mm): Footprint H4
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(140.5000 mm, 105.5000 mm): Footprint J102
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(155.5000 mm, 105.5000 mm): Footprint J202
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(105.2500 mm, 55.2500 mm): Footprint M1
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(190.7500 mm, 55.2500 mm): Footprint M2
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(190.7500 mm, 140.7500 mm): Footprint M3
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(105.2500 mm, 140.7500 mm): Footprint M4
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(161.0000 mm, 125.2500 mm): Footprint R209
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(143.2500 mm, 86.2500 mm): Footprint R101
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(143.2500 mm, 89.7500 mm): Footprint R102
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(138.0000 mm, 88.0000 mm): Footprint T101
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.0000 mm, 74.5000 mm): Footprint C101
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.0000 mm, 80.0000 mm): Footprint C102
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(119.0625 mm, 77.2500 mm): Footprint L101
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.9500 mm, 82.7500 mm): Footprint C103
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.0000 mm, 85.5000 mm): Footprint C104
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.9500 mm, 88.2500 mm): Footprint C105
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.0000 mm, 91.0000 mm): Footprint C106
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.9500 mm, 93.7500 mm): Footprint C107
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(116.0000 mm, 85.5000 mm): Footprint L102
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(116.0000 mm, 91.0000 mm): Footprint L103
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.0000 mm, 115.5000 mm): Footprint C108
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(109.0000 mm, 115.7500 mm): Footprint C114
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(118.0000 mm, 104.0000 mm): Footprint C115
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(116.9250 mm, 112.2500 mm): Footprint L105
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(111.0000 mm, 112.7500 mm): Footprint R108
+[footprint_symbol_mismatch]: Value (U101) doesn't match symbol value (GALI-74)
+    Local override; warning
+    @(119.9500 mm, 108.2500 mm): Footprint U101
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(119.9500 mm, 108.2500 mm): Footprint U101
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(122.7500 mm, 119.5875 mm): Footprint R103
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(125.5000 mm, 120.5000 mm): Footprint R104
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(128.2500 mm, 119.5875 mm): Footprint R105
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(131.7500 mm, 120.5000 mm): Footprint C109
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(135.0000 mm, 121.5750 mm): Footprint L104
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(127.0000 mm, 129.7750 mm): Footprint C110
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(124.7500 mm, 130.3000 mm): Footprint C111
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(116.0000 mm, 129.7750 mm): Footprint C112
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'GRM21BR71H103KA01L', Schematic: 'GRM2195C1H103JA01D')
+    Local override; warning
+    @(124.7500 mm, 134.4500 mm): Footprint C113
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(115.5000 mm, 133.2500 mm): Footprint R106
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(115.5000 mm, 135.2500 mm): Footprint R107
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(120.5000 mm, 133.0000 mm): Footprint U102
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(120.5000 mm, 133.0000 mm): Pad 9 [GND] of U102 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(120.5000 mm, 133.0000 mm): Pad 9 [GND] of U102 on B.Cu
+[net_conflict]: No pad found for pin EP (GND) in schematic
+    Local override; warning
+    @(120.5000 mm, 133.0000 mm): Footprint U102
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(159.7500 mm, 93.2500 mm): Footprint R201
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(156.2500 mm, 93.2500 mm): Footprint R202
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(158.0000 mm, 88.0000 mm): Footprint T201
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(178.0000 mm, 74.5000 mm): Footprint C201
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(178.0000 mm, 80.0000 mm): Footprint C202
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(176.9375 mm, 77.2500 mm): Footprint L201
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(177.0500 mm, 82.7500 mm): Footprint C203
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(178.0000 mm, 85.5000 mm): Footprint C204
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(177.0500 mm, 88.2500 mm): Footprint C205
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(178.0000 mm, 91.0000 mm): Footprint C206
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(177.0500 mm, 93.7500 mm): Footprint C207
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(180.0000 mm, 85.5000 mm): Footprint L202
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(180.0000 mm, 91.0000 mm): Footprint L203
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(178.0000 mm, 115.5000 mm): Footprint C208
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(187.0000 mm, 115.7500 mm): Footprint C214
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(178.0000 mm, 104.0000 mm): Footprint C215
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(179.0750 mm, 112.2500 mm): Footprint L205
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(185.0000 mm, 112.7500 mm): Footprint R208
+[footprint_symbol_mismatch]: Value (U201) doesn't match symbol value (GALI-74)
+    Local override; warning
+    @(179.9500 mm, 108.2500 mm): Footprint U201
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(179.9500 mm, 108.2500 mm): Footprint U201
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(173.2500 mm, 119.5875 mm): Footprint R203
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(170.5000 mm, 120.5000 mm): Footprint R204
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(167.7500 mm, 119.5875 mm): Footprint R205
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(164.2500 mm, 120.5000 mm): Footprint C209
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(161.0000 mm, 121.5750 mm): Footprint L204
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(169.0000 mm, 132.9750 mm): Footprint C210
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(171.2500 mm, 132.4500 mm): Footprint C211
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(180.0000 mm, 132.9750 mm): Footprint C212
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'GRM21BR71H103KA01L', Schematic: 'GRM2195C1H103JA01D')
+    Local override; warning
+    @(171.2500 mm, 128.3000 mm): Footprint C213
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(180.5000 mm, 129.5000 mm): Footprint R206
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(180.5000 mm, 127.5000 mm): Footprint R207
+[footprint_symbol_field_mismatch]: Missing symbol field 'Manufacturer' in footprint
+    Local override; warning
+    @(175.5000 mm, 129.7500 mm): Footprint U202
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(175.5000 mm, 129.7500 mm): Pad 9 [GND] of U202 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(175.5000 mm, 129.7500 mm): Pad 9 [GND] of U202 on B.Cu
+[net_conflict]: No pad found for pin EP (GND) in schematic
+    Local override; warning
+    @(175.5000 mm, 129.7500 mm): Footprint U202
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Solder mask aperture bridges items with different nets
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+    - Footprint doesn't match copy in library
+
+** End of Report **
