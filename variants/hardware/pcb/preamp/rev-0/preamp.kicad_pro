@@ -597,7 +597,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "manufacturing/jlcpcb/bom/preamp-jlcpcb.csv",
+    "bom_export_filename": "manufacturing/jlcpcb/bom/variant-0/preamp-jlcpcb.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
