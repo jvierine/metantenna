@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "metantenna") (type "KiCad") (uri "${KIPRJMOD}/../../biastee/rev-0/metantenna.pretty") (options "") (descr "SURTR bias-tee footprints")))
