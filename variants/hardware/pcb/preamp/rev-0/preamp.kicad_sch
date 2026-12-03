@@ -4,6 +4,16 @@
 	(generator_version "10.0")
 	(uuid "8e097e4f-25a0-5681-9e2a-0cbbe61efaf5")
 	(paper "A2")
+	(title_block
+		(title "Dual-Polarization Antenna Preamp")
+		(date "2026-12-03")
+		(rev "0")
+		(company "UiT/IAP")
+		(comment 1 "Project: Metantenna")
+		(comment 2 "Designed by: J. Vierinen, N. Pfeffer")
+		(comment 3 "Status: Development")
+		(comment 4 "Document: Schematic")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_Coaxial"
 			(pin_names
@@ -1595,7 +1605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8562006748392685568-C17414.pdf?response-content-disposition=attachment%3B%20filename%3DC17414.pdf%3B%20filename%2A%3DUTF-8%27%27C17414.pdf&x-oss-date=20261202T104746Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f129f69a88b091272289a0c2a3083248d28685c62a87598d2f96a00e7e9d4212"
+		(property "Datasheet" "file://${KIPRJMOD}/components/C17414.pdf"
 			(at 387.35 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -1804,7 +1814,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590909002400686080-C5723187.pdf?response-content-disposition=attachment%3B%20filename%3DC5723187.pdf%3B%20filename%2A%3DUTF-8%27%27C5723187.pdf&x-oss-date=20261202T104827Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c40978d14ddd071a38990734b610b9cee1c40ec244c5beb8da99264523a756ea"
+		(property "Datasheet" "file://${KIPRJMOD}/components/C5723187.pdf"
 			(at 444.5 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -3194,7 +3204,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590909002400686080-C5723187.pdf?response-content-disposition=attachment%3B%20filename%3DC5723187.pdf%3B%20filename%2A%3DUTF-8%27%27C5723187.pdf&x-oss-date=20261202T104827Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c40978d14ddd071a38990734b610b9cee1c40ec244c5beb8da99264523a756ea"
+		(property "Datasheet" "file://${KIPRJMOD}/components/C5723187.pdf"
 			(at 444.5 127 0)
 			(hide yes)
 			(show_name no)
