@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.89,
-          "width": 1.57
+          "height": 1.8,
+          "width": 2.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -1088,7 +1088,7 @@
         "uuid": "8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
       }
     ],
-    "used_designators": "TR1,U1-2,U103,H1-8,T1-2,T102,J1,J103,C116-119,D105-106,R109-110,R209,L106,#PWR1-44,#FLG2-3",
+    "used_designators": "TR1,U1-2,U103,H1-8,T1-2,T102,J1,J103,C116-119,C216-217,D1-4,D103-107,R109-110,R209,L106,#PWR1-54,#FLG2-3",
     "variants": [
       {
         "name": "Test"

@@ -465,6 +465,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -722,22 +888,34 @@
 		)
 	)
 	(junction
-		(at 127 101.6)
+		(at 127 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "234c2a34-b5a6-4973-a650-0817244d0b44")
+		(uuid "28e85ed5-05c2-4ab1-a46b-e631397c4248")
+	)
+	(junction
+		(at 114.3 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31f08287-1fa7-4643-8ca6-274d9dc96233")
 	)
 	(junction
 		(at 127 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "75e25c7c-01ba-5ccf-b0b2-972d616b7cdf")
+		(uuid "708eecd9-9717-41fc-9f08-290a17a5bcfb")
 	)
 	(junction
-		(at 127 88.9)
+		(at 114.3 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f075382d-db63-572c-98c1-830dfe9044a1")
+		(uuid "d449de38-34ad-4d31-97eb-6a22e33d53ee")
+	)
+	(junction
+		(at 127 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f51dfd01-d097-4263-8f41-5e0996d2f60a")
 	)
 	(wire
 		(pts
@@ -751,16 +929,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 101.6) (xy 127 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d9c33c7-323c-4a4d-9023-9d68e52fff90")
-	)
-	(wire
-		(pts
 			(xy 139.7 88.9) (xy 139.7 99.06)
 		)
 		(stroke
@@ -771,7 +939,37 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 114.3) (xy 127 114.3)
+			(xy 127 101.6) (xy 129.54 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ce75899-8917-4a3e-81ca-28b211517c75")
+	)
+	(wire
+		(pts
+			(xy 114.3 88.9) (xy 127 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ced9802-7296-4820-a0d8-b31c959327c0")
+	)
+	(wire
+		(pts
+			(xy 127 101.6) (xy 127 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ecb6a6-690f-4da2-ba94-f3aa3c192fc4")
+	)
+	(wire
+		(pts
+			(xy 101.6 114.3) (xy 114.3 114.3)
 		)
 		(stroke
 			(width 0)
@@ -821,6 +1019,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 105.41) (xy 114.3 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9861b7cd-0e1f-41d5-a203-45f67dd83b99")
+	)
+	(wire
+		(pts
 			(xy 139.7 104.14) (xy 139.7 114.3)
 		)
 		(stroke
@@ -848,16 +1056,6 @@
 			(type default)
 		)
 		(uuid "bced7193-bfaf-5edc-9de1-9502afe3fbd3")
-	)
-	(wire
-		(pts
-			(xy 127 101.6) (xy 127 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c15d2079-72f5-4a67-a085-642ccd94b863")
 	)
 	(wire
 		(pts
@@ -891,7 +1089,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 88.9) (xy 127 88.9)
+			(xy 101.6 88.9) (xy 114.3 88.9)
 		)
 		(stroke
 			(width 0)
@@ -911,6 +1109,26 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 88.9) (xy 114.3 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e370b32f-3f9b-498e-915e-f57d5183b15e")
+	)
+	(wire
+		(pts
+			(xy 114.3 114.3) (xy 127 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c1bcea-36b3-458e-a475-fb615b70ad23")
+	)
+	(wire
+		(pts
 			(xy 165.1 88.9) (xy 177.8 88.9)
 		)
 		(stroke
@@ -921,7 +1139,7 @@
 	)
 	(hierarchical_label "RF_IN_P"
 		(shape input)
-		(at 114.3 88.9 180)
+		(at 101.6 88.9 180)
 		(effects
 			(font
 				(size 1 1)
@@ -934,7 +1152,7 @@
 	)
 	(hierarchical_label "RF_IN_N"
 		(shape input)
-		(at 114.3 114.3 180)
+		(at 101.6 114.3 180)
 		(effects
 			(font
 				(size 1 1)
@@ -1097,7 +1315,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 115.57 101.6 270)
+		(at 129.54 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1108,7 +1326,7 @@
 		(fields_autoplaced yes)
 		(uuid "7544bcdb-fb0a-4df6-a5bc-516ebf8399f6")
 		(property "Reference" "#PWR05"
-			(at 109.22 101.6 0)
+			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1119,7 +1337,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 101.5999 90)
+			(at 133.35 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1130,7 +1348,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 101.6 0)
+			(at 129.54 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1141,7 +1359,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 101.6 0)
+			(at 129.54 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1152,7 +1370,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 115.57 101.6 0)
+			(at 129.54 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1311,6 +1529,136 @@
 					(variant
 						(name "Test")
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 114.3 101.6 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "857e554a-ace2-4598-aae5-c4c541922be2")
+		(property "Reference" "D101"
+			(at 111.76 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TUSD05EB"
+			(at 111.76 102.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "file://${KIPRJMOD}/components/C53514102.pdf"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+125℃ 0.5pF 100W@8/20us 12.9V 1uA 5A@8/20us 5V Bidirectional IEC 61000-4-2 TVS SOD-523 ESD and Surge Protection (TVS/ESD) ROHS"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SPSEMI"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TUSD05EB"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C53514102"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10f12b3f-cea7-4eb7-b489-a5a5f2b69657")
+		)
+		(pin "2"
+			(uuid "97176b3d-3f52-4c44-bc32-75f8d50b0d5f")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/6658eb3d-739f-5a78-b26a-1f4b99ef8815"
+					(reference "D201")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/fc48eb8a-c0a9-5a96-8c2a-48733db79b23"
+					(reference "D101")
+					(unit 1)
 				)
 			)
 		)

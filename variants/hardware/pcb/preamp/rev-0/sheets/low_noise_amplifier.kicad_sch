@@ -170,6 +170,221 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky_Dual_Series_AKC_Parallel"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky_Dual_Series_AKC_Parallel"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual Schottky diode, anode/cathode/center"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_Dual_Series_AKC_Parallel_0_1"
+				(circle
+					(center -1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.524) (xy -0.508 -1.27) (xy 0 -1.27) (xy 0 -3.81) (xy 0.508 -3.81) (xy 0.508 -3.556)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy 2.54 2.54) (xy 0 1.27) (xy 0 3.81) (xy 0 3.81) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy -1.27 2.54) (xy -1.27 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.27) (xy 0 -2.54) (xy 2.54 -3.81) (xy 2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.048 3.556) (xy 3.048 3.81) (xy 2.54 3.81) (xy 2.54 1.27) (xy 2.032 1.27) (xy 2.032 1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -758,6 +973,12 @@
 		)
 	)
 	(junction
+		(at 88.9 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73bf7a32-1093-47bc-a7de-71dae5df4ed9")
+	)
+	(junction
 		(at 127 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -768,6 +989,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cca96f8d-bf7c-5e49-a751-22fc1c94b7bb")
+	)
+	(junction
+		(at 88.9 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe78813d-5da2-43fe-9322-908a72b8855e")
 	)
 	(wire
 		(pts
@@ -791,13 +1018,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 101.6) (xy 97.79 101.6)
+			(xy 76.2 101.6) (xy 88.9 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "45ece0e6-198f-5a61-943a-47f3d6269137")
+		(uuid "52ed5402-132b-4c6a-9f12-829a82261861")
 	)
 	(wire
 		(pts
@@ -831,6 +1058,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 101.6) (xy 97.79 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff3ff50-de47-4458-9490-82c51ebad7f2")
+	)
+	(wire
+		(pts
 			(xy 139.7 86.36) (xy 139.7 91.44)
 		)
 		(stroke
@@ -861,6 +1098,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 119.38) (xy 91.44 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8ef39c0-b7aa-4198-8dd7-6470ecfb861f")
+	)
+	(wire
+		(pts
 			(xy 139.7 101.6) (xy 148.59 101.6)
 		)
 		(stroke
@@ -868,6 +1115,16 @@
 			(type default)
 		)
 		(uuid "ae020537-9f75-5855-a785-0b90c3c444d0")
+	)
+	(wire
+		(pts
+			(xy 88.9 119.38) (xy 88.9 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5ed8381-a7f5-4b7b-a64e-65ec30003a1c")
 	)
 	(wire
 		(pts
@@ -899,9 +1156,29 @@
 		)
 		(uuid "da823117-9394-5356-85a2-75357fa64e41")
 	)
+	(wire
+		(pts
+			(xy 88.9 109.22) (xy 88.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eba3bda4-cd66-499c-b9ad-38ee95fc5483")
+	)
+	(wire
+		(pts
+			(xy 86.36 119.38) (xy 88.9 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f22bffbc-37cb-43a4-bbc5-18c7757b5dbd")
+	)
 	(hierarchical_label "RF_IN"
 		(shape input)
-		(at 88.9 101.6 180)
+		(at 76.2 101.6 180)
 		(effects
 			(font
 				(size 1 1)
@@ -937,6 +1214,138 @@
 			(justify left)
 		)
 		(uuid "f320dc01-9175-5ef8-b73f-db5408b86503")
+	)
+	(symbol
+		(lib_id "Device:D_Schottky_Dual_Series_AKC_Parallel")
+		(at 88.9 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01be1173-900f-4ea6-83bc-6e96940b7632")
+		(property "Reference" "D102"
+			(at 93.98 113.3474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAS70-04-7-F"
+			(at 93.98 115.8874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 88.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "file://${KIPRJMOD}/components/C134375.pdf"
+			(at 88.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+125℃ 1 Pair Series Connection 100mA 100nA@50V 1V@15mA 70V 70mA SOT-23 Schottky Diodes ROHS"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAS70-04-7-F"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C134375"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c571816a-d20a-44d3-9069-47a3c09bf1be")
+		)
+		(pin "3"
+			(uuid "9be9a141-eaf6-462c-9502-430500772898")
+		)
+		(pin "2"
+			(uuid "dae0c4fe-6438-4b5e-8543-65a49a3f9b7f")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/191e5f44-40ea-5f3d-afe8-38468cd49753"
+					(reference "D202")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/200d198d-c9d5-5ef8-af31-8bed81787f9b"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1113,7 +1522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53aec494-2415-5916-86a5-48e5458f79e2")
-		(property "Reference" "R108"
+		(property "Reference" "R103"
 			(at 140.97 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1222,14 +1631,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/191e5f44-40ea-5f3d-afe8-38468cd49753"
-					(reference "R208")
+					(reference "R203")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/200d198d-c9d5-5ef8-af31-8bed81787f9b"
-					(reference "R108")
+					(reference "R103")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -1250,7 +1659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67da3ec2-80eb-5ab1-a4eb-2aec60c72ad6")
-		(property "Reference" "C108"
+		(property "Reference" "C110"
 			(at 152.4 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1356,14 +1765,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/191e5f44-40ea-5f3d-afe8-38468cd49753"
-					(reference "C208")
+					(reference "C210")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/200d198d-c9d5-5ef8-af31-8bed81787f9b"
-					(reference "C108")
+					(reference "C110")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -1384,7 +1793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6dc468ec-f2a1-5484-b771-67a64e7431d0")
-		(property "Reference" "C115"
+		(property "Reference" "C108"
 			(at 101.6 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1490,14 +1899,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/191e5f44-40ea-5f3d-afe8-38468cd49753"
-					(reference "C215")
+					(reference "C208")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/200d198d-c9d5-5ef8-af31-8bed81787f9b"
-					(reference "C115")
+					(reference "C108")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -1637,6 +2046,88 @@
 					(variant
 						(name "Test")
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c95ebb24-a95e-4060-aff1-59c011e8a2c9")
+		(property "Reference" "#PWR045"
+			(at 88.9 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a18a37f2-02ae-4e1b-b329-391ef300ec29")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/191e5f44-40ea-5f3d-afe8-38468cd49753"
+					(reference "#PWR046")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/200d198d-c9d5-5ef8-af31-8bed81787f9b"
+					(reference "#PWR045")
+					(unit 1)
 				)
 			)
 		)
@@ -1791,7 +2282,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eba6e207-876e-50a0-a42b-c8abe8c96604")
-		(property "Reference" "C114"
+		(property "Reference" "C109"
 			(at 129.54 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1900,14 +2391,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/191e5f44-40ea-5f3d-afe8-38468cd49753"
-					(reference "C214")
+					(reference "C209")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/200d198d-c9d5-5ef8-af31-8bed81787f9b"
-					(reference "C114")
+					(reference "C109")
 					(unit 1)
 					(variant
 						(name "Test")

@@ -310,6 +310,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:SS14"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SS14"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "40V 1A Schottky Diode, SMA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS14_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS14_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TPS7A4901:TPS7A4901DGNR"
 			(pin_names
 				(offset 0.254)
@@ -745,6 +911,12 @@
 		(uuid "31568c2d-7f07-53e2-b602-f2f105ed4216")
 	)
 	(junction
+		(at 203.2 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43c261c6-4db3-4c55-8bde-73697ff74db4")
+	)
+	(junction
 		(at 88.9 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -754,7 +926,7 @@
 		(at 190.5 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a899080a-3d41-5a24-b68a-043943b81eb9")
+		(uuid "8e4ca0ea-40f6-46e5-82fc-28d84b87c9e1")
 	)
 	(junction
 		(at 177.8 114.3)
@@ -767,6 +939,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4b3fe1c-3faa-5068-aec9-5785e0ba3135")
+	)
+	(junction
+		(at 152.4 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1837ba6-e703-45b2-8bbc-47aa075ba491")
 	)
 	(junction
 		(at 127 101.6)
@@ -804,6 +982,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 101.6) (xy 203.2 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bfa0051-98e8-4934-9a66-bc61b032cbe3")
+	)
+	(wire
+		(pts
 			(xy 152.4 109.22) (xy 152.4 125.73)
 		)
 		(stroke
@@ -811,6 +999,16 @@
 			(type default)
 		)
 		(uuid "35d3ed3c-335f-5307-b4c0-62678d5586fc")
+	)
+	(wire
+		(pts
+			(xy 127 88.9) (xy 127 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3931f64b-010e-472f-96ff-473fe42d5a83")
 	)
 	(wire
 		(pts
@@ -844,7 +1042,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 101.6) (xy 203.2 101.6)
+			(xy 203.2 101.6) (xy 215.9 101.6)
 		)
 		(stroke
 			(width 0)
@@ -861,6 +1059,16 @@
 			(type default)
 		)
 		(uuid "56e4cb10-c914-5aee-9e71-b7ec2e4100e2")
+	)
+	(wire
+		(pts
+			(xy 152.4 88.9) (xy 152.4 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "577378f2-c0fd-4712-9b14-f5b0dc59b96e")
 	)
 	(wire
 		(pts
@@ -884,6 +1092,26 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 101.6) (xy 177.8 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7490225e-d1ef-4581-8418-cc2d0cceb249")
+	)
+	(wire
+		(pts
+			(xy 190.5 101.6) (xy 190.5 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "790f0e65-0eb7-4a6a-b750-23859a3e355e")
+	)
+	(wire
+		(pts
 			(xy 177.8 114.3) (xy 177.8 116.84)
 		)
 		(stroke
@@ -904,7 +1132,17 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 110.49) (xy 190.5 101.6)
+			(xy 190.5 114.3) (xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b6cc809-1ae1-48fd-aca1-21a7c4118cc0")
+	)
+	(wire
+		(pts
+			(xy 203.2 110.49) (xy 203.2 101.6)
 		)
 		(stroke
 			(width 0)
@@ -924,7 +1162,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 101.6) (xy 177.8 101.6)
+			(xy 147.32 101.6) (xy 152.4 101.6)
 		)
 		(stroke
 			(width 0)
@@ -954,7 +1192,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 118.11) (xy 190.5 125.73)
+			(xy 203.2 118.11) (xy 203.2 125.73)
 		)
 		(stroke
 			(width 0)
@@ -981,6 +1219,16 @@
 			(type default)
 		)
 		(uuid "af24c7d7-cecf-556e-b053-f33b72838c63")
+	)
+	(wire
+		(pts
+			(xy 190.5 111.76) (xy 190.5 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8f7858b-f26f-4979-b1ef-0f1906c393ab")
 	)
 	(wire
 		(pts
@@ -1062,6 +1310,26 @@
 		)
 		(uuid "e6957ce6-a970-5edf-8c6e-58989d0bd88f")
 	)
+	(wire
+		(pts
+			(xy 135.89 88.9) (xy 127 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2e49963-d1b0-4b58-a2fb-2a1f4856d620")
+	)
+	(wire
+		(pts
+			(xy 143.51 88.9) (xy 152.4 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f30305df-4047-4734-8003-c0a2e6bdf346")
+	)
 	(hierarchical_label "DC_IN"
 		(shape input)
 		(at 76.2 101.6 180)
@@ -1077,7 +1345,7 @@
 	)
 	(hierarchical_label "DC_OUT"
 		(shape output)
-		(at 203.2 101.6 0)
+		(at 215.9 101.6 0)
 		(effects
 			(font
 				(size 1 1)
@@ -1090,7 +1358,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 190.5 125.73 0)
+		(at 203.2 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1101,7 +1369,7 @@
 		(fields_autoplaced yes)
 		(uuid "02ddc5bf-771c-4c6a-878c-ba6c58a6a4e0")
 		(property "Reference" "#PWR037"
-			(at 190.5 132.08 0)
+			(at 203.2 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1112,7 +1380,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 130.81 0)
+			(at 203.2 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1122,7 +1390,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 125.73 0)
+			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1133,7 +1401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 125.73 0)
+			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1144,7 +1412,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 125.73 0)
+			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1182,8 +1450,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0635c630-b113-5d0c-ab64-075478577098")
-		(property "Reference" "R106"
-			(at 179.07 105.41 0)
+		(property "Reference" "R107"
+			(at 179.07 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1194,7 +1462,7 @@
 			)
 		)
 		(property "Value" "57.6k"
-			(at 179.07 107.95 0)
+			(at 179.07 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1291,14 +1559,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
-					(reference "R206")
+					(reference "R207")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
-					(reference "R106")
+					(reference "R107")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -1466,7 +1734,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 190.5 114.3 0)
+		(at 203.2 114.3 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1476,8 +1744,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2679661f-0254-5b51-b54c-55d664f4f025")
-		(property "Reference" "C112"
-			(at 193.04 111.76 0)
+		(property "Reference" "C117"
+			(at 205.74 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1488,7 +1756,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 193.04 114.3 0)
+			(at 205.74 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1499,7 +1767,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 189.5348 118.11 0)
+			(at 202.2348 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1510,7 +1778,7 @@
 			)
 		)
 		(property "Datasheet" "file://${KIPRJMOD}/components/C77090.pdf"
-			(at 190.5 114.3 0)
+			(at 203.2 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1521,7 +1789,7 @@
 			)
 		)
 		(property "Description" "10uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 186.69 116.8401 0)
+			(at 199.39 116.8401 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1533,7 +1801,7 @@
 			)
 		)
 		(property "MPN" "GRM31CR61E106KA12L"
-			(at 0 228.6 0)
+			(at 12.7 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1544,7 +1812,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 190.5 114.3 0)
+			(at 203.2 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1555,7 +1823,7 @@
 			)
 		)
 		(property "PCB Label" ""
-			(at 190.5 114.3 0)
+			(at 203.2 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1566,7 +1834,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C77090"
-			(at 190.5 114.3 0)
+			(at 203.2 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1585,14 +1853,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
-					(reference "C212")
+					(reference "C217")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
-					(reference "C112")
+					(reference "C117")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -1930,6 +2198,134 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:SS14")
+		(at 139.7 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a7f95c6-225e-42fa-9e12-ca14019c747a")
+		(property "Reference" "D107"
+			(at 139.3825 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS14-E3/5AT"
+			(at 139.3825 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 139.7 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "file://${KIPRJMOD}/components/C511349.pdf"
+			(at 139.7 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-65℃~+150℃ 1 Independent 1A 200uA@40V 40A 40V 500mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+			(at 139.7 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Intertech"
+			(at 139.7 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS14-E3/5AT"
+			(at 139.7 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 139.7 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C511349"
+			(at 139.7 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f79a140a-7b6b-47c2-af18-41f44efd8451")
+		)
+		(pin "1"
+			(uuid "e41b2310-106a-4288-a19a-9e4f2e171dc0")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
+					(reference "D207")
+					(unit 1)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
+					(reference "D107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 177.8 120.65 0)
 		(mirror y)
@@ -1941,8 +2337,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7eefc822-8af5-5bc2-9686-e3719780095b")
-		(property "Reference" "R107"
-			(at 179.07 118.11 0)
+		(property "Reference" "R108"
+			(at 179.07 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1953,7 +2349,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 179.07 120.65 0)
+			(at 179.07 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2050,14 +2446,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
-					(reference "R207")
+					(reference "R208")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
-					(reference "R107")
+					(reference "R108")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -2078,8 +2474,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82b53e6f-5587-53ae-a419-45626a61b27d")
-		(property "Reference" "C111"
-			(at 104.14 111.76 0)
+		(property "Reference" "C114"
+			(at 104.14 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2090,7 +2486,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 104.14 114.3 0)
+			(at 104.14 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2187,14 +2583,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
-					(reference "C211")
+					(reference "C214")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
-					(reference "C111")
+					(reference "C114")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -2369,6 +2765,143 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 190.5 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bca2321b-1a4f-43b2-a100-7e0b89414953")
+		(property "Reference" "C116"
+			(at 193.04 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10n"
+			(at 193.04 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 189.5348 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "file://${KIPRJMOD}/components/C97905.pdf"
+			(at 190.5 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 186.69 110.4901 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "GRM2195C1H103JA01D"
+			(at 63.5 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 190.5 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 190.5 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C97905"
+			(at 190.5 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "022c61d3-3c2a-4276-b9ff-af8c3fbc67a3")
+		)
+		(pin "1"
+			(uuid "e7e75cff-91e7-470c-976b-8587786496f4")
+		)
+		(instances
+			(project "preamp"
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
+					(reference "C216")
+					(unit 1)
+					(variant
+						(name "Test")
+					)
+				)
+				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
+					(reference "C116")
+					(unit 1)
+					(variant
+						(name "Test")
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 88.9 114.3 0)
 		(mirror y)
 		(unit 1)
@@ -2379,8 +2912,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5366b96-fe45-50b7-9c64-571bccc3b621")
-		(property "Reference" "C110"
-			(at 91.44 111.76 0)
+		(property "Reference" "C113"
+			(at 91.44 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2391,7 +2924,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 91.44 114.3 0)
+			(at 91.44 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2488,14 +3021,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
-					(reference "C210")
+					(reference "C213")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
-					(reference "C110")
+					(reference "C113")
 					(unit 1)
 					(variant
 						(name "Test")
@@ -2516,8 +3049,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f2d81af2-3cc8-523e-bb34-7955d4b2c5b8")
-		(property "Reference" "C113"
-			(at 116.84 111.76 0)
+		(property "Reference" "C115"
+			(at 116.84 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2528,7 +3061,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 116.84 114.3 0)
+			(at 116.84 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2625,14 +3158,14 @@
 		(instances
 			(project "preamp"
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
-					(reference "C213")
+					(reference "C215")
 					(unit 1)
 					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
-					(reference "C113")
+					(reference "C115")
 					(unit 1)
 					(variant
 						(name "Test")
