@@ -150,6 +150,11 @@
 			(outputdirectory "manufacturing/jlcpcb/gerber/")
 		)
 	)
+	(variants
+		(variant
+			(name "Test")
+		)
+	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "0051b945-a950-485d-8533-45cb1f2e9aee")
@@ -178,7 +183,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589801083310157824-C2330911.pdf?response-content-disposition=attachment%3B%20filename%3DC2330911.pdf%3B%20filename%2A%3DUTF-8%27%27C2330911.pdf&x-oss-date=20261202T102738Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2632d4ac6f65e91bfc1a869afaaa9cd9f5f1550916d4dcb0761371b81d1189f5"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -189,7 +194,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "250V 75pF C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -218,6 +223,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3015f8f2-1ba6-4c63-a536-01fa10aa394c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c01a37b-bd48-4966-a72f-dcb6ae9e86db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d84a86a1-d44d-4f39-abf8-fa0081397c52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2330911"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bf249d0-68d1-4151-919b-01b6c177fdcf")
 			(effects
 				(font
 					(size 1 1)
@@ -350,7 +394,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918807603105792-C77090.pdf?response-content-disposition=attachment%3B%20filename%3DC77090.pdf%3B%20filename%2A%3DUTF-8%27%27C77090.pdf&x-oss-date=20261202T103810Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=dec4f5029f022bef69cf22eea4f98e2fdb3594cb7992c1612dcf32c70f379013"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -361,7 +405,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -390,6 +434,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "23be5fce-3d25-4cbf-96cb-02889b2e2a21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5823a9bd-3356-461f-ac5a-cbd07052dec5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f9f1250-6e9e-4fa9-b6ac-462771eaf5fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77090"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11b94caa-d103-4076-92fe-7d01ce164a97")
 			(effects
 				(font
 					(size 1 1)
@@ -559,6 +642,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f635454c-38f9-4e6c-a2b7-ad68dabd2af7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/2e23510c-1b97-4f93-ad21-31eeb49f3330")
 		(sheetname "/")
@@ -715,7 +811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "c1504632c9c5403e73cf293d9ee209c835268aba6c8970779df9df8ba3be6bac"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -726,7 +822,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "160pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -755,6 +851,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dcf27e77-ba2f-47e4-b442-e67803119504")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Tech Corp"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3489a885-103a-400c-a607-62226fef671a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d257195a-4e5c-4a15-8162-4a37960733ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C3855642"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e602c695-cefd-4b5d-aa3e-9d1a002916b6")
 			(effects
 				(font
 					(size 1 1)
@@ -845,6 +980,13 @@
 			(pintype "passive")
 			(uuid "2f9f5029-fe5e-4f20-bdaa-9a359fb9c305")
 		)
+		(variant
+			(name "Test")
+			(field
+				(name "Value")
+				(value "260p")
+			)
+		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
@@ -886,7 +1028,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808099303240097792-C6364738.pdf?response-content-disposition=attachment%3B%20filename%3DC6364738.pdf%3B%20filename%2A%3DUTF-8%27%27C6364738.pdf&x-oss-date=20261202T103410Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4764dea33a50d056c8fce4138f16eecb57f72c66f5fcd5d559571b87348ca5f2"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -897,7 +1039,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.8Ω 1uH 290MHz 35@50MHz 370mA Consumer grade Wire-wound chip inductor ±5% SMD,2.9x2.8mm Inductors (SMD) ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -926,6 +1068,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "468b9c30-a6b8-4c50-98a3-5b4cf798a6d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30fd1c44-c044-4a96-b3e8-370a2889735f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcd3891e-baae-46bd-8fca-f48a8ff72de9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C6364738"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dad27f41-9e4b-460e-9503-2e8f03bba50e")
 			(effects
 				(font
 					(size 1 1)
@@ -1059,7 +1240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588932127521562624-C620884.pdf?response-content-disposition=attachment%3B%20filename%3DC620884.pdf%3B%20filename%2A%3DUTF-8%27%27C620884.pdf&x-oss-date=20261202T103329Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0642d1cc7816034aa755685e8b37c6e083790f32f3d63ae18a79aa0aa80a45fb"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1070,7 +1251,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1W 200V 43Ω Thick Film Resistor ±1% ±100ppm/℃ 2512 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1099,6 +1280,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "082d2689-b066-442b-a010-3cc8b6f9fb09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5a9fe31-f320-4f45-8d7e-3d728bf6966a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15328428-138b-4e7b-830e-dc9e9eafc477")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C620884"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1185c57-01d6-4303-88a8-1a9fcf19507a")
 			(effects
 				(font
 					(size 1 1)
@@ -1231,7 +1451,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590909002400686080-C5723187.pdf?response-content-disposition=attachment%3B%20filename%3DC5723187.pdf%3B%20filename%2A%3DUTF-8%27%27C5723187.pdf&x-oss-date=20261202T104827Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c40978d14ddd071a38990734b610b9cee1c40ec244c5beb8da99264523a756ea"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1244,7 +1464,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" "1 3GHz 50Ω Board Side Inner hole Positive Pin SMA 插件 Coaxial Connectors (RF) ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1270,7 +1490,7 @@
 				)
 			)
 		)
-		(property "User" "${VALUE}"
+		(property "PCB Label" "Y"
 			(at 5.5 4.5 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -1282,6 +1502,32 @@
 					(bold yes)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturer" "XUNPU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5daa2d78-dfcc-44a5-943a-bf1fe001a5da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5723187"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dda3cf51-a6a1-48c0-b940-5b8a447fea29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
@@ -1528,7 +1774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755244142203019264-C107115.pdf?response-content-disposition=attachment%3B%20filename%3DC107115.pdf%3B%20filename%2A%3DUTF-8%27%27C107115.pdf&x-oss-date=20261202T102704Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b5bbd047d0e08652c7725c9b41ae1f94e03cf9976980a7388ba18c8c647c0487"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1539,7 +1785,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "33pF 50V NP0 ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1568,6 +1814,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b1c24be3-8ff3-4172-95cb-9dfa7723ece6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdfd15d3-a2f9-4ff3-b30d-1d8d6dc64d4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c3da26b-cdf2-4bc9-aa14-158ea81150cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C107115"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c7d41c2-82b5-40ee-a654-53cf1ad0e72e")
 			(effects
 				(font
 					(size 1 1)
@@ -1699,7 +1984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588932927895293952-C77082.pdf?response-content-disposition=attachment%3B%20filename%3DC77082.pdf%3B%20filename%2A%3DUTF-8%27%27C77082.pdf&x-oss-date=20261202T103847Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b62a25b7470c7f69e165ae62cb620c087b28416f68278c5fff5912917d1e9d1f"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1710,7 +1995,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1739,6 +2024,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a57c698d-dddf-4718-8c77-6e3e799fd953")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9439b9a4-d9f1-48d1-80f3-aea3944b241b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a9ebab5-7112-494c-aafb-abced0f9d79c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77082"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53e90c9e-a795-4226-a077-fe776bb08d30")
 			(effects
 				(font
 					(size 1 1)
@@ -1873,7 +2197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706502695227392-C17514.pdf?response-content-disposition=attachment%3B%20filename%3DC17514.pdf%3B%20filename%2A%3DUTF-8%27%27C17514.pdf&x-oss-date=20261201T142740Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a51a1a0c005ac7fc4106e910ec0477f46109e97b855ef7757718edf50d3c5d6d"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1884,7 +2208,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1913,6 +2237,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cc41e5f7-d02e-47c2-ac64-716828c61a89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "309914cb-2e2d-4185-a080-36a95f14fc7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61c2ac55-5e89-4178-808e-5749a2b56e94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17514"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a21203a6-4f97-47e8-8842-f7d1b19e5a29")
 			(effects
 				(font
 					(size 1 1)
@@ -2035,7 +2398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918807603105792-C77090.pdf?response-content-disposition=attachment%3B%20filename%3DC77090.pdf%3B%20filename%2A%3DUTF-8%27%27C77090.pdf&x-oss-date=20261202T104644Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=794ba4812ace13124c2ffef0720e947937b85439207bbde65f2bd1ddc6caf861"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2046,7 +2409,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2075,6 +2438,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8a2e9e03-b9b6-4663-a09b-46c9d71f87b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfc325e0-61a0-4605-84a2-73a32e80d142")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c0e91aa-9f9b-4e22-ad97-f7e0330b9c7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77090"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02f68421-1fab-4535-85f9-2d42e0fba9eb")
 			(effects
 				(font
 					(size 1 1)
@@ -2209,7 +2611,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588932927895293952-C77082.pdf?response-content-disposition=attachment%3B%20filename%3DC77082.pdf%3B%20filename%2A%3DUTF-8%27%27C77082.pdf&x-oss-date=20261202T103847Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b62a25b7470c7f69e165ae62cb620c087b28416f68278c5fff5912917d1e9d1f"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2220,7 +2622,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2249,6 +2651,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51cd95c3-3382-497c-8a8f-c1a30f1bb25a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5e009bd-a627-4d60-be82-056a0719c832")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c8b79f6-5124-49ef-8a2c-4a929e4992f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77082"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1bae6a5-9ba0-490e-b274-8b16d6d1665c")
 			(effects
 				(font
 					(size 1 1)
@@ -2383,7 +2824,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755244584828325888-C519921.pdf?response-content-disposition=attachment%3B%20filename%3DC519921.pdf%3B%20filename%2A%3DUTF-8%27%27C519921.pdf&x-oss-date=20261202T102925Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=83b429ab7c9df22a65ded91dc63a8a53a362c007d88ebd500c4c66b6c66f05a1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2394,7 +2835,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "43pF 50V NP0 ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2423,6 +2864,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d932ad41-0fad-4e33-89e9-4ba4f3e9727f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3314547b-1540-45b5-b2a0-2a1abc5b1807")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bc7f274-2ed1-43e8-a562-dcab78cfdd60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C519921"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "588ff0ea-206e-44a8-bb6c-39c8fd4aa23b")
 			(effects
 				(font
 					(size 1 1)
@@ -2555,7 +3035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706817288998912-C1798.pdf?response-content-disposition=attachment%3B%20filename%3DC1798.pdf%3B%20filename%2A%3DUTF-8%27%27C1798.pdf&x-oss-date=20261202T102831Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=ee1031e6fd693dd1d11e6007c2350fce602100708048e09945c0c42c28027e24"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2566,7 +3046,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "20pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2595,6 +3075,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad33e6d4-ca30-4401-b95d-274e8e57583b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4923c64-e776-49c2-84b1-30b95b9a0c86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cbf9bca-7182-471f-ba61-1d46674408b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1798"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23ad4f26-747a-4b6d-bb29-2049d500c117")
 			(effects
 				(font
 					(size 1 1)
@@ -2726,7 +3245,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808100706092044288-C6808047.pdf?response-content-disposition=attachment%3B%20filename%3DC6808047.pdf%3B%20filename%2A%3DUTF-8%27%27C6808047.pdf&x-oss-date=20261202T102444Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f9a13bc8b7ca87a6bd77ac2cf4747314e7d8ed2e96728ca9d40232f8a26c29fe"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2737,7 +3256,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.25GHz 100nH 400mA 460mΩ 65@500MHz Consumer grade Wire-wound chip inductor ±5% 0805 Inductors (SMD) ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2766,6 +3285,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c5a17c31-7fb2-425c-8f90-a9af86028625")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "722fce13-53e3-4287-80e4-497d4dedc1c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68ac780e-d7ec-45ab-bf6a-388e772e909d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C6808047"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e14e671-0fb0-444a-a0b9-3701f017b4cc")
 			(effects
 				(font
 					(size 1 1)
@@ -2934,6 +3492,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "984575be-be48-4a8b-b67c-400bb096c34d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/8d8479fe-d155-4dc9-9771-6abd66f87ff6")
 		(sheetname "/")
@@ -3090,7 +3661,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706817288998912-C1798.pdf?response-content-disposition=attachment%3B%20filename%3DC1798.pdf%3B%20filename%2A%3DUTF-8%27%27C1798.pdf&x-oss-date=20261202T102831Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=ee1031e6fd693dd1d11e6007c2350fce602100708048e09945c0c42c28027e24"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3101,7 +3672,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "20pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3130,6 +3701,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89733470-51b8-4503-b7c5-f350b3e8ae44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28475dcd-e69b-4261-80a3-640bd2a08905")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec8bfdc2-60c1-4c70-a2a1-e2835fb341b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1798"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bb92851-e4b1-4339-adac-f2543463aad5")
 			(effects
 				(font
 					(size 1 1)
@@ -3261,7 +3871,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589908458804834304-C710933.pdf?response-content-disposition=attachment%3B%20filename%3DC710933.pdf%3B%20filename%2A%3DUTF-8%27%27C710933.pdf&x-oss-date=20261202T103025Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d51d55379bf40f7aced43473413f92a06ba6f729c47f7daa220c51558325b3fd"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3272,7 +3882,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "2.4nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3301,6 +3911,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9986073e-6464-4b75-af78-d3ef99e443fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ae238ea-1bf8-45e1-a48a-d88b15202bfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42a49a47-4b5b-4288-9a30-f64f229baf75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C710933"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97c7d9ac-e8ec-432e-a111-85d7634add33")
 			(effects
 				(font
 					(size 1 1)
@@ -3432,7 +4081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893872336343040-C97905.pdf?response-content-disposition=attachment%3B%20filename%3DC97905.pdf%3B%20filename%2A%3DUTF-8%27%27C97905.pdf&x-oss-date=20261202T104345Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d9cc3ab4bfe3ada3f9465b9a578175ff403a279973148acb91ac3ff287d6d313"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3443,7 +4092,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3466,12 +4115,51 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR71H103KA01L"
+		(property "MPN" "GRM2195C1H103JA01D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f6ae4d6-3da5-4d2e-8d1f-b7b76fc77469")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33706f32-c3d6-474c-8b26-e9256e22e2dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d5c33ea-9ee7-4b4e-a423-aa5755e20b09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C97905"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de123af7-9f4c-4865-812e-c7edf845c81f")
 			(effects
 				(font
 					(size 1 1)
@@ -3606,7 +4294,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "ADT1-1+"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588911453680381952-C2683432.pdf?response-content-disposition=attachment%3B%20filename%3DC2683432.pdf%3B%20filename%2A%3DUTF-8%27%27C2683432.pdf&x-oss-date=20261201T143934Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5fdb386287bbd07ad5d4d2e2bc2dab443e4b6b92c84c1ed0c79a093f45a4694e"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3619,7 +4307,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "-20℃~+85℃ 0.1dB 150kHz~400MHz 22dB 50Ω:50Ω 5° SMD-6P,7.9x5.6mm Balun ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3628,6 +4316,58 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdb1cb2b-e02d-4b4a-9ea4-f187f697f4a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ADT1-1+"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57e4303a-0ae3-4f4e-a323-65f3bc416458")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be98599b-5816-451f-9c3d-15177086b3e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2683432"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "881540be-60cc-492c-b114-2c9346396e96")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3913,7 +4653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706502695227392-C17514.pdf?response-content-disposition=attachment%3B%20filename%3DC17514.pdf%3B%20filename%2A%3DUTF-8%27%27C17514.pdf&x-oss-date=20261201T142740Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a51a1a0c005ac7fc4106e910ec0477f46109e97b855ef7757718edf50d3c5d6d"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3924,7 +4664,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3953,6 +4693,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f085c925-515d-457a-8010-f3bb2e10eb81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ad898b7-8894-4b38-9fd0-1bb01b88f55c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d113f7da-c156-426b-ace8-b6f1e3b09f8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17514"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0534dabf-2953-4f61-a45b-489e600155b6")
 			(effects
 				(font
 					(size 1 1)
@@ -4085,7 +4864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755566373655592960-C114529.pdf?response-content-disposition=attachment%3B%20filename%3DC114529.pdf%3B%20filename%2A%3DUTF-8%27%27C114529.pdf&x-oss-date=20261202T103512Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=64a830bba043e675381e086911b8431cedc2c33826da70c5826503442f60c03c"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4096,7 +4875,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4125,6 +4904,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5049b29-058b-459d-ad1f-d9a5bf1e2b43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90d45e70-2584-4f15-9e41-a24733534ca1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0c8bad3-c55f-4ea6-9e56-2572ce00138f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C114529"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad9fe141-4a75-4df7-ba49-0267e55b0e7c")
 			(effects
 				(font
 					(size 1 1)
@@ -4259,7 +5077,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588929787301933056-C338119.pdf?response-content-disposition=attachment%3B%20filename%3DC338119.pdf%3B%20filename%2A%3DUTF-8%27%27C338119.pdf&x-oss-date=20261202T103651Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b29557b6347df95f67f40af3d0cbfc3bc3cdee86de2d2a508cda5050f33c67f7"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4270,7 +5088,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1nF 250V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4299,6 +5117,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8163dcdb-4afa-4dbf-b1e4-a941b12b43b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93ab7303-322d-41b3-b0e0-dbefb1b4112c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cb337bf-ffd0-411a-9794-be216365f94d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C338119"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d3d3ceb-886d-4ae9-8490-facd82445ec2")
 			(effects
 				(font
 					(size 1 1)
@@ -4432,7 +5289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8763501075066163200-C5153977.pdf?response-content-disposition=attachment%3B%20filename%3DC5153977.pdf%3B%20filename%2A%3DUTF-8%27%27C5153977.pdf&x-oss-date=20261202T104527Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=e57d7ba3034db1997e953459ab2afa809f6630d700909e9d059ff178dddb6530"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4443,7 +5300,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 57.6kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4472,6 +5329,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "df2adcb9-3529-44b2-9dc4-2005f5818911")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ea84899-d885-487f-aefb-733a4865478a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "640810d4-bedb-42c1-85bb-b70b7ba62ca7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5153977"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93dbc2ff-f2c0-4fd7-bf2d-d699102e75cf")
 			(effects
 				(font
 					(size 1 1)
@@ -4605,7 +5501,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808099303240097792-C6364738.pdf?response-content-disposition=attachment%3B%20filename%3DC6364738.pdf%3B%20filename%2A%3DUTF-8%27%27C6364738.pdf&x-oss-date=20261202T103730Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a88bd0a4a2af539e3a8f3411d623db20f7be60c596808ca4cd5ee5e4cf82459a"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4616,7 +5512,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.8Ω 1uH 290MHz 35@50MHz 370mA Consumer grade Wire-wound chip inductor ±5% SMD,2.9x2.8mm Inductors (SMD) ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4645,6 +5541,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5704af38-a2d2-467e-9b27-5c0978778411")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e147e05b-4e24-4459-8d64-c17acfdf5875")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa4f3f59-4816-4455-b490-eb3cf7324124")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C6364738"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa379023-25e5-4287-9ff0-a7e2424781cd")
 			(effects
 				(font
 					(size 1 1)
@@ -4780,7 +5715,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706502695227392-C17514.pdf?response-content-disposition=attachment%3B%20filename%3DC17514.pdf%3B%20filename%2A%3DUTF-8%27%27C17514.pdf&x-oss-date=20261201T142740Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a51a1a0c005ac7fc4106e910ec0477f46109e97b855ef7757718edf50d3c5d6d"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4791,7 +5726,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4820,6 +5755,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0cd7adae-b46f-452b-9a58-c61db7873fd3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "517e26b0-3de1-4d14-8cbb-0bca33404a8f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "954408d5-7c90-4573-b7b0-33a18e3dd631")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17514"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "498ae183-141f-4e60-9eab-c3dc92c3f1c0")
 			(effects
 				(font
 					(size 1 1)
@@ -4987,7 +5961,7 @@
 				)
 			)
 		)
-		(property "User" "Y ANT P"
+		(property "PCB Label" "Y ANT P"
 			(at 3.535534 3.535534 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -4997,6 +5971,45 @@
 					(size 1.5 1.5)
 					(thickness 0.25)
 					(bold yes)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 0 0 45)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b054d8e-b08b-4a8d-86fd-97dba46d82cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 45)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9690cdb-5fee-439e-b1af-8594afd8d080")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 45)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adf843ca-8174-4b51-9a8a-ab783431265a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5183,7 +6196,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603157603686510592-C5375889.pdf?response-content-disposition=attachment%3B%20filename%3DC5375889.pdf%3B%20filename%2A%3DUTF-8%27%27C5375889.pdf&x-oss-date=20261202T102619Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2f3d893ebc39512951a8d367e1c7abe229eb49f191f36e28880b60da987ac799"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5194,7 +6207,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "36pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5223,6 +6236,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2663be2-38ed-4d96-a695-cad98912cfc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e8e770e-5aee-49f9-886c-603063acd434")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcc48064-0501-448f-8ecc-98493d5bb911")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5375889"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c849fa1-f2f9-4962-804f-a924dd73a764")
 			(effects
 				(font
 					(size 1 1)
@@ -5355,7 +6407,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755566373655592960-C114529.pdf?response-content-disposition=attachment%3B%20filename%3DC114529.pdf%3B%20filename%2A%3DUTF-8%27%27C114529.pdf&x-oss-date=20261202T103512Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=64a830bba043e675381e086911b8431cedc2c33826da70c5826503442f60c03c"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5366,7 +6418,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5395,6 +6447,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f3b17f21-f53a-4615-9cc2-897da8da877c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "938de8ab-753e-4331-acac-b6f8c7003f5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fad3309f-d11d-41c7-bd9c-730d69263923")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C114529"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fb0ac04-b6ee-4946-8ee0-eb1b8bfd8f19")
 			(effects
 				(font
 					(size 1 1)
@@ -5529,7 +6620,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8562006748392685568-C17414.pdf?response-content-disposition=attachment%3B%20filename%3DC17414.pdf%3B%20filename%2A%3DUTF-8%27%27C17414.pdf&x-oss-date=20261202T104604Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=97b79a015cc65f5b68c0c7ed3bc675a06e4bc044f43f9e567e50e315e39cd915"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5540,7 +6631,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5569,6 +6660,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "11c6f6c6-a5bf-47c7-adc9-1814a1373517")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af83c2fb-c5c2-4a24-8651-3a0dc91af385")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a4feeb2-9b0d-49c7-9346-a829f40a7418")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17414"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a117912-4812-44c3-82fa-d7100add4a04")
 			(effects
 				(font
 					(size 1 1)
@@ -5703,7 +6833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590354537619369984-C3855642.pdf?response-content-disposition=attachment%3B%20filename%3DC3855642.pdf%3B%20filename%2A%3DUTF-8%27%27C3855642.pdf&x-oss-date=20261201T143202Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c1504632c9c5403e73cf293d9ee209c835268aba6c8970779df9df8ba3be6bac"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5714,7 +6844,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "160pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5743,6 +6873,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "775e21ae-2da1-4058-b5d6-9c94488e27a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Tech Corp"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f811b48e-3cb0-45b3-b884-4e6215dc7565")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b95b560b-4b30-44d2-b0c5-e26c93fd8ed6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C3855642"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6ecfa03-4268-439c-9e0a-1d08a2db40d2")
 			(effects
 				(font
 					(size 1 1)
@@ -5833,6 +7002,10 @@
 			(pintype "passive")
 			(uuid "a5367810-8311-473f-a41e-4ca95484e353")
 		)
+		(variant
+			(name "Test")
+			(dnp yes)
+		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
@@ -5874,7 +7047,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588932927895293952-C77082.pdf?response-content-disposition=attachment%3B%20filename%3DC77082.pdf%3B%20filename%2A%3DUTF-8%27%27C77082.pdf&x-oss-date=20261202T103257Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=198108794c75402dd6124d8ef44f5fcd2112470674c9f94a51559fad9ccc542e"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5885,7 +7058,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5914,6 +7087,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8425aa4-65ab-4026-ab13-bd4d95d23da5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4622ad05-341f-49cb-ae77-2293cee88481")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4323a3e-8772-41ca-8867-982e1d88cf68")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77082"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebcc8658-dfac-4027-b931-7d04bb082be1")
 			(effects
 				(font
 					(size 1 1)
@@ -6046,7 +7258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808099303240097792-C6364738.pdf?response-content-disposition=attachment%3B%20filename%3DC6364738.pdf%3B%20filename%2A%3DUTF-8%27%27C6364738.pdf&x-oss-date=20261202T103730Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a88bd0a4a2af539e3a8f3411d623db20f7be60c596808ca4cd5ee5e4cf82459a"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6057,7 +7269,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.8Ω 1uH 290MHz 35@50MHz 370mA Consumer grade Wire-wound chip inductor ±5% SMD,2.9x2.8mm Inductors (SMD) ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6086,6 +7298,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3349a4d-4fb0-46bf-9a8a-c4e92c2365a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52fd5781-1a30-41f4-b1bf-a6b5c091e035")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50274646-0219-4236-8657-174ac8a90560")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C6364738"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f895ff59-72dc-43ca-b258-9d24025b812c")
 			(effects
 				(font
 					(size 1 1)
@@ -6219,7 +7470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588929787301933056-C338119.pdf?response-content-disposition=attachment%3B%20filename%3DC338119.pdf%3B%20filename%2A%3DUTF-8%27%27C338119.pdf&x-oss-date=20261202T103651Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b29557b6347df95f67f40af3d0cbfc3bc3cdee86de2d2a508cda5050f33c67f7"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6230,7 +7481,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1nF 250V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6259,6 +7510,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "92b563ef-4408-4997-ab8a-4f5d262d9222")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e88581c-cc6f-455c-ac1d-c3c39c5c5eaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d70d7aff-c773-44c5-9d79-da6b1d062cbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C338119"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0516318-9920-463f-9c7b-d854a9b58420")
 			(effects
 				(font
 					(size 1 1)
@@ -6390,7 +7680,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706502695227392-C17514.pdf?response-content-disposition=attachment%3B%20filename%3DC17514.pdf%3B%20filename%2A%3DUTF-8%27%27C17514.pdf&x-oss-date=20261201T142740Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a51a1a0c005ac7fc4106e910ec0477f46109e97b855ef7757718edf50d3c5d6d"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6401,7 +7691,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 1MΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6430,6 +7720,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "02c2be6f-cb0c-4a46-9b32-aac0049291b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65d703c4-f9af-49da-b677-6b8f059add59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "859a37a6-5fb7-4f24-ab7c-2697725b4b98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17514"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4376a024-1a8f-4c06-bae4-1aac48b381b7")
 			(effects
 				(font
 					(size 1 1)
@@ -6597,7 +7926,7 @@
 				)
 			)
 		)
-		(property "User" "Y ANT N"
+		(property "PCB Label" "Y ANT N"
 			(at -4.75 0 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -6607,6 +7936,45 @@
 					(size 1.5 1.5)
 					(thickness 0.25)
 					(bold yes)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "697b8573-2647-4c63-8f60-e0d7dc74bf5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "142b854a-0a6e-41f2-9488-8deab5f3e3fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdc61225-8820-4745-bbfc-ede6ce3462cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6793,7 +8161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/getmedia/c30565bc-9cf5-4393-9380-6f782e4b4cd8/0805hp.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6804,7 +8172,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.265GHz 120nH 293mΩ 620mA 80@250MHz Wire-wound chip inductor ±2% 0805 Inductors (SMD) ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6833,6 +8201,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c5a15f9-9aae-41cd-bb2d-dca2cdd3d08d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d614c200-c45e-4dfa-aaff-c83ca318a287")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06abbef1-db1b-44f8-a41b-ff9fd1004f99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C43831062"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c536c4ff-5489-4b0f-92bf-acf7aafd7f55")
 			(effects
 				(font
 					(size 1 1)
@@ -6966,7 +8373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "c1504632c9c5403e73cf293d9ee209c835268aba6c8970779df9df8ba3be6bac"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6977,7 +8384,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "160pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7006,6 +8413,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f6622861-cad0-49fa-b78d-86fc5e3f171f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Tech Corp"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f850ba3-a8e3-4e5b-bdb5-d11b429688ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "598efcde-4391-45ee-ac88-2b48c5610b82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C3855642"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "170b04d6-1b64-4864-9c1d-8072de0b01e3")
 			(effects
 				(font
 					(size 1 1)
@@ -7096,6 +8542,13 @@
 			(pintype "passive")
 			(uuid "19c4ee1e-ed87-44d7-9dc1-dbfc8f05d681")
 		)
+		(variant
+			(name "Test")
+			(field
+				(name "Value")
+				(value "260p")
+			)
+		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
@@ -7137,7 +8590,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8562006748392685568-C17414.pdf?response-content-disposition=attachment%3B%20filename%3DC17414.pdf%3B%20filename%2A%3DUTF-8%27%27C17414.pdf&x-oss-date=20261202T104604Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=97b79a015cc65f5b68c0c7ed3bc675a06e4bc044f43f9e567e50e315e39cd915"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7148,7 +8601,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7177,6 +8630,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8a76582a-346d-45d0-ae6c-cb61f050afe6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d7b6486-2bc1-4760-86eb-a9b1ca51fa65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c2ee7f5-149b-4c1b-b27d-ccc0cb6cccfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17414"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4730f5d0-d2e2-4620-82ce-d14cfce0a2cb")
 			(effects
 				(font
 					(size 1 1)
@@ -7311,7 +8803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808099303240097792-C6364738.pdf?response-content-disposition=attachment%3B%20filename%3DC6364738.pdf%3B%20filename%2A%3DUTF-8%27%27C6364738.pdf&x-oss-date=20261202T103410Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4764dea33a50d056c8fce4138f16eecb57f72c66f5fcd5d559571b87348ca5f2"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7322,7 +8814,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.8Ω 1uH 290MHz 35@50MHz 370mA Consumer grade Wire-wound chip inductor ±5% SMD,2.9x2.8mm Inductors (SMD) ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7351,6 +8843,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "16aeedcd-5841-4dcb-b93c-c8ede9035978")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90e1e110-6102-4be6-947a-cc174d78d800")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1e314e0-62bd-42c3-a3a4-961e5d5c95c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C6364738"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cbea588-2114-49e3-b227-0c29e22a1975")
 			(effects
 				(font
 					(size 1 1)
@@ -7484,7 +9015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8763501075066163200-C5153977.pdf?response-content-disposition=attachment%3B%20filename%3DC5153977.pdf%3B%20filename%2A%3DUTF-8%27%27C5153977.pdf&x-oss-date=20261202T104527Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=e57d7ba3034db1997e953459ab2afa809f6630d700909e9d059ff178dddb6530"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7495,7 +9026,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 57.6kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7524,6 +9055,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7434b830-c450-4165-ac5d-8ffdd30b9120")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2479e241-e7cb-4bc5-aef8-a29814cbe3b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89f139fb-3f5e-4b14-b4d7-315de5819dca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5153977"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "345ff6ea-6eb8-4aaf-9a97-45a8235d924a")
 			(effects
 				(font
 					(size 1 1)
@@ -7692,7 +9262,7 @@
 				)
 			)
 		)
-		(property "User" "X ANT P"
+		(property "PCB Label" "X ANT P"
 			(at 0 -4.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -7702,6 +9272,45 @@
 					(size 1.5 1.5)
 					(thickness 0.25)
 					(bold yes)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a529c149-cb6a-4c10-8a9b-6a36afb0d329")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc8ab617-93c4-4ada-81f3-d995d430fd36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a21457a1-23bf-49ea-8132-7fb38be0bd28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7888,7 +9497,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590354537619369984-C3855642.pdf?response-content-disposition=attachment%3B%20filename%3DC3855642.pdf%3B%20filename%2A%3DUTF-8%27%27C3855642.pdf&x-oss-date=20261201T143202Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c1504632c9c5403e73cf293d9ee209c835268aba6c8970779df9df8ba3be6bac"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7899,7 +9508,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "160pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7928,6 +9537,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7803046b-6cdb-49a7-ac73-98874b6fef1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Tech Corp"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54af43fb-abd7-4741-a321-5af771f7efd8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40ad7ded-e785-498f-974e-c8778ea65162")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C3855642"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8724ab3c-f700-4295-8ed0-b2d476f74ed1")
 			(effects
 				(font
 					(size 1 1)
@@ -8018,6 +9666,10 @@
 			(pintype "passive")
 			(uuid "ed7f1ae3-8843-4085-8d1f-152416d3a918")
 		)
+		(variant
+			(name "Test")
+			(dnp yes)
+		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
@@ -8059,7 +9711,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918807603105792-C77090.pdf?response-content-disposition=attachment%3B%20filename%3DC77090.pdf%3B%20filename%2A%3DUTF-8%27%27C77090.pdf&x-oss-date=20261202T103810Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=dec4f5029f022bef69cf22eea4f98e2fdb3594cb7992c1612dcf32c70f379013"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8070,7 +9722,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8099,6 +9751,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a5858714-04ef-494a-a1d8-8646a1431d30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ecd2bd4-1195-43c2-84c0-fa09b59cb99b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d939207-5591-453f-b0d9-fc2f39c3ae32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77090"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1651f45f-d4f1-44d9-887d-fc36ed9c39cd")
 			(effects
 				(font
 					(size 1 1)
@@ -8222,7 +9913,7 @@
 				)
 			)
 		)
-		(property "Value" "GALI-74"
+		(property "Value" "GALI-74+"
 			(at 0 3.5 0)
 			(layer "F.Fab")
 			(uuid "8db1b737-5fbd-434e-b901-d313278cdb6d")
@@ -8233,7 +9924,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/GALI-74+.pdf"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918116055732224-C879860.pdf?response-content-disposition=attachment%3B%20filename%3DC879860.pdf%3B%20filename%2A%3DUTF-8%27%27C879860.pdf&x-oss-date=20261202T103111Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=47115c977f49a9294425bc640c532f3d46c50ee1429e8392bfcc9350bcfdd6d8"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8246,7 +9937,7 @@
 				)
 			)
 		)
-		(property "Description" "DC-1000MHz +21.8dB Low Noise Amplifier, SOT-89"
+		(property "Description" "-45℃~+85℃ 0Hz~1GHz 12.5dB 19.2dBm 2.7dB 21dB 25.1dB 38dBm 4.3V~5.3V 80mA SOT-89-3 RF Amplifiers ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8265,6 +9956,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4df8cdb2-e5e4-448c-b849-db1bf97a1724")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb86a5cc-ea27-4806-8b10-0309636c263e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b68682a-e1a0-48c3-9e8b-5afbd190201d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C879860"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d801d4e-4eb2-4823-b9e4-1deb095c3184")
 			(effects
 				(font
 					(size 1 1)
@@ -8520,7 +10250,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588932927895293952-C77082.pdf?response-content-disposition=attachment%3B%20filename%3DC77082.pdf%3B%20filename%2A%3DUTF-8%27%27C77082.pdf&x-oss-date=20261202T103257Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=198108794c75402dd6124d8ef44f5fcd2112470674c9f94a51559fad9ccc542e"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8531,7 +10261,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8560,6 +10290,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44104798-4d64-4eed-9a31-fa3107cd7755")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9559cc9e-021d-44cc-8fe8-fce8982f1450")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "504bc4cc-2018-4a9a-8afd-575cc7c8bed0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77082"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ea1be3c-ca0e-4a04-9463-76ef4523b1b9")
 			(effects
 				(font
 					(size 1 1)
@@ -8693,7 +10462,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590909002400686080-C5723187.pdf?response-content-disposition=attachment%3B%20filename%3DC5723187.pdf%3B%20filename%2A%3DUTF-8%27%27C5723187.pdf&x-oss-date=20261202T104827Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c40978d14ddd071a38990734b610b9cee1c40ec244c5beb8da99264523a756ea"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8706,7 +10475,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" "1 3GHz 50Ω Board Side Inner hole Positive Pin SMA 插件 Coaxial Connectors (RF) ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8732,7 +10501,7 @@
 				)
 			)
 		)
-		(property "User" "${VALUE}"
+		(property "PCB Label" "X  +12V"
 			(at -5.5 4.5 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -8746,12 +10515,25 @@
 				(justify left)
 			)
 		)
-		(property "Field6" ""
+		(property "Manufacturer" "XUNPU"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "564c599d-d926-47ef-b0ce-bdbe19e81f52")
+			(uuid "48684343-ff43-47df-9d5d-8677b9784af6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5723187"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee2d393e-ea52-4083-b6a6-09ba0db6198d")
 			(effects
 				(font
 					(size 1 1)
@@ -9003,7 +10785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588932127521562624-C620884.pdf?response-content-disposition=attachment%3B%20filename%3DC620884.pdf%3B%20filename%2A%3DUTF-8%27%27C620884.pdf&x-oss-date=20261202T103329Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0642d1cc7816034aa755685e8b37c6e083790f32f3d63ae18a79aa0aa80a45fb"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9014,7 +10796,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1W 200V 43Ω Thick Film Resistor ±1% ±100ppm/℃ 2512 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9043,6 +10825,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "34c927c2-5442-4823-aeb6-213b66398c94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eab4f976-148a-4025-bc8b-bee0019054d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd00a80d-7f5d-4750-8beb-39bd4e1f9cbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C620884"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83423d22-2b25-4b23-a082-30962582f0fb")
 			(effects
 				(font
 					(size 1 1)
@@ -9174,7 +10995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "ADT1-1+"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588911453680381952-C2683432.pdf?response-content-disposition=attachment%3B%20filename%3DC2683432.pdf%3B%20filename%2A%3DUTF-8%27%27C2683432.pdf&x-oss-date=20261201T143934Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D0Io3N2apt4vG5YRfbvUZhPfpCvvzGrjz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qct5o3AK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqrtSn5f96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIp9jsWaKWD5sagAGbXrxl1M8hAyMCqEvSVwDoFLFr%2Bt1JMl3MSpP%2FP59TxXFH%2BCBgJ1UFZdYPohdh3JSUK%2F8eGXYBkNQOFVxTe74e2A83qmjVmJQRPfs6LOLDWQfUPS%2FcQ0U5BjVFXAhc7TOzJA7fahCupqBCCz9GiuT0S1aKwo0l%2BP6lPxrLQUWr5yAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcAi7y4uLU3Rc1jYF41unQ9mL%2F20261201%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5fdb386287bbd07ad5d4d2e2bc2dab443e4b6b92c84c1ed0c79a093f45a4694e"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9187,7 +11008,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "-20℃~+85℃ 0.1dB 150kHz~400MHz 22dB 50Ω:50Ω 5° SMD-6P,7.9x5.6mm Balun ROHS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9196,6 +11017,58 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7b97c5e-e42f-4886-bc40-1cb9c73b2f24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ADT1-1+"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a35440d-2083-4358-a8f8-86c37707e877")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "421c1b87-4ee2-43b6-a538-7b6b7c124c22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2683432"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09e6bcc2-9372-4f36-83c4-eb3a95b11539")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9471,7 +11344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589908458804834304-C710933.pdf?response-content-disposition=attachment%3B%20filename%3DC710933.pdf%3B%20filename%2A%3DUTF-8%27%27C710933.pdf&x-oss-date=20261202T103219Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f4319c631c968ea165b15b5843bb76f11a9c80d33867c7ab72ba653a2f78ba76"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9482,7 +11355,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "2.4nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9511,6 +11384,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b4d94bc8-dbb4-4de6-87be-550cf0506bef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f4ca779-c1fd-4391-92fb-47fe3aa2e06f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73978fde-ab79-4d95-bbe8-6c5c5cb6e8d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C710933"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ee19d35-7469-421c-9a41-6321ff4b868e")
 			(effects
 				(font
 					(size 1 1)
@@ -9642,7 +11554,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893872336343040-C97905.pdf?response-content-disposition=attachment%3B%20filename%3DC97905.pdf%3B%20filename%2A%3DUTF-8%27%27C97905.pdf&x-oss-date=20261202T104345Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d9cc3ab4bfe3ada3f9465b9a578175ff403a279973148acb91ac3ff287d6d313"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9653,7 +11565,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9676,12 +11588,51 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR71H103KA01L"
+		(property "MPN" "GRM2195C1H103JA01D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0eabfa1d-3a85-48e3-8e4b-2e3716124799")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a11c6820-ee11-477f-8bbd-62a1029135ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19e1ad90-deea-45b3-9628-a4dee33cf1e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C97905"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d3a9224-d084-443d-8495-833cf674eff9")
 			(effects
 				(font
 					(size 1 1)
@@ -9816,7 +11767,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589908458804834304-C710933.pdf?response-content-disposition=attachment%3B%20filename%3DC710933.pdf%3B%20filename%2A%3DUTF-8%27%27C710933.pdf&x-oss-date=20261202T103219Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f4319c631c968ea165b15b5843bb76f11a9c80d33867c7ab72ba653a2f78ba76"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9827,7 +11778,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "2.4nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9856,6 +11807,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7dc2eff4-2894-4a8e-b323-68874427b0eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d4b4b1d-52fe-480e-9448-8bffd657153d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bffb3638-830f-4229-92d9-917860013785")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C710933"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb0c3ee4-eef5-410d-9bf9-57947a57a96d")
 			(effects
 				(font
 					(size 1 1)
@@ -9987,7 +11977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589801083310157824-C2330911.pdf?response-content-disposition=attachment%3B%20filename%3DC2330911.pdf%3B%20filename%2A%3DUTF-8%27%27C2330911.pdf&x-oss-date=20261202T102738Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2632d4ac6f65e91bfc1a869afaaa9cd9f5f1550916d4dcb0761371b81d1189f5"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9998,7 +11988,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "250V 75pF C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10027,6 +12017,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b28d4358-60db-4c96-86f8-33584e0b7ad6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5762b70-1f41-4086-afdc-f26c69d6e2cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1248fce0-0268-4e15-8739-0ffcdb20bb79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2330911"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89fb3c26-62fe-4ed5-a445-f295d7d386d4")
 			(effects
 				(font
 					(size 1 1)
@@ -10159,7 +12188,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755244142203019264-C107115.pdf?response-content-disposition=attachment%3B%20filename%3DC107115.pdf%3B%20filename%2A%3DUTF-8%27%27C107115.pdf&x-oss-date=20261202T102704Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b5bbd047d0e08652c7725c9b41ae1f94e03cf9976980a7388ba18c8c647c0487"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10170,7 +12199,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "33pF 50V NP0 ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10199,6 +12228,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63124304-cea7-474d-8753-f154ec1c0fd8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "046ad31b-9e72-4c14-aa7b-2b22f85a9ac5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "728bb6ea-258b-481f-a492-eb34bf3a102e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C107115"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78ebf4ca-1ccf-4d4f-a677-cd11dee735a4")
 			(effects
 				(font
 					(size 1 1)
@@ -10330,7 +12398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808098568246771712-C56333394.pdf?response-content-disposition=attachment%3B%20filename%3DC56333394.pdf%3B%20filename%2A%3DUTF-8%27%27C56333394.pdf&x-oss-date=20261202T120328Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6L2ee3Nh4cQ4reuNUCEjHoQPbxbpKzsozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qcoWgFoK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlU%2FcWUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIvesliaKWD5sagAGoLOn2FqyDHuC0ePlmDIbOt6%2FuO29Rb1FT9zYZ3WF%2Fbc%2FrBHwKYzTRzG06z4si5hqYJITzWMoN9aB6FnPUJ1PARM3mrdEX%2FCKV6lBfrsXzpt%2Fg34INJtM5trHl8auli9D2vg2550kuSQn8EACtfWZCjz413vT5yyM4Dwm7GqEeByAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaC2WyjX1UuE7f5hzE13wKiGA%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0a41a5f33c4fcf574153c7e347441a3f1574144ff90fcabc6b6285906ef5cf54"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10341,7 +12409,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "220nH 400mA 50@250MHz 700mΩ 820MHz Wire-wound chip inductor ±2% 0805 Inductors (SMD) ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10370,6 +12438,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6aa115db-485a-4e09-a31c-4ea1088db3e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e96c8caa-6373-4e77-89d3-1a3cddbced0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2d24fac-058e-4daf-8179-45e402648d50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C56333394"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "754ee0b7-bc73-47f4-b29b-6639ffaf152e")
 			(effects
 				(font
 					(size 1 1)
@@ -10539,7 +12646,7 @@
 				)
 			)
 		)
-		(property "User" "X ANT N"
+		(property "PCB Label" "X ANT N"
 			(at 0 5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -10549,6 +12656,45 @@
 					(size 1.5 1.5)
 					(thickness 0.25)
 					(bold yes)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13619575-94ca-421a-aefb-bfd7f18b3a32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "881b5890-4d97-4821-a8af-40067a381805")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56b37a4a-e813-440b-9e8f-65c52762c77d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10770,6 +12916,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5c00e79-bec0-4994-9c34-fad264e615a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/83914d6c-b8be-4922-9856-f3d783b36a88")
 		(sheetname "/")
@@ -10926,7 +13085,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps7a49"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/tps7a49"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10937,7 +13096,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "-40℃~+125℃@(Tj) 1 1.194V~33V 15.4uVrms 150mA 260mV@(100mA) 35V 49uA 72dB@(120Hz) Adjustable Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable HVSSOP-8 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10966,6 +13125,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c421f0fa-f51f-4468-a663-1bccb52d3871")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "123f6652-37dc-4e1e-97c2-09149b12a040")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08df901e-4635-4117-8e6f-636f7a7c8052")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C16430"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "732c7d87-b4b5-4c09-874c-598d61751921")
 			(effects
 				(font
 					(size 1 1)
@@ -11309,7 +13507,7 @@
 			(pintype "passive")
 			(uuid "11a29e75-8660-42db-9ec2-a6d9c51da67e")
 		)
-		(pad "9" smd rect
+		(pad "EP" smd rect
 			(at 0 0 180)
 			(size 1.57 1.89)
 			(property pad_prop_heatsink)
@@ -11318,7 +13516,7 @@
 			(zone_connect 2)
 			(uuid "4abb5515-c168-45f8-905a-d5cd9dd3ed21")
 		)
-		(pad "9" smd rect
+		(pad "EP" smd rect
 			(at 0 0 180)
 			(size 1.57 1.89)
 			(property pad_prop_heatsink)
@@ -11368,7 +13566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589908458804834304-C710933.pdf?response-content-disposition=attachment%3B%20filename%3DC710933.pdf%3B%20filename%2A%3DUTF-8%27%27C710933.pdf&x-oss-date=20261202T103025Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d51d55379bf40f7aced43473413f92a06ba6f729c47f7daa220c51558325b3fd"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11379,7 +13577,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "2.4nF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11408,6 +13606,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "18c2b387-db6e-4c9d-b5b8-a750a98922e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdf657e6-3907-47b0-ab66-769a476ad17e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7e5a146-2494-4a74-8da3-b1d64a3514a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C710933"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05709a20-19ca-4795-b5ad-7f0092db97de")
 			(effects
 				(font
 					(size 1 1)
@@ -11539,7 +13776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps7a49"
+		(property "Datasheet" "https://www.ti.com/cn/lit/gpn/tps7a49"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11550,7 +13787,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "-40℃~+125℃@(Tj) 1 1.194V~33V 15.4uVrms 150mA 260mV@(100mA) 35V 49uA 72dB@(120Hz) Adjustable Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable HVSSOP-8 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11579,6 +13816,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "505323af-666c-4eef-8bbf-8afd97ed4dde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59db0993-d271-46b9-92f6-45829e466cee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "262ac56b-2533-4fe1-905c-f8716ae33b63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C16430"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a12d462-e7bc-495c-9057-6e5c294cdca5")
 			(effects
 				(font
 					(size 1 1)
@@ -11922,7 +14198,7 @@
 			(pintype "passive")
 			(uuid "7012981c-23a1-406b-9db1-a640ffd73691")
 		)
-		(pad "9" smd rect
+		(pad "EP" smd rect
 			(at 0 0)
 			(size 1.57 1.89)
 			(property pad_prop_heatsink)
@@ -11931,7 +14207,7 @@
 			(zone_connect 2)
 			(uuid "b798c016-9f24-4575-9d44-c97b098e07dc")
 		)
-		(pad "9" smd rect
+		(pad "EP" smd rect
 			(at 0 0)
 			(size 1.57 1.89)
 			(property pad_prop_heatsink)
@@ -11981,7 +14257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918807603105792-C77090.pdf?response-content-disposition=attachment%3B%20filename%3DC77090.pdf%3B%20filename%2A%3DUTF-8%27%27C77090.pdf&x-oss-date=20261202T104644Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=794ba4812ace13124c2ffef0720e947937b85439207bbde65f2bd1ddc6caf861"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11992,7 +14268,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12021,6 +14297,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ff322315-fa39-448b-b799-82ccf7d9227b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eba23604-fbd7-4cab-a469-8ceb299965f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "135b0313-c63d-4c23-a05a-eb58afedc218")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C77090"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb96fc90-2e08-4adf-9286-ff110a1780b7")
 			(effects
 				(font
 					(size 1 1)
@@ -12155,7 +14470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8562006748392685568-C17414.pdf?response-content-disposition=attachment%3B%20filename%3DC17414.pdf%3B%20filename%2A%3DUTF-8%27%27C17414.pdf&x-oss-date=20261202T104746Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f129f69a88b091272289a0c2a3083248d28685c62a87598d2f96a00e7e9d4212"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12166,7 +14481,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12195,6 +14510,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5e669958-5eae-4506-95c5-e1e22e54597e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "071f6781-3086-411e-bde0-aa67d1578316")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d64652e2-a985-4da4-ad0d-c4446ab3a23f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17414"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "450bbf97-530c-4e65-ab19-8712aede9706")
 			(effects
 				(font
 					(size 1 1)
@@ -12364,6 +14718,19 @@
 				)
 			)
 		)
+		(property "Manufacturer" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ac50634-2463-49f3-a285-2e1c566df37f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/1f121a8a-8335-48e9-be46-0ced9fab64b6")
 		(sheetname "/")
@@ -12520,7 +14887,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755568293149593600-C137583.pdf?response-content-disposition=attachment%3B%20filename%3DC137583.pdf%3B%20filename%2A%3DUTF-8%27%27C137583.pdf&x-oss-date=20261202T103614Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a5d9c2abdbf35c56408b3fe22af6c0f44066675d6270a624b3e226bd76c41c03"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12531,7 +14898,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 18Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12560,6 +14927,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "45e036cc-69ce-4618-9b7e-98b98d2cfb79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56e946aa-fa12-4a68-a664-bfdf4ee9123d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "574539ff-d8ed-481c-8dcb-78d13261a269")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C137583"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8e3475b-6741-4882-ba61-6ab68f1a2fe8")
 			(effects
 				(font
 					(size 1 1)
@@ -12693,7 +15099,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755566373655592960-C114529.pdf?response-content-disposition=attachment%3B%20filename%3DC114529.pdf%3B%20filename%2A%3DUTF-8%27%27C114529.pdf&x-oss-date=20261202T103512Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=64a830bba043e675381e086911b8431cedc2c33826da70c5826503442f60c03c"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12704,7 +15110,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12733,6 +15139,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0570787b-ae22-448c-9575-06fa08567d15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63974aaa-cf5f-4dd4-b0f9-6d26f2248ea1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a064c528-d1ac-41a2-af03-f2a4ccf8ddff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C114529"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cbad0f1-83e4-4130-9eeb-1ab0c382363e")
 			(effects
 				(font
 					(size 1 1)
@@ -12867,7 +15312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603157603686510592-C5375889.pdf?response-content-disposition=attachment%3B%20filename%3DC5375889.pdf%3B%20filename%2A%3DUTF-8%27%27C5375889.pdf&x-oss-date=20261202T102619Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2f3d893ebc39512951a8d367e1c7abe229eb49f191f36e28880b60da987ac799"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12878,7 +15323,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "36pF 50V C0G ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12907,6 +15352,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "77b0c733-2ef8-4100-a122-8591581c8292")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d929877-8f10-49ac-92c5-2f4d2691d136")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "480cedbb-669e-4fc2-8fea-1386c6160046")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C5375889"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc5b7b1e-b2d6-4a45-9024-f05c5d83b88e")
 			(effects
 				(font
 					(size 1 1)
@@ -13039,7 +15523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755244584828325888-C519921.pdf?response-content-disposition=attachment%3B%20filename%3DC519921.pdf%3B%20filename%2A%3DUTF-8%27%27C519921.pdf&x-oss-date=20261202T102925Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=83b429ab7c9df22a65ded91dc63a8a53a362c007d88ebd500c4c66b6c66f05a1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13050,7 +15534,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "43pF 50V NP0 ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13079,6 +15563,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "861d7644-f44d-4f4d-90b5-3f388f065ae1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3493b637-fe7a-4186-b7a1-bc7673930b79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3ec3b7e-4772-491b-8f78-6c581b33f195")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C519921"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9036e397-b25d-49f9-b5e8-d8b34e710f78")
 			(effects
 				(font
 					(size 1 1)
@@ -13211,7 +15734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755566373655592960-C114529.pdf?response-content-disposition=attachment%3B%20filename%3DC114529.pdf%3B%20filename%2A%3DUTF-8%27%27C114529.pdf&x-oss-date=20261202T103512Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=64a830bba043e675381e086911b8431cedc2c33826da70c5826503442f60c03c"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13222,7 +15745,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 300Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13251,6 +15774,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0bab2650-850c-4b40-a6d6-1cdd73a610ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1540075-fb96-4f2f-91e5-e2f9e95519be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e4a47bc-69cd-4375-ab87-721954fb0a82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C114529"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6834fc7-ab65-4c15-9ae3-a3835e034ca6")
 			(effects
 				(font
 					(size 1 1)
@@ -13374,7 +15936,7 @@
 				)
 			)
 		)
-		(property "Value" "GALI-74"
+		(property "Value" "GALI-74+"
 			(at 0 3.5 0)
 			(layer "F.Fab")
 			(uuid "a5029bb6-d082-438b-871e-49dc3629226f")
@@ -13385,7 +15947,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.minicircuits.com/pdfs/GALI-74+.pdf"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918116055732224-C879860.pdf?response-content-disposition=attachment%3B%20filename%3DC879860.pdf%3B%20filename%2A%3DUTF-8%27%27C879860.pdf&x-oss-date=20261202T103111Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=47115c977f49a9294425bc640c532f3d46c50ee1429e8392bfcc9350bcfdd6d8"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13398,7 +15960,7 @@
 				)
 			)
 		)
-		(property "Description" "DC-1000MHz +21.8dB Low Noise Amplifier, SOT-89"
+		(property "Description" "-45℃~+85℃ 0Hz~1GHz 12.5dB 19.2dBm 2.7dB 21dB 25.1dB 38dBm 4.3V~5.3V 80mA SOT-89-3 RF Amplifiers ROHS"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13417,6 +15979,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "11b1e5c0-22f4-433b-b516-45a3eb05bbcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2fed701-65dc-4385-9654-b28670ad3e01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6624b415-f551-4927-9ee9-6fc3fa161593")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C879860"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f3e8964-f178-4e0e-8433-086264302a59")
 			(effects
 				(font
 					(size 1 1)
@@ -13672,7 +16273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808100706092044288-C6808047.pdf?response-content-disposition=attachment%3B%20filename%3DC6808047.pdf%3B%20filename%2A%3DUTF-8%27%27C6808047.pdf&x-oss-date=20261202T102444Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f9a13bc8b7ca87a6bd77ac2cf4747314e7d8ed2e96728ca9d40232f8a26c29fe"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13683,7 +16284,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.25GHz 100nH 400mA 460mΩ 65@500MHz Consumer grade Wire-wound chip inductor ±5% 0805 Inductors (SMD) ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13712,6 +16313,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b17634f8-0ef2-4151-b221-47efcb823ef6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45b36fbb-a057-425d-b93d-60990ba4d71b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "406439e2-bb9d-44bb-a70a-e936718980b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C6808047"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7ce1d85-6447-4684-a680-47cb011dbbaa")
 			(effects
 				(font
 					(size 1 1)
@@ -13845,7 +16485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8808098568246771712-C56333394.pdf?response-content-disposition=attachment%3B%20filename%3DC56333394.pdf%3B%20filename%2A%3DUTF-8%27%27C56333394.pdf&x-oss-date=20261202T120328Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6L2ee3Nh4cQ4reuNUCEjHoQPbxbpKzsozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qcoWgFoK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlU%2FcWUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIvesliaKWD5sagAGoLOn2FqyDHuC0ePlmDIbOt6%2FuO29Rb1FT9zYZ3WF%2Fbc%2FrBHwKYzTRzG06z4si5hqYJITzWMoN9aB6FnPUJ1PARM3mrdEX%2FCKV6lBfrsXzpt%2Fg34INJtM5trHl8auli9D2vg2550kuSQn8EACtfWZCjz413vT5yyM4Dwm7GqEeByAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaC2WyjX1UuE7f5hzE13wKiGA%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0a41a5f33c4fcf574153c7e347441a3f1574144ff90fcabc6b6285906ef5cf54"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13856,7 +16496,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "220nH 400mA 50@250MHz 700mΩ 820MHz Wire-wound chip inductor ±2% 0805 Inductors (SMD) ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13885,6 +16525,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "924187ce-0b12-4f45-8ed2-3aa143b7bcf8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b0c6816-d0ca-4203-a2de-1f7a0bdb8db3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec4307e2-f5a7-4e79-85a7-398a61e392f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C56333394"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa214a92-2dc7-4dca-8145-f5e819abddf4")
 			(effects
 				(font
 					(size 1 1)
@@ -14019,7 +16698,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755568293149593600-C137583.pdf?response-content-disposition=attachment%3B%20filename%3DC137583.pdf%3B%20filename%2A%3DUTF-8%27%27C137583.pdf&x-oss-date=20261202T103614Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HxLOPanqcT5ZuxaxTctTdgZeBa147Zkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qco981YK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqqlTN1GUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIFYvkgaKWD5sagAER7oEFHTAyf5JJ3PGVV84RbMrgzk%2B29k4NBWlEgF76pnBSe%2Bf0h6xwAearKNCAL0qMZ0qDHDMV%2FBAZmD0Sv8cZSrIluU6468Q7Dy1tuj%2BuknsWQd4M02TWZJnDrhWvLlJn%2BOzFSQ68lTt42svX6c7wdE62DluzNtNmqP3CzAnSlyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbDgYnsx2RYZi2mQ75iov8Krq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a5d9c2abdbf35c56408b3fe22af6c0f44066675d6270a624b3e226bd76c41c03"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14030,7 +16709,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 125mW 150V 18Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14059,6 +16738,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "325c8d6a-4257-4dfa-9230-ab0620a62fb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a58a6ab-6825-47c5-a3ee-82e33b6a42f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13575d54-6dbc-4f5b-9edb-b1e2bc47fee2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C137583"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16eb1ad5-282a-4596-aa30-c98075b8a43a")
 			(effects
 				(font
 					(size 1 1)
@@ -14190,7 +16908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/getmedia/c30565bc-9cf5-4393-9380-6f782e4b4cd8/0805hp.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14201,7 +16919,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "1.265GHz 120nH 293mΩ 620mA 80@250MHz Wire-wound chip inductor ±2% 0805 Inductors (SMD) ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14230,6 +16948,45 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0a1ff776-7582-43c4-b9b2-a332535c0755")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2611b021-2ae4-46f2-bc9a-35eaa9b3c334")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bffb7da-04af-43c7-bd4b-b7fbca378d0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C43831062"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52826a76-93f8-4c6c-8fd8-07bb9be588d9")
 			(effects
 				(font
 					(size 1 1)

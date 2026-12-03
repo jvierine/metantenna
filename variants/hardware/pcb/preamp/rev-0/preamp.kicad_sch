@@ -1848,7 +1848,7 @@
 				)
 			)
 		)
-		(property "PCB Label" ""
+		(property "PCB Label" "${VALUE}"
 			(at 444.5 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -2239,6 +2239,28 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 127 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 127 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5bbddcc8-0ffb-42f7-871c-24ee70a01dc5")
 		)
@@ -2412,6 +2434,28 @@
 			)
 		)
 		(property "PCB Label" "${VALUE}"
+			(at 127 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 127 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
 			(at 127 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -2941,6 +2985,28 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 127 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 127 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d4d138f-b229-4bba-9d63-ac2ea655195b")
 		)
@@ -3057,6 +3123,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 127 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b82ae07-b736-4d47-92fa-c9681900cbe0")
 		)
@@ -3161,7 +3238,7 @@
 				)
 			)
 		)
-		(property "PCB Label" ""
+		(property "PCB Label" "${VALUE}"
 			(at 444.5 127 0)
 			(hide yes)
 			(show_name no)

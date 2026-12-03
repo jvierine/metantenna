@@ -1089,7 +1089,11 @@
       }
     ],
     "used_designators": "TR1,U1-2,U103,H1-8,T1-2,T102,J1,J103,C116-119,D105-106,R109-110,R209,L106,#PWR1-44,#FLG2-3",
-    "variants": []
+    "variants": [
+      {
+        "name": "Test"
+      }
+    ]
   },
   "sheets": [
     [
