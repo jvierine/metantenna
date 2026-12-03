@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-12-03T08:18:52+01:00"
+    "CreationDate": "2026-12-03T16:35:49+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "preamp",
       "GUID": "70726561-6d70-42e6-9b69-6361645f7063",
-      "Revision": "rev?"
+      "Revision": "0"
     },
     "Size": {
       "X": 96.05,

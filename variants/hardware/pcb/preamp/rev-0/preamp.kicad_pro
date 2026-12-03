@@ -584,7 +584,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "manufacturing/jlcpcb/gerber/",
+      "plot": "manufacturing/jlcpcb/stackup/variant-0/gerber/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

@@ -157,7 +157,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "manufacturing/jlcpcb/gerber/")
+			(outputdirectory "manufacturing/jlcpcb/stackup/variant-0/gerber/")
 		)
 	)
 	(variants
