@@ -7,6 +7,16 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Dual-Polarization Antenna Preamp")
+		(date "2026-12-03")
+		(rev "0")
+		(company "UiT/IAP")
+		(comment 1 "Project: Metantenna")
+		(comment 2 "Designed by: N. Pfeffer")
+		(comment 3 "Status: Development")
+		(comment 4 "Document: PCB")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" power)
