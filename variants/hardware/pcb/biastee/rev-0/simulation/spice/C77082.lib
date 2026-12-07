@@ -1,0 +1,11 @@
+* Murata GRM21BR71H104KA01L
+* Capacitance: 100 nF
+* Series RLC equivalent circuit
+
+.SUBCKT C77082 P N
+
+R_ESR P N1 20m
+L_ESL N1 N2 0.5n
+C_CAP N2 N 100n
+
+.ENDS C77082

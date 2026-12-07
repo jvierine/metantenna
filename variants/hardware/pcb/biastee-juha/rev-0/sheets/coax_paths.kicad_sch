@@ -1,40 +1,1414 @@
-(kicad_sch (version 20260306) (generator "eeschema") (uuid "c318d19b-ba47-4c88-a3ab-8b669f960127") (paper "A4") (title_block (title "X and Y coax paths") (rev "0") (company "SURTR | Juha variant"))
-(lib_symbols
-(symbol "Connector:Conn_Coaxial" (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0.254 3.048 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_Coaxial" (at 2.921 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Conn_Coaxial_0_1" (polyline (pts (xy -2.54 0) (xy -0.508 0)) (stroke (width 0) (type default)) (fill (type none))) (arc (start 1.778 0) (mid 0.222 -1.8079) (end -1.778 -0.508) (stroke (width 0.254) (type default)) (fill (type none))) (arc (start -1.778 0.508) (mid 0.2221 1.8084) (end 1.778 0) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 0 0) (radius 0.508) (stroke (width 0.2032) (type default)) (fill (type none))) (polyline (pts (xy 0 -2.54) (xy 0 -1.778)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "Conn_Coaxial_1_1" (pin passive line (at -5.08 0 0) (length 2.54) (name "In" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -5.08 90) (length 2.54) (name "Ext" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-(symbol "Device:C" (pin_numbers (hide yes)) (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0.635 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "C" (at 0.635 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 0.9652 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Unpolarized capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "cap capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "C_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "C_0_1" (polyline (pts (xy -2.032 0.762) (xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy -2.032 -0.762) (xy 2.032 -0.762)) (stroke (width 0.508) (type default)) (fill (type none)))) (symbol "C_1_1" (pin passive line (at 0 3.81 270) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-(symbol "Device:L" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "L" (at -1.27 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "L" (at 1.905 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Inductor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "inductor choke coil reactor magnetic" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "L_0_1" (arc (start 0 2.54) (mid 0.6323 1.905) (end 0 1.27) (stroke (width 0) (type default)) (fill (type none))) (arc (start 0 1.27) (mid 0.6323 0.635) (end 0 0) (stroke (width 0) (type default)) (fill (type none))) (arc (start 0 0) (mid 0.6323 -0.635) (end 0 -1.27) (stroke (width 0) (type default)) (fill (type none))) (arc (start 0 -1.27) (mid 0.6323 -1.905) (end 0 -2.54) (stroke (width 0) (type default)) (fill (type none)))) (symbol "L_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)))
-(text "X AND Y COAX PATHS" (at 25.4000 20.3200 0) (effects (font (size 2 2)) (justify left)) (uuid "65bbe124-7f1a-47f8-9f6d-80ba49c4aded"))
-(text "Continuous 50-ohm coax return. X carries 12 V to the antenna head." (at 25.4000 29.2100 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "cb985650-dc70-4975-8352-93b69546da0d"))
-(text "Both receiver ports are DC blocked. Y has no DC injection." (at 25.4000 35.5600 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "79835365-49d3-4523-939e-b4d8557c122a"))
-(hierarchical_label "12V_FILTERED" (shape passive) (at 33.0200 53.3400 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "491d2d96-b941-4275-9480-69e1cfc47135"))
-(wire (pts (xy 33.0200 53.3400) (xy 58.4200 53.3400)) (stroke (width 0) (type default)) (uuid "ba1a7c83-2f87-4a0d-9d65-a503c1f57b3b"))
-(label "12V_FILTERED" (at 58.4200 53.3400 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4d70608d-5d47-4cef-94fe-61cb4e89a32e"))
-(hierarchical_label "RF_RETURN" (shape passive) (at 33.0200 60.9600 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "480c6079-ad11-4bde-bb02-62d839d1e341"))
-(wire (pts (xy 33.0200 60.9600) (xy 58.4200 60.9600)) (stroke (width 0) (type default)) (uuid "45b110fd-0975-4e34-86dc-86ac27ee4131"))
-(label "RF_RETURN" (at 58.4200 60.9600 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5bcc1d44-41d6-49e3-8c26-e7bc1aa7a397"))
-(symbol (lib_id "Connector:Conn_Coaxial") (at 48.2600 101.6000 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "055fccf2-f7c5-4ea0-a080-f64e776d248f") (property "Reference" "J10" (at 48.2600 106.0500 0) (effects (font (size 1.27 1.27))))(property "Value" "X ANT + DC" (at 48.2600 108.5900 0) (effects (font (size 1.27 1.27))))(property "Footprint" "metantenna:SMA_RA" (at 48.2600 101.6000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "SMA-KWE-323C-H13X23-LW" (at 48.2600 101.6000 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "J10") (unit 1)))))
-(symbol (lib_id "Connector:Conn_Coaxial") (at 205.7400 101.6000 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aaca5775-18c0-4e3d-bcc8-27fe42a17dd0") (property "Reference" "J11" (at 205.7400 96.5200 0) (effects (font (size 1.27 1.27))))(property "Value" "X RECEIVER" (at 205.7400 99.0600 0) (effects (font (size 1.27 1.27))))(property "Footprint" "metantenna:SMA_RA" (at 205.7400 101.6000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "SMA-KWE-323C-H13X23-LW" (at 205.7400 101.6000 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "J11") (unit 1)))))
-(symbol (lib_id "Device:C") (at 127.0000 101.6000 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ec194f76-c25d-4eb0-a2a7-e4dc2c2a7d63") (property "Reference" "C101" (at 127.0000 96.5200 90) (effects (font (size 1.27 1.27))))(property "Value" "1 nF C0G" (at 127.0000 99.0600 90) (effects (font (size 1.27 1.27))))(property "Footprint" "metantenna:0805" (at 127.0000 101.6000 90) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "CGA4F3C0G2E102JT0Y0N" (at 127.0000 101.6000 90) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "C101") (unit 1)))))
-(wire (pts (xy 53.3400 101.6000) (xy 88.9000 101.6000)) (stroke (width 0) (type default)) (uuid "89088e77-b60d-4434-82a2-c06b807c01e8"))
-(wire (pts (xy 88.9000 101.6000) (xy 123.1900 101.6000)) (stroke (width 0) (type default)) (uuid "56e8b702-19fd-4f82-a4d7-33b909e76483"))
-(wire (pts (xy 130.8100 101.6000) (xy 200.6600 101.6000)) (stroke (width 0) (type default)) (uuid "ac69191b-1355-4b06-bcc6-b23f93ae88bb"))
-(wire (pts (xy 48.2600 96.5200) (xy 48.2600 88.9000)) (stroke (width 0) (type default)) (uuid "85ca4278-84e4-40ea-a47a-b8dbe3782ce5"))
-(label "RF_RETURN" (at 48.2600 88.9000 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "69b770f3-3b2a-47db-b5ae-2a343a0f550f"))
-(wire (pts (xy 205.7400 106.6800) (xy 205.7400 114.3000)) (stroke (width 0) (type default)) (uuid "fa68f91a-64e3-4f65-97e0-c974e9a61d72"))
-(label "RF_RETURN" (at 205.7400 114.3000 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0fad3db1-5da2-4145-93b6-11165c7aecb5"))
-(symbol (lib_id "Connector:Conn_Coaxial") (at 48.2600 152.4000 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "815237c6-fb82-4920-963c-b8fde6700e6d") (property "Reference" "J20" (at 48.2600 156.8500 0) (effects (font (size 1.27 1.27))))(property "Value" "Y ANT" (at 48.2600 159.3900 0) (effects (font (size 1.27 1.27))))(property "Footprint" "metantenna:SMA_RA" (at 48.2600 152.4000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "SMA-KWE-323C-H13X23-LW" (at 48.2600 152.4000 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "J20") (unit 1)))))
-(symbol (lib_id "Connector:Conn_Coaxial") (at 205.7400 152.4000 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "45ff5144-1ea0-4f73-834a-78decb7634a3") (property "Reference" "J21" (at 205.7400 147.3200 0) (effects (font (size 1.27 1.27))))(property "Value" "Y RECEIVER" (at 205.7400 149.8600 0) (effects (font (size 1.27 1.27))))(property "Footprint" "metantenna:SMA_RA" (at 205.7400 152.4000 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "SMA-KWE-323C-H13X23-LW" (at 205.7400 152.4000 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "J21") (unit 1)))))
-(symbol (lib_id "Device:C") (at 127.0000 152.4000 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "94bc29a6-7fce-43f2-beb8-24ab3ad44c0c") (property "Reference" "C201" (at 127.0000 147.3200 90) (effects (font (size 1.27 1.27))))(property "Value" "1 nF C0G" (at 127.0000 149.8600 90) (effects (font (size 1.27 1.27))))(property "Footprint" "metantenna:0805" (at 127.0000 152.4000 90) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "CGA4F3C0G2E102JT0Y0N" (at 127.0000 152.4000 90) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "C201") (unit 1)))))
-(wire (pts (xy 53.3400 152.4000) (xy 88.9000 152.4000)) (stroke (width 0) (type default)) (uuid "667d86ec-4da6-4224-a2ba-323e19a7f464"))
-(wire (pts (xy 88.9000 152.4000) (xy 123.1900 152.4000)) (stroke (width 0) (type default)) (uuid "71541635-a97f-4e4b-bebb-4ce724a98ab2"))
-(wire (pts (xy 130.8100 152.4000) (xy 200.6600 152.4000)) (stroke (width 0) (type default)) (uuid "96950522-0d2e-46b6-9fd1-626001d75ddf"))
-(wire (pts (xy 48.2600 147.3200) (xy 48.2600 139.7000)) (stroke (width 0) (type default)) (uuid "f0ea34c0-5192-44b5-9c61-392ef6fb9e72"))
-(label "RF_RETURN" (at 48.2600 139.7000 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6cb7cbfd-4951-4979-be65-651b5c1edd91"))
-(wire (pts (xy 205.7400 157.4800) (xy 205.7400 165.1000)) (stroke (width 0) (type default)) (uuid "3df234d6-6424-445d-b0d8-f932a4a3c367"))
-(label "RF_RETURN" (at 205.7400 165.1000 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ad9c9328-10c6-4a69-b28d-733580e5128c"))
-(symbol (lib_id "Device:L") (at 88.9000 83.8200 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "32a342b4-21e3-4709-8c0b-a5c6734a387e") (property "Reference" "L10" (at 93.9800 82.5500 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1 uH" (at 93.9800 85.0900 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "metantenna:APV2520" (at 88.9000 83.8200 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "MPN" "AHW2520C-1R0JTF" (at 88.9000 83.8200 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (instances (project "biastee-juha" (path "04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127" (reference "L10") (unit 1)))))
-(wire (pts (xy 88.9000 80.0100) (xy 88.9000 72.3900)) (stroke (width 0) (type default)) (uuid "43f0b7fc-34a8-4d8b-8aeb-ad7115dba8e8"))
-(label "12V_FILTERED" (at 88.9000 72.3900 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e53cc425-e5a2-4864-8d74-0499a4bd1fa7"))
-(wire (pts (xy 88.9000 87.6300) (xy 88.9000 101.6000)) (stroke (width 0) (type default)) (uuid "a50b36c9-c29d-4858-8739-4776f5978804"))
-(junction (at 88.9000 101.6000) (diameter 0) (color 0 0 0 0) (uuid "e81907d9-86b7-4329-a5b3-563c728465f9"))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c318d19b-ba47-4c88-a3ab-8b669f960127")
+	(paper "A4")
+	(title_block
+		(title "X and Y coax paths")
+		(rev "0")
+		(company "SURTR | Juha variant")
+	)
+	(lib_symbols
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "X AND Y COAX PATHS"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "65bbe124-7f1a-47f8-9f6d-80ba49c4aded")
+	)
+	(text "Both receiver ports are DC blocked. Y has no DC injection."
+		(exclude_from_sim no)
+		(at 25.4 35.56 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left)
+		)
+		(uuid "79835365-49d3-4523-939e-b4d8557c122a")
+	)
+	(text "Continuous 50-ohm coax return. X carries 12 V to the antenna head."
+		(exclude_from_sim no)
+		(at 25.4 29.21 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left)
+		)
+		(uuid "cb985650-dc70-4975-8352-93b69546da0d")
+	)
+	(junction
+		(at 88.9 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e81907d9-86b7-4329-a5b3-563c728465f9")
+	)
+	(wire
+		(pts
+			(xy 205.74 157.48) (xy 205.74 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3df234d6-6424-445d-b0d8-f932a4a3c367")
+	)
+	(wire
+		(pts
+			(xy 88.9 80.01) (xy 88.9 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43f0b7fc-34a8-4d8b-8aeb-ad7115dba8e8")
+	)
+	(wire
+		(pts
+			(xy 33.02 60.96) (xy 58.42 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45b110fd-0975-4e34-86dc-86ac27ee4131")
+	)
+	(wire
+		(pts
+			(xy 88.9 101.6) (xy 123.19 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e8b702-19fd-4f82-a4d7-33b909e76483")
+	)
+	(wire
+		(pts
+			(xy 53.34 152.4) (xy 123.19 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667d86ec-4da6-4224-a2ba-323e19a7f464")
+	)
+	(wire
+		(pts
+			(xy 48.26 96.52) (xy 48.26 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ca4278-84e4-40ea-a47a-b8dbe3782ce5")
+	)
+	(wire
+		(pts
+			(xy 53.34 101.6) (xy 88.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89088e77-b60d-4434-82a2-c06b807c01e8")
+	)
+	(wire
+		(pts
+			(xy 130.81 152.4) (xy 200.66 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96950522-0d2e-46b6-9fd1-626001d75ddf")
+	)
+	(wire
+		(pts
+			(xy 88.9 87.63) (xy 88.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a50b36c9-c29d-4858-8739-4776f5978804")
+	)
+	(wire
+		(pts
+			(xy 130.81 101.6) (xy 200.66 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac69191b-1355-4b06-bcc6-b23f93ae88bb")
+	)
+	(wire
+		(pts
+			(xy 33.02 53.34) (xy 58.42 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1a7c83-2f87-4a0d-9d65-a503c1f57b3b")
+	)
+	(wire
+		(pts
+			(xy 48.26 147.32) (xy 48.26 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0ea34c0-5192-44b5-9c61-392ef6fb9e72")
+	)
+	(wire
+		(pts
+			(xy 205.74 106.68) (xy 205.74 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa68f91a-64e3-4f65-97e0-c974e9a61d72")
+	)
+	(label "RF_RETURN"
+		(at 205.74 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fad3db1-5da2-4145-93b6-11165c7aecb5")
+	)
+	(label "12V_FILTERED"
+		(at 58.42 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d70608d-5d47-4cef-94fe-61cb4e89a32e")
+	)
+	(label "RF_RETURN"
+		(at 58.42 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5bcc1d44-41d6-49e3-8c26-e7bc1aa7a397")
+	)
+	(label "RF_RETURN"
+		(at 48.26 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69b770f3-3b2a-47db-b5ae-2a343a0f550f")
+	)
+	(label "RF_RETURN"
+		(at 48.26 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cb7cbfd-4951-4979-be65-651b5c1edd91")
+	)
+	(label "RF_RETURN"
+		(at 205.74 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad9c9328-10c6-4a69-b28d-733580e5128c")
+	)
+	(label "12V_FILTERED"
+		(at 88.9 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e53cc425-e5a2-4864-8d74-0499a4bd1fa7")
+	)
+	(hierarchical_label "RF_RETURN"
+		(shape passive)
+		(at 33.02 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "480c6079-ad11-4bde-bb02-62d839d1e341")
+	)
+	(hierarchical_label "12V_FILTERED"
+		(shape passive)
+		(at 33.02 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "491d2d96-b941-4275-9480-69e1cfc47135")
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 48.26 101.6 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "055fccf2-f7c5-4ea0-a080-f64e776d248f")
+		(property "Reference" "J10"
+			(at 48.26 106.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "X ANT + DC"
+			(at 48.26 108.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "metantenna:SMA_RA"
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMA-KWE-323C-H13X23-LW"
+			(at 48.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4dc3c66f-8e66-4277-8ce0-5f2781205649")
+		)
+		(pin "2"
+			(uuid "db13f49d-10d1-4dde-9e24-3226917860f0")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 88.9 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32a342b4-21e3-4709-8c0b-a5c6734a387e")
+		(property "Reference" "L10"
+			(at 93.98 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1 uH"
+			(at 93.98 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "metantenna:APV2520"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AHW2520C-1R0JTF"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "a383ae14-7824-4a66-bde0-529076301696")
+		)
+		(pin "1"
+			(uuid "5d5c8b36-700e-4f69-851a-b175c82c5647")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "L10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 205.74 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45ff5144-1ea0-4f73-834a-78decb7634a3")
+		(property "Reference" "J21"
+			(at 205.74 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Y RECEIVER"
+			(at 205.74 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "metantenna:SMA_RA"
+			(at 205.74 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMA-KWE-323C-H13X23-LW"
+			(at 205.74 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fab3adb5-872a-478f-b19c-72420deb5e6a")
+		)
+		(pin "1"
+			(uuid "39897f46-4192-460b-ac88-693914519946")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 48.26 152.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "815237c6-fb82-4920-963c-b8fde6700e6d")
+		(property "Reference" "J20"
+			(at 48.26 156.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Y ANT"
+			(at 48.26 159.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "metantenna:SMA_RA"
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMA-KWE-323C-H13X23-LW"
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "90471098-8641-48ed-9c3b-f2f12bdf8cad")
+		)
+		(pin "1"
+			(uuid "d350a66c-651f-47bd-8860-650f90fc048c")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "J20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 127 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94bc29a6-7fce-43f2-beb8-24ab3ad44c0c")
+		(property "Reference" "C201"
+			(at 127 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 nF C0G"
+			(at 127 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "metantenna:0805"
+			(at 127 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4F3C0G2E102JT0Y0N"
+			(at 127 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d45a861-d7c4-4859-ab37-8a0a124c4a13")
+		)
+		(pin "2"
+			(uuid "1485f703-bb0e-43bb-94ea-7f36b0227ab2")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "C201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 205.74 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aaca5775-18c0-4e3d-bcc8-27fe42a17dd0")
+		(property "Reference" "J11"
+			(at 205.74 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "X RECEIVER"
+			(at 205.74 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "metantenna:SMA_RA"
+			(at 205.74 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMA-KWE-323C-H13X23-LW"
+			(at 205.74 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "339dc695-e87d-4690-b537-4bfb5e71213b")
+		)
+		(pin "1"
+			(uuid "f80dd63e-536c-4afc-9720-4f3b360743ce")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 127 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec194f76-c25d-4eb0-a2a7-e4dc2c2a7d63")
+		(property "Reference" "C101"
+			(at 127 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 nF C0G"
+			(at 127 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "metantenna:0805"
+			(at 127 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4F3C0G2E102JT0Y0N   "
+			(at 127 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "47bc8c39-7d93-4b67-8ec7-69547df2172e")
+		)
+		(pin "1"
+			(uuid "e8df52d2-a7c5-4ddc-84f8-84c0720d617a")
+		)
+		(instances
+			(project "biastee-juha"
+				(path "/04e5a960-aca3-4533-b2cc-f9d4379ec65a/c318d19b-ba47-4c88-a3ab-8b669f960127"
+					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

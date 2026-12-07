@@ -1,0 +1,13 @@
+* Littelfuse SMBJ15CA
+* Linear RF equivalent model
+* DC bias: 0 V
+* Not suitable for surge simulation
+
+.SUBCKT C78809 P N
+
+R_SER P N1 0.3
+L_SER N1 N2 1n
+C_J N2 N 1200p
+R_LEAK P N 1G
+
+.ENDS C78809
