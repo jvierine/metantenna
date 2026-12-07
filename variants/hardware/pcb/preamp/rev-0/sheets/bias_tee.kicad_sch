@@ -1112,6 +1112,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "simulation/spice/C338119.lib"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C338119"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "307cf81f-3c71-47a7-92c9-aec3fa6814f3")
 		)
@@ -1124,12 +1168,18 @@
 					(reference "C211")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
 					(reference "C111")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -1248,6 +1298,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=P 2=N"
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "simulation/spice/C6364738.lib"
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C6364738"
+			(at 139.7 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a7a7eeb7-d34c-42fd-92c2-cc1549267351")
 		)
@@ -1260,12 +1354,18 @@
 					(reference "L204")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
 					(reference "L104")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -1464,6 +1564,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "simulation/spice/C511349.lib"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "ss14"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e120e2a1-d0bd-4364-96fc-c3f533142276")
 		)
@@ -1475,10 +1619,22 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
 					(reference "D204")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
 					(reference "D104")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -1594,6 +1750,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "simulation/spice/C911370.lib"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C911370"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=P 2=N"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0c220b5-b351-46b6-9c4e-4f4cf28fc376")
 		)
@@ -1605,10 +1805,22 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
 					(reference "D206")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
 					(reference "D106")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -1806,6 +2018,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "simulation/spice/C78809.lib"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C78809"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=P 2=N"
+			(at 114.3 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e45a6f58-b056-465c-8511-02194cabd73c")
 		)
@@ -1817,10 +2073,22 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/9bd2a386-bd14-495f-9d80-46cf52a0cf0c"
 					(reference "D205")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
 					(reference "D105")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -1937,6 +2205,50 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=P 2=N"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "simulation/spice/C77082.lib"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C77082"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f720d883-2355-4a3d-a70e-a9454adb9d31")
 		)
@@ -1949,12 +2261,18 @@
 					(reference "C212")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/a6a38237-55d6-5706-8107-8b8e2392213e"
 					(reference "C112")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)

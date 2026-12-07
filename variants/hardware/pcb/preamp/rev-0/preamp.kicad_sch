@@ -1684,6 +1684,10 @@
 					(reference "R209")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+						(exclude_from_sim yes)
+					)
+					(variant
 						(name "Test")
 					)
 				)
@@ -1892,6 +1896,10 @@
 					(reference "J202")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+						(exclude_from_sim yes)
+					)
+					(variant
 						(name "Test")
 					)
 				)
@@ -1982,6 +1990,9 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
 					(reference "M3")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -2153,6 +2164,9 @@
 					(reference "M2")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
@@ -2280,6 +2294,9 @@
 					(reference "H1")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
@@ -2342,6 +2359,50 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 387.35 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 387.35 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 387.35 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB Label" ""
+			(at 387.35 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" ""
 			(at 387.35 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -2484,6 +2545,9 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
 					(reference "H4")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -2731,6 +2795,9 @@
 					(reference "M1")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
@@ -2820,6 +2887,9 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
 					(reference "M4")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -3026,6 +3096,9 @@
 					(reference "H2")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
@@ -3152,6 +3225,9 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
 					(reference "H3")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -3281,6 +3357,10 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
 					(reference "J102")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+						(exclude_from_sim yes)
+					)
 					(variant
 						(name "Test")
 					)

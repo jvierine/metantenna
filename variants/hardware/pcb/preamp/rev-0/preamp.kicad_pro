@@ -1017,6 +1017,30 @@
           "label": "JLCPCB Part #",
           "name": "JLCPCB Part #",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Name",
+          "name": "Sim.Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Library",
+          "name": "Sim.Library",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -1076,6 +1100,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": "preamp.wbk"
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -1088,8 +1120,11 @@
         "uuid": "8e097e4f-25a0-5681-9e2a-0cbbe61efaf5"
       }
     ],
-    "used_designators": "TR1,U1-2,U103,H1-8,T1-2,T102,J1,J103,C116-119,C216-217,D1-4,D103-107,R109-110,R209,L106,#PWR1-54,#FLG2-3",
+    "used_designators": "TR1,U1-2,U103,H1-8,T1-2,T102,J1,J103,C116-119,C216-217,D1-4,D103-107,R109-110,R209,L106,#PWR1-56,V1-2,#FLG2-3",
     "variants": [
+      {
+        "name": "SIM_BIAS_TEE"
+      },
       {
         "name": "Test"
       }

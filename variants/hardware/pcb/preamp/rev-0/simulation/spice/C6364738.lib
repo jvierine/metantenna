@@ -1,0 +1,12 @@
+* APV AHW2520C-1R0JTF
+* Inductance: 1 uH
+* DCR: 1.8 Ohm max.
+* SRF: 290 MHz min.
+
+.SUBCKT C6364738 P N
+
+R_SER P N1 1.8
+L_IND N1 N 1u
+C_PAR P N 0.301p
+
+.ENDS C6364738

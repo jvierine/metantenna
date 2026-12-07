@@ -678,6 +678,9 @@
 					(reference "C101")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 						(dnp yes)
 					)
@@ -685,6 +688,9 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/bfbe098a-6761-51d6-84ca-fc695282963d"
 					(reference "C201")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 						(dnp yes)
@@ -815,6 +821,9 @@
 					(reference "C102")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 						(field
 							(name "Value")
@@ -825,6 +834,9 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/bfbe098a-6761-51d6-84ca-fc695282963d"
 					(reference "C202")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 						(field
@@ -1042,12 +1054,18 @@
 					(reference "L101")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/bfbe098a-6761-51d6-84ca-fc695282963d"
 					(reference "L201")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)

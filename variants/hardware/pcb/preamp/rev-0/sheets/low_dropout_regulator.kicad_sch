@@ -1562,12 +1562,18 @@
 					(reference "R207")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "R107")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -1719,12 +1725,18 @@
 					(reference "U202")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "U102")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -1856,12 +1868,18 @@
 					(reference "C217")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "C117")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -2317,10 +2335,22 @@
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/4bc85859-9db8-575c-9e00-e27fa3fb61a6"
 					(reference "D207")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "D107")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
+						(name "Test")
+					)
 				)
 			)
 		)
@@ -2449,12 +2479,18 @@
 					(reference "R208")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "R108")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -2586,12 +2622,18 @@
 					(reference "C214")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "C114")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -2887,12 +2929,18 @@
 					(reference "C216")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "C116")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -3024,12 +3072,18 @@
 					(reference "C213")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "C113")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)
@@ -3161,12 +3215,18 @@
 					(reference "C215")
 					(unit 1)
 					(variant
+						(name "SIM_BIAS_TEE")
+					)
+					(variant
 						(name "Test")
 					)
 				)
 				(path "/8e097e4f-25a0-5681-9e2a-0cbbe61efaf5/5e57e9db-aee3-5cec-ae36-b92c3af0eacd"
 					(reference "C115")
 					(unit 1)
+					(variant
+						(name "SIM_BIAS_TEE")
+					)
 					(variant
 						(name "Test")
 					)

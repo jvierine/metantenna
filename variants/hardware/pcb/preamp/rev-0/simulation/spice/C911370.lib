@@ -1,0 +1,12 @@
+* Bourns CDSOD323-T15LC
+* Linear RF equivalent model
+* Not suitable for surge simulation
+
+.SUBCKT C911370 P N
+
+R_SER P N1 0.3
+L_SER N1 N2 0.7n
+C_J N2 N 1p
+R_LEAK P N 1G
+
+.ENDS C911370
