@@ -17,14 +17,18 @@ Both designs use 50 Ω coax outputs, a 12 V bias tee and common-mode filtering. 
 
 **Specular-scatter Unit for Receiving Trail Returns**
 
-[SURTR antenna head with centered SMA connectors](variants/vhf-jlc-center/)
+**SURTR v1.0 · VHF antenna head and indoor bias tee**
+
+Designed by **Nico Pfeffer** and **Juha Vierinen** · UiT and IAP
+
+| Antenna head | Indoor bias tee |
+| --- | --- |
+| ![SURTR v1.0 antenna head with the SURTR, UiT, and IAP silkscreen](docs/surtr-v1-preamp.png) | ![SURTR v1.0 indoor bias tee with the SURTR, UiT, and IAP silkscreen](docs/surtr-v1-biastee.png) |
+| [KiCad design](variants/hardware/pcb/preamp/rev-0/) | [KiCad design](variants/hardware/pcb/biastee/rev-0/) |
+
+The top views show the v1.0 silkscreen from the [artwork branch](https://github.com/jvierine/metantenna/tree/artwork). The KiCad design links point to the boards on `main`, where release preparation is underway.
 
 ![VHF antenna deployment](vhf/docs/antenna_deployment.png)
-![VHF antenna PCB with critical components](vhf/docs/preamp_rev_b_annotated.png)
-
-**VHF indoor bias tee — power injection and filtering at the receiver.**
-
-![VHF bias-tee PCB](vhf/docs/biastee_layout.png)
 
 ## HF example
 
